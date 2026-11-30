@@ -37,42 +37,6 @@ document.querySelectorAll('[data-version]').forEach((el) => {
   el.textContent = file ? `${file.version} · ${file.size} · ${file.name}` : '이 운영체제용 파일은 준비 중입니다.';
 });
 
-// The hero's one authored moment: the AI's work steps advance in place, the
-// way the app shows them.
-const win = document.querySelector('.window[data-play]');
-if (win) {
-  const trace = win.querySelector('.trace');
-  const head = trace.querySelector('[data-step]');
-  const clock = trace.querySelector('[data-clock]');
-  const items = [...trace.querySelectorAll('li')];
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finish = () => {
-    items.forEach((li) => { li.classList.add('ok'); li.classList.remove('now'); });
-    trace.classList.add('done');
-    head.textContent = `작업 ${items.length}단계`;
-    clock.textContent = '0:47';
-  };
-  if (reduce) { finish(); } else {
-    let i = 0, seconds = 0;
-    items.forEach((li) => li.classList.remove('ok'));
-    trace.classList.remove('done');
-    let tick;
-    const step = () => {
-      items.forEach((li, n) => { li.classList.toggle('ok', n < i); li.classList.toggle('now', n === i); });
-      if (i < items.length) { head.textContent = `${items[i].dataset.label} 중…`; i += 1; setTimeout(step, 1100); }
-      else { clearInterval(tick); finish(); }
-    };
-    const start = () => {
-      tick = setInterval(() => { seconds += 1; clock.textContent = `0:${String(Math.min(seconds, 59)).padStart(2, '0')}`; }, 120);
-      step();
-    };
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); start(); }
-    }, { threshold: 0.4 });
-    io.observe(win);
-  }
-}
-
 // Reading pages: highlight the section in view.
 const links = [...document.querySelectorAll('.doc-nav a[href^="#"]')];
 if (links.length) {

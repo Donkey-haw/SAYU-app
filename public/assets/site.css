@@ -86,44 +86,10 @@ a:hover { text-decoration: underline; }
 .hero-shot { margin: 0; }
 .caption { margin-top: 12px; font-size: 13px; color: var(--muted); text-align: center; }
 
-/* App window (synthetic example, styled after the real SAYU app) */
-.window { border-radius: 18px; background: #fff; box-shadow: 0 0 0 1px rgba(16, 40, 48, .08), 0 30px 60px -24px rgba(16, 60, 70, .3); overflow: hidden; text-align: left; font-size: 12.5px; line-height: 1.5; letter-spacing: 0; }
-.w-bar { height: 50px; display: flex; align-items: center; gap: 16px; padding: 0 16px; border-bottom: 1px solid var(--hair); background: #fbfcfc; }
-.lights { display: flex; gap: 7px; }
-.lights i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.15); }
-.lights i:nth-child(2) { background: #febc2e; } .lights i:nth-child(3) { background: #28c840; }
-.w-title { margin-left: 92px; min-width: 0; }
-.w-title b { display: block; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .w-title span { color: var(--muted); font-size: 11px; }
-.w-tools { margin-left: auto; display: flex; align-items: center; gap: 14px; color: var(--muted); font-size: 11.5px; white-space: nowrap; }
-.w-tools .dot { width: 6px; height: 6px; border-radius: 50%; background: #34c759; display: inline-block; margin-right: 6px; }
-.w-body { display: grid; grid-template-columns: 172px minmax(0, 1fr); height: 410px; }
-.w-side { background: #f3f5f6; border-right: 1px solid var(--hair); padding: 12px 10px; }
-.w-side .new { background: #fff; border-radius: 8px; padding: 6px 9px; color: var(--teal); font-weight: 650; box-shadow: 0 0 0 1px var(--hair); margin-bottom: 10px; }
-.w-side h6 { margin: 12px 6px 4px; font-size: 10.5px; font-weight: 600; color: #868b90; }
-.w-side .it { padding: 5px 8px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #3a3d40; }
-.w-side .it.on { background: var(--teal-wash); color: var(--teal-ink); font-weight: 650; }
-.w-side .unit { font-weight: 600; color: var(--ink); }
-.w-side .sub { padding-left: 18px; }
-.w-chat { display: flex; flex-direction: column; padding: 18px 22px 16px; min-width: 0; }
-.me { align-self: flex-end; max-width: 86%; background: #f0f2f4; border-radius: 13px; padding: 9px 13px; margin-bottom: 16px; }
-.who { display: flex; align-items: center; gap: 6px; color: var(--teal); font-weight: 700; font-size: 11.5px; margin-bottom: 4px; }
-.who .icon { width: 12px; height: 12px; }
+/* Source / teacher / AI / open tags (the examples' mini document) */
 .tag { display: inline-block; font-size: 10.5px; font-weight: 600; border-radius: 5px; padding: 1px 6px; line-height: 1.6; vertical-align: 1px; white-space: nowrap; }
 .tag.ai { color: var(--tag-ai); background: var(--tag-ai-bg); } .tag.src { color: var(--tag-src); background: var(--tag-src-bg); }
 .tag.teacher { color: var(--tag-me); background: var(--tag-me-bg); } .tag.open { color: var(--tag-open); background: var(--tag-open-bg); }
-.trace { margin-top: 14px; background: var(--teal-mist); border-radius: 12px; padding: 10px 12px; color: var(--ink-2); box-shadow: inset 0 0 0 1px rgba(10, 107, 121, .08); }
-.trace-head { display: flex; align-items: center; gap: 9px; font-variant-numeric: tabular-nums; }
-.spin { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #cfd8db; border-top-color: var(--teal); animation: spin .9s linear infinite; flex: none; }
-.trace.done .spin { animation: none; border-color: var(--teal); background: var(--teal); }
-.trace ol { list-style: none; margin: 7px 0 0; padding: 0 0 0 21px; color: var(--muted); display: grid; gap: 2px; }
-.trace li { display: flex; align-items: center; gap: 7px; }
-.trace li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #c5cdd0; flex: none; }
-.trace li.ok::before { background: var(--teal); }
-.trace li.now { color: var(--ink); }
-.composer { margin-top: auto; border: 1px solid var(--line); border-radius: 13px; padding: 10px 12px; display: flex; align-items: center; gap: 10px; color: #8a9096; }
-.composer .icon { width: 15px; height: 15px; color: #868b90; }
-.composer .send { margin-left: auto; width: 26px; height: 26px; border-radius: 8px; background: var(--teal); color: #fff; display: grid; place-items: center; flex: none; }
-.composer .send .icon { color: #fff; width: 14px; height: 14px; }
 
 /* Rows: heading on the left, content on the right */
 .band { padding: 40px 0; }
@@ -261,13 +227,7 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
 .prefs b { color: var(--ink); }
 .prefs .rowp { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--hair); padding-top: 12px; margin-top: 12px; }
 .prefs .open { border-radius: 6px; padding: 4px 10px; background: #fff; box-shadow: 0 0 0 2px #0a84ff; font-weight: 600; color: var(--ink); white-space: nowrap; }
-.consent { width: 300px; background: #fff; border-radius: 12px; box-shadow: 0 0 0 .5px rgba(0,0,0,.2), 0 18px 40px -16px rgba(0,0,0,.3); padding: 16px; font-size: 12.5px; color: var(--ink-2); }
-.consent b { color: var(--ink); display: block; margin-bottom: 8px; }
-.consent .opt { display: flex; align-items: center; gap: 8px; border: 1px solid var(--hair); border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
-.consent .opt.on { border-color: var(--teal); background: var(--teal-wash); color: var(--teal-ink); font-weight: 600; }
-
-/* Motion: one authored moment (the hero's work trace). Content is visible by default. */
-@keyframes spin { to { transform: rotate(360deg); } }
+/* Motion: none of its own now (the hero is a picture of the app); respect reduced motion. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
@@ -297,11 +257,6 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
   .nav-pages { display: none; }
   .nav .btn-small { margin-left: auto; }
   .hero-copy .lead br { display: none; }
-  .w-body { grid-template-columns: 1fr; height: auto; }
-  .w-side { display: none; }
-  .w-chat { min-height: 380px; }
-  .w-title { margin-left: 16px; }
-  .w-tools { display: none; }
   .cards.four, .cards.three, .flow { grid-template-columns: 1fr; }
   .panel { padding: 28px 20px; }
   .band { padding: 28px 0; }
@@ -330,6 +285,17 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
 .dl-other { margin-top: 10px; font-size: 14px; color: var(--muted); }
 .dl-other a { color: inherit; }
 /* The example boxes shrink on narrow screens instead of widening the page. */
-.consent, .alert { width: 100%; max-width: 300px; }
-.alert { max-width: 280px; }
-.consent .opt { flex-wrap: wrap; }
+.alert { width: 100%; max-width: 280px; }
+/* A real screenshot in a step: no drawn frame around it. */
+.shot.shot-photo { padding: 0; background: none; min-height: 0; display: block; }
+/* A picture opens at full size in a new tab. */
+a.shot-link { display: block; }
+
+/* Real app screens (2026-11-30): pictures taken from the app with a made-up lesson. */
+.app-shot { display: block; width: 100%; height: auto; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px rgba(16, 40, 48, .1), 0 30px 60px -28px rgba(16, 60, 70, .35); }
+.shots { display: grid; gap: 28px; margin-top: 28px; }
+.shots.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shots figure, .prose figure.app-figure { margin: 0; }
+.shots figcaption, .prose figure.app-figure figcaption { margin-top: 10px; }
+.prose figure.app-figure { margin: 18px 0 22px; }
+@media (max-width: 860px) { .shots.two { grid-template-columns: 1fr; } }

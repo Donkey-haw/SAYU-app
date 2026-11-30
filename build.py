@@ -67,7 +67,7 @@ def icon(name, size=20, cls='icon'):
 
 
 # Section links of the intro page, then the reading pages.
-SECTIONS = [('features', '주요 기능'), ('flow', '이용 과정'), ('examples', '활용 예시')]
+SECTIONS = [('features', '주요 기능'), ('flow', '이용 과정'), ('screens', '실제 화면'), ('examples', '활용 예시')]
 PAGES = [('guide', 'guide.html', '사용 설명서'), ('faq', 'faq.html', '자주 묻는 질문'), ('pilot', 'pilot.html', '시험 배포 참여')]
 # The report form (문의·신고). Empty: the support page offers mail only.
 FORM_URL = ''
