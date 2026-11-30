@@ -1,0 +1,50 @@
+<!--{"title": "알려진 문제 — SAYU", "description": "SAYU 시험 배포판에서 확인된 문제와 피해 가는 방법, 시험한 환경.", "nav": "known-issues"}-->
+<header class="doc-head">
+  <h1 class="h-l">알려진 문제</h1>
+  <p class="lead">지금 판에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="이 페이지">
+    <h2>이 페이지</h2>
+    <a href="#tested">시험한 환경</a>
+    <a href="#install">설치</a>
+    <a href="#windows">Windows</a>
+    <a href="#ai">AI 연결</a>
+    <a href="#board">앱 보드</a>
+  </nav>
+  <div class="prose">
+    <section id="tested">
+      <h2>시험한 환경</h2>
+      <table>
+        <tr><th>Mac</th><td>Apple Silicon, macOS 26. 다른 macOS 판과 Intel Mac은 시험하지 않았습니다(Intel은 지원하지 않음).</td></tr>
+        <tr><th>Windows</th><td>Windows 11 64비트(x64). Windows 10과 ARM PC는 시험하지 않았습니다.</td></tr>
+        <tr><th>AI</th><td>ChatGPT(Codex)와 Claude(Claude Code)의 유료 구독.</td></tr>
+      </table>
+    </section>
+    <section id="install">
+      <h2>설치</h2>
+      <h3>처음 열 때 경고가 뜹니다</h3>
+      <p>공증·코드 서명을 받지 않은 시험 배포판이라 그렇습니다. <a href="download.html#install">설치 안내</a>의 순서대로 한 번 허용하면 됩니다.</p>
+      <h3>학교 관리 컴퓨터에서 설치가 막힐 수 있습니다</h3>
+      <p>관리 정책이 확인되지 않은 앱이나 실행 도구 받기를 막을 수 있습니다. 개인 컴퓨터나 관리자의 허락을 받은 컴퓨터에서 써 주세요.</p>
+    </section>
+    <section id="windows">
+      <h2>Windows</h2>
+      <h3>보드 글꼴이 다르게 보일 수 있습니다</h3>
+      <p>기본 보드의 제목 글꼴(배달의민족 주아체)이 PC에 없으면 SAYU 안에서는 비슷한 글꼴로 보입니다. 글자 크기와 줄은 같게 잡으며, 아이패드의 Numbers에서는 주아체로 보입니다.</p>
+    </section>
+    <section id="ai">
+      <h2>AI 연결</h2>
+      <h3>학교망에서 실행 도구 받기가 실패할 수 있습니다</h3>
+      <p>GitHub나 Google 저장소 주소를 막는 네트워크에서는 받기가 실패합니다. 다른 네트워크에서 한 번 받으면 그 뒤로는 그대로 씁니다.</p>
+      <h3>이 컴퓨터에 설치된 도구가 오래되면 SAYU가 새 판을 따로 받습니다</h3>
+      <p>설치된 Codex나 Claude Code가 최신이 아니면 하루 한 번 확인 때 SAYU가 최신 판을 받아 씁니다(수백 MB). 설치된 도구 자체는 바꾸지 않습니다. 원하지 않으시면 <span class="path">설정 › AI 도구</span>에서 자동 확인을 끌 수 있습니다.</p>
+    </section>
+    <section id="board">
+      <h2>앱 보드</h2>
+      <h3>Numbers에서 다르게 보일 수 있습니다</h3>
+      <p>앱 보드를 Numbers 파일로 저장할 때, 일부 서식은 Numbers에서 조금 다르게 보일 수 있습니다. 학생과 쓰기 전에 실제 아이패드의 Numbers에서 글자·그림·배치를 확인해 주세요. 옮길 수 없는 내용이 있으면 SAYU가 저장할 때 알려 줍니다.</p>
+    </section>
+  </div>
+</div>

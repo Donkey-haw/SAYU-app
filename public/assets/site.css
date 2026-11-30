@@ -312,3 +312,24 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
   .dl-icon { width: 150px; height: 150px; }
   .steps > li { padding: 22px 18px; }
 }
+
+/* Windows: the SmartScreen dialog and the installer window (download.html, 2026-11-30). */
+.smartscreen { width: 100%; max-width: 360px; background: #2b579a; color: #fff; border-radius: 4px; box-shadow: 0 18px 40px -16px rgba(0,0,0,.4); padding: 20px 20px 16px; font-size: 12.5px; line-height: 1.5; text-align: left; }
+.smartscreen b { display: block; font-size: 18px; font-weight: 600; margin-bottom: 10px; }
+.smartscreen .more { text-decoration: underline; display: inline-block; margin-top: 8px; }
+.smartscreen .more.press, .smartscreen .run.press { outline: 2px solid #ffd54a; outline-offset: 3px; }
+.smartscreen .btns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.smartscreen .btns span { border: 1px solid rgba(255,255,255,.7); padding: 4px 18px; }
+.winsetup { width: 100%; max-width: 360px; background: #fff; border-radius: 6px; box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 18px 40px -16px rgba(0,0,0,.3); overflow: hidden; font-size: 12.5px; color: var(--ink-2); }
+.winsetup .bar { height: 30px; display: flex; align-items: center; padding: 0 12px; border-bottom: 1px solid var(--hair); color: var(--ink); }
+.winsetup .body { display: flex; gap: 14px; align-items: center; padding: 22px 18px; }
+.winsetup .btns { display: flex; justify-content: flex-end; gap: 8px; padding: 0 14px 14px; }
+.winsetup .btns span { border: 1px solid #c8c8c8; border-radius: 4px; padding: 4px 16px; }
+.winsetup .btns span.press { background: #0067c0; color: #fff; border-color: #0067c0; }
+.os-head { display: flex; align-items: center; gap: 10px; margin: 8px 0 18px; font-size: 24px; letter-spacing: -0.02em; color: var(--ink); }
+.dl-other { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.dl-other a { color: inherit; }
+/* The example boxes shrink on narrow screens instead of widening the page. */
+.consent, .alert { width: 100%; max-width: 300px; }
+.alert { max-width: 280px; }
+.consent .opt { flex-wrap: wrap; }

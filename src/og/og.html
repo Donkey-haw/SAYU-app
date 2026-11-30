@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- The share picture's source (public/assets/img/og.png, 1200×630). To render it: copy this
+     file to site/public/og-render.html (it loads assets/img/app-icon.png from there), serve
+     site/public locally, open og-render.html in a browser with a 1200×630 viewport at scale 1,
+     save a screenshot as public/assets/img/og.png, and delete the copy. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: "Pretendard Variable", Pretendard, sans-serif; color: #1b1d1f;
+         background: radial-gradient(600px 300px at 85% 18%, #d9ecee 0%, rgba(217,236,238,0) 70%), linear-gradient(160deg, #eef6f7 0%, #ffffff 60%);
+         display: flex; align-items: center; gap: 88px; padding: 0 0 0 120px; box-sizing: border-box; }
+  .icon { width: 200px; height: 200px; border-radius: 46px; filter: drop-shadow(0 24px 40px rgba(0,0,0,.14)); }
+  .pill { display: inline-block; border: 1px solid #cfe5e7; background: #e7f3f4; color: #0f5c66; border-radius: 999px; padding: 8px 18px; font-size: 22px; font-weight: 700; }
+  h1 { margin: 22px 0 18px; font-size: 64px; line-height: 1.16; letter-spacing: -0.04em; font-weight: 800; }
+  p { margin: 0; font-size: 26px; color: #5f6670; }
+</style>
+</head>
+<body>
+  <img class="icon" src="assets/img/app-icon.png" alt="">
+  <div>
+    <span class="pill">교사를 위한 AI 수업 설계 앱</span>
+    <h1>선생님이 생각하고<br>AI가 함께 넓히는 수업 설계</h1>
+    <p>SAYU · Mac·Windows 무료 시험 배포판</p>
+  </div>
+</body>
+</html>

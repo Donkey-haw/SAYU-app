@@ -1,0 +1,55 @@
+<!--{"title": "오픈소스 고지 — SAYU", "description": "SAYU에 들어 있는 오픈소스 소프트웨어와 라이선스, 그리고 SAYU에 들어 있지 않은 AI 실행 도구에 대한 안내.", "nav": "notices"}-->
+<header class="doc-head">
+  <h1 class="h-l">오픈소스 고지</h1>
+  <p class="lead">SAYU는 아래 오픈소스 소프트웨어 덕분에 만들어졌습니다. 각 소프트웨어의 라이선스 전문은 앱 안에 함께 담겨 있습니다.</p>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="이 페이지">
+    <h2>이 페이지</h2>
+    <a href="#where">전문이 있는 곳</a>
+    <a href="#app">앱과 화면</a>
+    <a href="#runtime">자료·보드 도구</a>
+    <a href="#ai-tools">AI 실행 도구</a>
+  </nav>
+  <div class="prose">
+    <section id="where">
+      <h2>전문이 있는 곳</h2>
+      <p>자료·보드 도구에 쓰인 Python 꾸러미의 라이선스 파일과 목록(<span class="path">dependencies.json</span>)은 앱의 <span class="path">runtime/notices</span> 폴더에 있습니다.</p>
+      <ul>
+        <li><strong>Mac</strong>: <span class="path">SAYU.app/Contents/Resources/runtime/notices</span> (응용 프로그램 폴더에서 SAYU를 오른쪽 클릭 › 패키지 내용 보기)</li>
+        <li><strong>Windows</strong>: SAYU를 설치한 폴더의 <span class="path">runtime\notices</span></li>
+      </ul>
+    </section>
+    <section id="app">
+      <h2>앱과 화면</h2>
+      <table>
+        <tr><th>Tauri</th><td>앱의 틀(Mac·Windows). MIT 또는 Apache-2.0</td></tr>
+        <tr><th>Rust 라이브러리</th><td>serde, tokio 등. 대부분 MIT 또는 Apache-2.0</td></tr>
+        <tr><th>React</th><td>화면. MIT</td></tr>
+        <tr><th>PDF.js</th><td>PDF 쪽 보기. Apache-2.0. 함께 든 Liberation Sans 글꼴은 SIL Open Font License 1.1</td></tr>
+        <tr><th>Ajv, @noble/hashes</th><td>보드 문서 검사·해시. MIT</td></tr>
+        <tr><th>numbers-parser 형식 정의</th><td>Numbers 파일 읽기·쓰기에 쓰는 형식 정의. MIT</td></tr>
+      </table>
+      <p>앱은 운영체제의 웹 보기(Mac WebKit, Windows WebView2)로 화면을 그립니다. 이들은 운영체제에 들어 있고 SAYU에 포함되지 않습니다. 보드의 기본 제목 글꼴(배달의민족 주아체)은 SAYU에 포함되지 않습니다.</p>
+    </section>
+    <section id="runtime">
+      <h2>자료·보드 도구</h2>
+      <p>자료실의 PDF 처리, 산출물 만들기, 보드 도구는 앱에 든 Python으로 실행됩니다.</p>
+      <table>
+        <tr><th>Python</th><td>PSF License</td></tr>
+        <tr><th>PyInstaller</th><td>도구를 묶는 데 사용. GPLv2 이상(묶은 프로그램에는 예외 조항 적용)</td></tr>
+        <tr><th>pypdfium2, PDFium</th><td>PDF 읽기. Apache-2.0 또는 BSD-3-Clause</td></tr>
+        <tr><th>numbers-parser</th><td>Numbers 파일. MIT</td></tr>
+        <tr><th>Pillow</th><td>그림 처리. MIT-CMU</td></tr>
+        <tr><th>python-docx, ReportLab</th><td>문서·PDF 만들기. MIT, BSD</td></tr>
+        <tr><th>MCP Python SDK</th><td>도구 연결. MIT</td></tr>
+        <tr><th>그 밖</th><td>protobuf(BSD-3-Clause), certifi(MPL-2.0), enum-tools(LGPL-3.0 이상) 등. 전체 목록과 판은 위 <span class="path">notices</span> 폴더에 있습니다.</td></tr>
+      </table>
+    </section>
+    <section id="ai-tools">
+      <h2>AI 실행 도구</h2>
+      <p>Codex(OpenAI)와 Claude Code(Anthropic)는 SAYU에 들어 있지 않습니다. 선생님의 컴퓨터에 설치된 것을 쓰거나, 선생님이 받기를 눌렀을 때 각 회사의 공식 배포처에서 받아 고치지 않고 씁니다. 이 도구들의 이용에는 각 회사의 라이선스와 약관이 적용됩니다. Codex는 Apache-2.0이고, Claude Code는 Anthropic의 약관을 따릅니다.</p>
+    </section>
+  </div>
+</div>

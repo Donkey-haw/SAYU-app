@@ -1,10 +1,13 @@
 // SAYU site script. No tracking, no cookies.
-const SAYU = {
-  // Set when the trial DMG is published on GitHub Releases.
-  downloadURL: 'https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.18/SAYU-0.12.18.dmg',
-  version: '0.12.18 체험판',
-  size: '378MB',
-};
+// The released files come from assets/release.js (site/build.py makes it from
+// site/data/releases.json): { mac: {url, version, date, size, sha256, name}, windows: {...} }.
+const RELEASE = window.SAYU_RELEASE || {};
+const LABELS = { mac: 'macOS용 내려받기', windows: 'Windows용 내려받기' };
+// "primary": the visitor's own system only. Without a file for it the button says it is not
+// ready, and the per-system links below it offer the other one (never a file that cannot
+// be installed on this computer).
+const detected = /Windows/i.test(navigator.userAgent) ? 'windows' : 'mac';
+const platformOf = (key) => (key && key !== 'primary' ? key : detected);
 
 const nav = document.getElementById('nav');
 const onScroll = () => nav && nav.classList.toggle('scrolled', scrollY > 4);
@@ -13,18 +16,25 @@ onScroll();
 
 // Download buttons: a working link once the file is published, an honest
 // "preparing" state until then.
+// The big buttons ("primary") say which system they are for; the small per-system links
+// keep their own words.
 document.querySelectorAll('[data-download]').forEach((el) => {
-  if (SAYU.downloadURL) {
-    el.href = SAYU.downloadURL;
-  } else if (el.dataset.download === 'primary') {
+  const primary = el.dataset.download === 'primary';
+  const platform = platformOf(el.dataset.download);
+  const file = RELEASE[platform];
+  const label = el.querySelector('[data-label]');
+  if (file) {
+    el.href = file.url;
+    if (label && primary) label.textContent = LABELS[platform];
+  } else {
     el.setAttribute('aria-disabled', 'true');
     el.removeAttribute('href');
-    const label = el.querySelector('[data-label]');
-    if (label) label.textContent = '체험판 파일 준비 중';
+    if (label) label.textContent = primary ? `${platform === 'windows' ? 'Windows' : 'macOS'}용 파일 준비 중` : `${label.textContent}(준비 중)`;
   }
 });
 document.querySelectorAll('[data-version]').forEach((el) => {
-  el.textContent = SAYU.downloadURL ? `${SAYU.version} · ${SAYU.size} · Apple Silicon` : `${SAYU.version} · 파일을 올리면 이곳에서 바로 받을 수 있습니다`;
+  const file = RELEASE[platformOf(el.dataset.version)];
+  el.textContent = file ? `${file.version} · ${file.size} · ${file.name}` : '이 운영체제용 파일은 준비 중입니다.';
 });
 
 // The hero's one authored moment: the AI's work steps advance in place, the

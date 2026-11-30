@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SAYU 업데이트</title>
+    <link>https://donkey-haw.github.io/SAYU-app/</link>
+    <language>ko</language>
+    <item>
+      <title>SAYU 0.12.18</title>
+      <pubDate>Thu, 19 Nov 2026 11:31:10 +0000</pubDate>
+      <sparkle:version>1218</sparkle:version>
+      <sparkle:shortVersionString>0.12.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-19">2026년 11월 19일</time> · 차시 시트를 붙이는 단계 줄이기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>차시 시트를 붙일 때 표지 단추와 첫 점검까지 한 번에 합니다. 덮개가 있으면 덮개 아래도 함께 확인합니다.</li>
+        <li>보드를 고쳐 다시 만든 뒤에도 다음 차시에서 보드 코드를 다시 찾아 읽지 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.18/SAYU-0.12.18.dmg" length="378782315" type="application/octet-stream" sparkle:edSignature="Rhj7CVCt+NuTnv4sw3SZZxNPToTn/5+4+VTHq4V8pTBxPzUIAmLkvoCGsk79WMzmSc5uwqjOZnnGifmjNjXjCw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.17</title>
+      <pubDate>Thu, 19 Nov 2026 11:01:48 +0000</pubDate>
+      <sparkle:version>1217</sparkle:version>
+      <sparkle:shortVersionString>0.12.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-19">2026년 11월 19일</time> · 보드 만들기를 더 적은 단계로</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>새 보드를 만들 때 영상과 차시 이동 단추 연결까지 한 번에 넣습니다.</li>
+        <li>보드를 만들자마자 시트마다 점검 그림을 함께 확인해, 같은 점검을 되풀이하지 않습니다.</li>
+        <li>위키미디어 사진을 받을 때 저작권 정보도 함께 확인합니다.</li>
+        <li>AI가 따로 기다릴 필요 없는 일을 한꺼번에 처리해 사용량이 줄어듭니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.17/SAYU-0.12.17.dmg" length="378784138" type="application/octet-stream" sparkle:edSignature="/OL2bXtlzvRUhE9zLo7ZbI80kAfhODXa/6c1CLmiMzYKQ7M1i4GOfjDnLjPqqxPldm0EO2BPzpf3FecJEztkCw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.16</title>
+      <pubDate>Thu, 19 Nov 2026 10:35:40 +0000</pubDate>
+      <sparkle:version>1216</sparkle:version>
+      <sparkle:shortVersionString>0.12.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-19">2026년 11월 19일</time> · 긴 대화와 설정 변경 뒤 사용량 줄이기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>대화가 길어져 앱이 내용을 요약할 때 사용량이 크게 늘던 문제를 고쳤습니다.</li>
+        <li>AI가 선생님 말씀대로 개인 설정을 고친 뒤에도 대화를 처음부터 다시 쌓지 않고 이어 갑니다.</li>
+        <li>AI가 새 보드를 고쳐 다시 만들어도 보드 이름 뒤에 '-2'가 붙지 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.16/SAYU-0.12.16.dmg" length="378786819" type="application/octet-stream" sparkle:edSignature="bihUfzfgx18vozl0FI0xjav5dZKmFz+R4u8PcMIbjweM2xG/SMIc0vRURM1bN7VAlYa2yULmgSLJOdxbDUpNCQ=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.15</title>
+      <pubDate>Wed, 18 Nov 2026 23:56:47 +0000</pubDate>
+      <sparkle:version>1215</sparkle:version>
+      <sparkle:shortVersionString>0.12.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-19">2026년 11월 19일</time> · 보드 폴더가 최신 차시를 따라가도록</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>Numbers에서 보드를 열기만 했을 때도 고친 것으로 여겨, 새 차시가 보드 폴더 파일 옆에 따로 저장되던 문제를 고쳤습니다. 이제 보드 폴더 파일이 최신 차시까지 담깁니다.</li>
+        <li>새 차시를 만들 때 AI가 앞 차시까지 모두 든 보드에서 이어 작업합니다.</li>
+        <li>인터넷에서 통계 자료를 받을 때 한 번에 받습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.15/SAYU-0.12.15.dmg" length="378749887" type="application/octet-stream" sparkle:edSignature="iowoDbz+BLM6XuehwINGCbkqwGv511FycOtnFSgXvMKH3A732VfMLk+/fddWgp6WXbm+xWr/dVB93FqzU2o8Aw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.14</title>
+      <pubDate>Wed, 18 Nov 2026 13:19:47 +0000</pubDate>
+      <sparkle:version>1214</sparkle:version>
+      <sparkle:shortVersionString>0.12.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 보드 점검을 더 빠르게, 표지 단추 자동</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>보드에 시트를 넣은 뒤 그 시트를 한 번에 점검합니다. 덮개 아래 내용도 함께 확인해, 보드 만들기 사용량과 시간이 줄어듭니다.</li>
+        <li>새 차시 시트를 넣으면 표지에 그 차시 단추를 다른 단추와 같은 모양으로 넣고 연결합니다.</li>
+        <li>새 수업을 시작할 때 앞 차시 내용을 이어받는 중이라고 알려 줍니다.</li>
+        <li>AI가 확인용으로 만든 파일은 앱이 하루 뒤 휴지통으로 정리합니다. 따로 지우실 필요가 없습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.14/SAYU-0.12.14.dmg" length="378713802" type="application/octet-stream" sparkle:edSignature="hTd6GJ7WZoDj4wQRccVF5PrAPztgJZVc9Sa5odM+QUOlY4JmT//UurdWynWAwWum+eNBDelp0m5XodWi4uAeAg=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.13</title>
+      <pubDate>Wed, 18 Nov 2026 12:38:48 +0000</pubDate>
+      <sparkle:version>1213</sparkle:version>
+      <sparkle:shortVersionString>0.12.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 보드 폴더 파일 보호</p>
+      <h3>고친 것</h3>
+      <ul>
+        <li>AI가 확인용으로 만든 보드가 수업 보드로 등록되어, 보드 폴더의 보드 파일이 시트 한 장짜리로 바뀌던 문제를 고쳤습니다. 기존 보드를 고칠 때 새로 만든 파일은 결과로 쓰지 않습니다.</li>
+        <li>새 버전에 원래 시트 대부분이 없으면 보드 폴더의 파일은 그대로 두고 옆에 따로 저장합니다.</li>
+      </ul>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>새 차시를 시작할 때 앞 차시 보드를 만든 방식과 구조를 바로 이어받아, 다음 시트를 더 적은 사용량으로 만듭니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.13/SAYU-0.12.13.dmg" length="378672399" type="application/octet-stream" sparkle:edSignature="U/g8ClzIRuWEDpB+jIOlkNQrbstsmM7xZb2h0FJ/xd+mtbdx0/IN/L/vi2N8+KSmv7JUctAuyCXY8Qh6RP6WDA=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.12</title>
+      <pubDate>Wed, 18 Nov 2026 11:45:58 +0000</pubDate>
+      <sparkle:version>1212</sparkle:version>
+      <sparkle:shortVersionString>0.12.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · AI 계정 바꾸기, 보드 만들기 사용량 줄이기</p>
+      <h3>새 기능</h3>
+      <ul>
+        <li>설정 › AI 연결에서 SAYU만 다른 Claude·ChatGPT 계정으로 바꿀 수 있습니다. 터미널의 Claude Code·Codex 로그인은 그대로 유지됩니다. 언제든 이 Mac의 로그인으로 되돌릴 수 있습니다.</li>
+      </ul>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>교과서 여러 쪽을 한 번에 확인해, 단원 전체를 살펴볼 때 사용량이 줄었습니다.</li>
+        <li>보드에 그림을 넣을 때 원래 비율대로 크기를 맞춰, 보드를 다시 만드는 일이 줄었습니다.</li>
+        <li>보드를 꾸미려고 교과서 캐릭터·삽화를 오려 내지 않습니다. 교과서는 필요한 쪽이나 영역을 그대로 넣습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.12/SAYU-0.12.12.dmg" length="378649638" type="application/octet-stream" sparkle:edSignature="fekQ+JyxtNgkztvgpqV2fdpftv7A9VCSbRXpI9OYwE3FlD7bamexFGuRZk2e8TrSium/DrzjlDpt6TdUrelgBA=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.11</title>
+      <pubDate>Wed, 18 Nov 2026 10:09:04 +0000</pubDate>
+      <sparkle:version>1211</sparkle:version>
+      <sparkle:shortVersionString>0.12.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 다음 차시로 넘어갈 때 사용량 줄이기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>다음 차시를 시작할 때 앞 차시 대화가 길었으면, 필요한 내용(앞 차시 대화, 보드를 만든 방식, 정한 내용)만 이어받고 나머지는 정리한 뒤 시작합니다. 차시가 쌓여도 사용량이 덜 늘어납니다.</li>
+        <li>보드에 시트를 만든 방식을 보드별로 기억해 두었다가, 다음 차시 시트를 같은 모양으로 더 빨리 만듭니다.</li>
+      </ul>
+      <h3>고친 것</h3>
+      <ul>
+        <li>보드 폴더를 쓸 때, 앱을 다시 열어 연결된 보드를 열면 보드 폴더에 같은 보드 파일이 하나 더 생기던 문제를 고쳤습니다. 이제 원래 파일이 최신 보드로 바뀝니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.11/SAYU-0.12.11.dmg" length="378517228" type="application/octet-stream" sparkle:edSignature="/Jgc3wjtFtWt8nozNsZj5PjUDNEJTzL2DZ8XlwRmxRX3jkstJleVewMItvEoicXEobIkyaWZBiiq2T6L4jBZAA=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.10</title>
+      <pubDate>Wed, 18 Nov 2026 08:29:53 +0000</pubDate>
+      <sparkle:version>1210</sparkle:version>
+      <sparkle:shortVersionString>0.12.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 큰 단원 보드 오류 고침</p>
+      <h3>고친 것</h3>
+      <ul>
+        <li>차시 시트가 많이 쌓인 단원 보드에 새 시트를 넣으면, 작업을 마치고도 오류로 끝나고 보드가 목록에 나타나지 않던 문제를 고쳤습니다. 업데이트 후 앱을 다시 열면 그때 만든 보드도 자동으로 연결됩니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.10/SAYU-0.12.10.dmg" length="378538827" type="application/octet-stream" sparkle:edSignature="ZOtGOijYfOUnUxbmYhWzGgWD/95k4s/gAbtPlQ4iu6zM0vzW1WQAz7EeqlT9rhMNHckkG1XnDIqW0MeTc97uBQ=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.9</title>
+      <pubDate>Wed, 18 Nov 2026 02:29:38 +0000</pubDate>
+      <sparkle:version>1209</sparkle:version>
+      <sparkle:shortVersionString>0.12.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 다음 차시를 이어서 설계하기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>새 수업에서 "수학 6-2 7차시 하자"처럼 과목을 말하면, 방금 설계한 같은 과목 차시의 대화를 AI가 이어받아 시작합니다. 지침과 자료를 처음부터 다시 읽지 않아 시간과 사용량이 줄어듭니다. 대화 목록은 차시별 그대로입니다.</li>
+        <li>대화가 아주 길어지면 AI가 지금까지의 결정과 확인한 자료를 정리한 뒤 이어 갑니다.</li>
+        <li>단원 세션 공유 방식(0.12.7)은 이 방식으로 바뀌었습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.9/SAYU-0.12.9.dmg" length="378534904" type="application/octet-stream" sparkle:edSignature="yrp0YO632hxF083Y5dGTPjFsDsY+LpOQCZQ+zmOmRDqjuwU46/h1tpOdTvZQhwSkT/UfI4zG/Q1bZaO/FZNmDw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.8</title>
+      <pubDate>Wed, 18 Nov 2026 00:03:54 +0000</pubDate>
+      <sparkle:version>1208</sparkle:version>
+      <sparkle:shortVersionString>0.12.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-18">2026년 11월 18일</time> · 보드 만들기 사용량 줄이기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>보드를 만들 때 AI가 요소를 하나하나 적지 않고, 짧은 설계로 한 번에 만듭니다. 같은 보드를 만드는 데 드는 사용량과 시간이 줄어듭니다.</li>
+        <li>같은 단원 보드에 다음 차시 시트를 붙일 때, 표와 이름표까지 시트 한 장을 한 번에 넣습니다.</li>
+        <li>같은 단원 보드의 구성을 앱이 미리 정리해 AI에게 알려 주어, AI가 보드를 처음부터 다시 훑어보지 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.8/SAYU-0.12.8.dmg" length="378498563" type="application/octet-stream" sparkle:edSignature="GUp1IOQbWRx24eQbeuBxSmFdtHyvgJkEW/ZX57NDeixQKFm04b0tdNJp0MDeCdjXZHO3341g3k3+BaBMWqWKAQ=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.7</title>
+      <pubDate>Tue, 17 Nov 2026 11:04:04 +0000</pubDate>
+      <sparkle:version>1207</sparkle:version>
+      <sparkle:shortVersionString>0.12.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-17">2026년 11월 17일</time> · 같은 단원의 차시를 이어 기억하기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>같은 단원의 차시들은 AI가 앞 차시의 대화와 보드를 이어 기억합니다. 다음 차시에서 지침과 자료를 처음부터 다시 읽지 않아 시간과 사용량이 줄어듭니다. 대화 목록은 차시별 그대로입니다.</li>
+        <li>새 수업을 만들 때 과목·학년·학기·단원에 맞춰 앱이 원문 이름을 정해, 왼쪽 목록에서 같은 단원끼리 정확하게 묶입니다. 학기나 단원이 분명하지 않으면 AI가 먼저 물어봅니다.</li>
+        <li>한 시간 넘게 쉬었다가 다시 이어갈 때는 정리된 내용으로 새로 시작해 사용량을 아낍니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.7/SAYU-0.12.7.dmg" length="378477455" type="application/octet-stream" sparkle:edSignature="dJtDmdThhD2Yd/pj5UU6GsSx17a6C2Gm4oO/kg/SRyCrCY5e3k29TqbQRZa5QMpDu4dHZjZG8GTMrv3PuAy/AA=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.6</title>
+      <pubDate>Tue, 17 Nov 2026 10:37:38 +0000</pubDate>
+      <sparkle:version>1206</sparkle:version>
+      <sparkle:shortVersionString>0.12.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-17">2026년 11월 17일</time> · 보드 폴더</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>설정 › 작업 공간 › 보드 폴더에서 폴더를 정하면, 완성한 보드가 그 폴더에 보드 이름 그대로 저장됩니다. AI가 고치면 같은 파일이 새 내용으로 바뀌고, ‘Numbers에서 열기’도 이 파일을 엽니다.</li>
+        <li>그 파일을 직접 고치면 다음 AI 수정이 고친 내용에 이어서 진행됩니다.</li>
+      </ul>
+      <h3>알아 두세요</h3>
+      <ul>
+        <li>AI가 작업하는 동안 같은 파일을 고쳤다면 덮어쓰지 않고, 옆에 ‘(AI 수정 날짜)’ 파일을 따로 만듭니다.</li>
+        <li>iPad에서 쓰려면 iCloud Drive 안의 폴더를 고르세요.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.6/SAYU-0.12.6.dmg" length="378453776" type="application/octet-stream" sparkle:edSignature="ID4p6siOxGaaORw22PZNh8oC/mt0bKG1yTqh9nzfLK9IvJtDHhjTqWzjQQjey4Jex1L5PoKr3CX5s88nmrAHAg=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.5</title>
+      <pubDate>Tue, 17 Nov 2026 10:07:16 +0000</pubDate>
+      <sparkle:version>1205</sparkle:version>
+      <sparkle:shortVersionString>0.12.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-17">2026년 11월 17일</time> · 멈춘 작업 이어 가기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>AI 응답을 중간에 멈춰도 다음 요청에서 하던 작업을 이어 갑니다. 처음부터 다시 읽지 않아 시간과 사용량이 줄어듭니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.5/SAYU-0.12.5.dmg" length="378496941" type="application/octet-stream" sparkle:edSignature="isK2v6/FzE02ZXJ5/o2OkX6LH7gRg62LaTJH6vx07xj2P4hRl1xyn/Wubra1Ul5S3ld/ed7IVvAsQA8ynQcgCw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.4</title>
+      <pubDate>Tue, 17 Nov 2026 07:03:52 +0000</pubDate>
+      <sparkle:version>1204</sparkle:version>
+      <sparkle:shortVersionString>0.12.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-17">2026년 11월 17일</time> · 보드에 새 시트를 한 번에 넣기</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>같은 단원 보드에 이번 차시 시트를 이어 만들 때, AI가 시트 하나를 먼저 다 설계한 뒤 도형·글·그림·이름표를 한 번에 넣습니다. 지금까지는 기둥·섹션마다 나눠 넣어서, 넣을 때마다 시간과 사용량이 더 들었습니다.</li>
+        <li>표·영상·링크처럼 따로 넣어야 하는 것은 그대로 따로 넣습니다. 넣은 뒤 시트마다 검사하고 고치는 과정은 바뀌지 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.4/SAYU-0.12.4.dmg" length="378496429" type="application/octet-stream" sparkle:edSignature="FHNPM4IWYAlC7zhH5i61q7XA9AVh1KnoJXqoEh+pivR+HJhIeE7Do9ociYeW1TtfaIxJ6TCHoKXycwMSSOxUAw=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.3</title>
+      <pubDate>Mon, 16 Nov 2026 23:39:01 +0000</pubDate>
+      <sparkle:version>1203</sparkle:version>
+      <sparkle:shortVersionString>0.12.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-17">2026년 11월 17일</time> · 보드 작업 사용량 줄이기, 보드 사본 정리</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>보드가 아직 없는 차시에서 같은 단원 보드에 이어 만들 때, 앱이 그 단원의 현재 보드를 AI에게 바로 알려 줍니다. AI가 여러 사본 가운데 하나를 짐작해 고르지 않습니다.</li>
+        <li>큰 시트의 배치 검사 결과를 AI가 끝까지 읽을 수 있게 줄였습니다. 보드 도구의 결과도 같은 내용을 더 짧게 전달해 보드 작업의 사용량이 줄어듭니다.</li>
+        <li>요소를 복사해 붙여 넣는 보드 도구가 도형 윤곽 때문에 실패하던 문제를 고쳤습니다.</li>
+        <li>AI가 보드를 고칠 때마다 쌓이던 사본을 정리합니다. 보드마다 현재 버전과 바로 이전으로 되돌릴 사본만 남기고, 나머지는 앱을 켤 때와 요청이 끝날 때 휴지통으로 보냅니다.</li>
+      </ul>
+      <h3>알아 두세요</h3>
+      <ul>
+        <li>보드 목록에 있던 이전 버전은 가장 최근 것 하나만 남습니다. 지운 버전은 Mac 휴지통에서 되살릴 수 있습니다. 이전 답변에 걸린 오래된 버전 링크는 열리지 않을 수 있습니다.</li>
+        <li>다음 버전을 만든 뒤에 직접 고친 이전 버전, 보관한 수업의 보드, 아직 복구를 기다리는 작업은 정리하지 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.3/SAYU-0.12.3.dmg" length="378495911" type="application/octet-stream" sparkle:edSignature="Om45lVQTe0Cimr4T2gnP79PY5QLoa85e/fzEbNg7pzg9cBzQpFL1SODW8DeZVsOgfzAKpewqCTbcQOnjWDOjCA=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.2</title>
+      <pubDate>Mon, 16 Nov 2026 12:40:21 +0000</pubDate>
+      <sparkle:version>1202</sparkle:version>
+      <sparkle:shortVersionString>0.12.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-16">2026년 11월 16일</time> · AI 사용량 줄이기 2단계</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>한 수업의 대화가 길어져 AI가 다시 읽는 양이 일정 크기를 넘으면, 다음 질문에서 대화를 새로 정리해 이어 갑니다. 앱이 수업 기록과 최근 대화를 다시 전달합니다. 보드 만들기·고치기처럼 AI를 여러 번 부르는 작업이 긴 대화 뒤에 와도 구독 사용량이 크게 늘지 않습니다.</li>
+        <li>같은 대화에서 이미 받은 다른 차시 기록 같은 참고 자료를, 중간에 다른 질문을 했다는 이유로 다시 받지 않습니다.</li>
+      </ul>
+      <h3>알아 두세요</h3>
+      <ul>
+        <li>대화를 새로 정리한 뒤에는 AI가 앞서 도구로 본 보드 화면이나 자료 전문을 기억하지 않습니다. 필요하면 다시 확인합니다. 그 질문만 답이 조금 늦을 수 있습니다.</li>
+        <li>이번 업데이트로 진행 중인 대화가 처음부터 다시 정리되지는 않습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.2/SAYU-0.12.2.dmg" length="382971649" type="application/octet-stream" sparkle:edSignature="sKJxgb9pQPD1WkUVTyRwisfPQJ1JSjlpYoO8wcIz8hQ1PEODafUAUUa7Kh+avNxSIChRQzTgrvbz3seFmf2MDg=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.1</title>
+      <pubDate>Mon, 16 Nov 2026 06:27:08 +0000</pubDate>
+      <sparkle:version>1201</sparkle:version>
+      <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-16">2026년 11월 16일</time> · AI 사용량 줄이기 1단계</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>대화를 이어 갈 때 AI가 이미 받은 작업 지침, 수업 기록, 메모를 매번 다시 받지 않습니다. 바뀐 부분만 새로 받습니다. 같은 대화에서 쓰는 구독 사용량이 줄어듭니다.</li>
+        <li>AI가 직접 수업 기록에 적은 내용은 다음 질문 때 다시 보내지 않습니다. 선생님이 그 뒤에 고친 기록은 그대로 새로 보냅니다.</li>
+      </ul>
+      <h3>알아 두세요</h3>
+      <ul>
+        <li>업데이트 뒤 수업마다 첫 질문에서 AI가 대화를 한 번 새로 정리합니다. 앱이 그동안의 대화와 기록을 다시 전달하므로 이어서 쓰면 됩니다. 이때만 답이 조금 늦을 수 있습니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.1/SAYU-0.12.1.dmg" length="382986616" type="application/octet-stream" sparkle:edSignature="daIRBXHROiv9we60SO9Hn+bS7dzr/Q6Cltda09X+MWKdXAXZuFRRNw0EehhYu7dnoHPjRTuYjttStVvZz/HlBg=="/>
+    </item>
+    <item>
+      <title>SAYU 0.12.0</title>
+      <pubDate>Sun, 15 Nov 2026 12:26:06 +0000</pubDate>
+      <sparkle:version>1200</sparkle:version>
+      <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-15">2026년 11월 15일</time> · 정식 앱 이름표와 기록 폴더</p>
+      <h3>바뀐 것</h3>
+      <ul>
+        <li>앱의 이름표(식별자)와 수업 기록 폴더를 정식으로 바꿨습니다. 새 SAYU를 처음 열면 이전 체험판의 수업 기록을 그대로 가져옵니다. 이전 기록 폴더는 백업으로 남겨 둡니다.</li>
+        <li>이전 SAYU가 열려 있으면 먼저 종료해 달라고 안내합니다. 쓰는 중인 기록을 옮기지 않기 위해서입니다.</li>
+      </ul>
+      <h3>한 번만 해 주세요</h3>
+      <ul>
+        <li>0.11 체험판에서는 앱 안에서 바로 바꿀 수 없습니다. 앱이 새 버전을 알려 주면 <a href="https://donkey-haw.github.io/SAYU-app/download.html">내려받기</a>에서 한 번 받아 응용 프로그램 폴더의 SAYU를 바꿔 주세요. 그다음부터는 앱 안에서 업데이트됩니다.</li>
+        <li>처음 열 때 ‘그래도 열기’와 손쉬운 사용·Numbers 제어 권한을 한 번 다시 허용합니다.</li>
+      </ul>]]></description>
+      <sparkle:fullReleaseNotesLink>https://donkey-haw.github.io/SAYU-app/changelog.html</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Donkey-haw/SAYU-app/releases/download/v0.12.0/SAYU-0.12.0.dmg" length="378315001" type="application/octet-stream" sparkle:edSignature="rwRLRI6oxY36xOgn69voPQ1yTPZywq6WzcmesA5wyIseH7RDdUkuvdScyxVRiCd8YkurXz3bGlVMdORcbISQCQ=="/>
+    </item>
+  </channel>
+</rss>

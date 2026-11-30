@@ -4,16 +4,34 @@
 Each page starts with a JSON header in an HTML comment:
     <!--{"title": "...", "description": "...", "nav": "download"}-->
 The layout adds <head>, the navigation and the footer. `{{icon:name}}` inserts
-an inline SVG icon (one stroke family, drawn for this site). Deploy site/public.
+an inline SVG icon (one stroke family, drawn for this site).
+
+The releases come from one source, site/data/releases.json (docs/배포-사이트-계획.md, W1):
+- public/assets/release.js      the download buttons (newest release per platform)
+- `{{releases}}` in a page       the changelog entries of the new app (app "tauri")
+- public/updates/latest.json    what the new app reads to say a newer version is out
+- public/updates/appcast.xml    the old Mac app's Sparkle feed (src/updates/appcast-swift.xml,
+                                its signed items unchanged) with, once the new app is out, an
+                                informational item that points its users to the download page
+The build checks the release data and every link between the pages, and stops on a fault.
+Publish with site/publish.py.
 """
 import hashlib
+import html
 import json
+from email.utils import format_datetime
+from datetime import datetime, timezone
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / 'src/pages'
 OUT = ROOT / 'public'
+DATA = ROOT / 'data/releases.json'
+# The old Mac app's Sparkle feeds, their signed items as published: 0.12.x reads
+# updates/appcast.xml, the 0.11.x alpha the site's root appcast.xml.
+FEEDS = {'updates/appcast.xml': ROOT / 'src/updates/appcast-swift.xml', 'appcast.xml': ROOT / 'src/updates/appcast-alpha.xml'}
 EMAIL = 'jonyeock@gmail.com'
 SITE_URL = 'https://donkey-haw.github.io/SAYU-app/'
 
@@ -49,8 +67,10 @@ def icon(name, size=20, cls='icon'):
 
 
 # Section links of the intro page, then the reading pages.
-SECTIONS = [('features', '주요 기능'), ('flow', '이용 과정'), ('examples', '활용 예시'), ('faq', '자주 묻는 질문')]
-PAGES = [('guide', 'guide.html', '도움말'), ('pilot', 'pilot.html', '파일럿')]
+SECTIONS = [('features', '주요 기능'), ('flow', '이용 과정'), ('examples', '활용 예시')]
+PAGES = [('guide', 'guide.html', '사용 설명서'), ('faq', 'faq.html', '자주 묻는 질문'), ('pilot', 'pilot.html', '시험 배포 참여')]
+# The report form (문의·신고). Empty: the support page offers mail only.
+FORM_URL = ''
 
 LAYOUT = '''<!doctype html>
 <html lang="ko">
@@ -72,6 +92,7 @@ LAYOUT = '''<!doctype html>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css?v={css_v}">
+<script src="assets/release.js?v={release_v}" defer></script>
 <script src="assets/site.js?v={js_v}" defer></script>
 </head>
 <body class="page-{nav}">
@@ -90,16 +111,16 @@ LAYOUT = '''<!doctype html>
 <footer class="foot">
   <div class="foot-in">
     <div class="foot-brand"><a class="brand" href="./"><img src="assets/img/sayu-mark.svg" alt="" width="22" height="19">SAYU</a>
-      <p>선생님의 생각과 AI가 만나 그리는 수업. 교사 파일럿 체험판.</p></div>
+      <p>선생님의 생각에서 시작하는 수업 설계. Mac·Windows 시험 배포판.</p></div>
     <nav class="foot-cols" aria-label="바닥글">
-      <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a></div>
-      <div><h2>도움</h2><a href="guide.html">도움말</a><a href="pilot.html">파일럿 참여</a><a href="mailto:{email}">문의하기</a></div>
-      <div><h2>정책</h2><a href="privacy.html">개인정보 안내</a><a href="terms.html">체험판 이용 조건</a></div>
+      <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a><a href="known-issues.html">알려진 문제</a></div>
+      <div><h2>도움</h2><a href="guide.html">사용 설명서</a><a href="faq.html">자주 묻는 질문</a><a href="support.html">문의·문제 알리기</a><a href="pilot.html">시험 배포 참여</a></div>
+      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a></div>
     </nav>
   </div>
   <div class="foot-legal">
     <span>© 2026 SAYU</span>
-    <span>Apple, Mac, Numbers는 Apple Inc.의 상표입니다. ChatGPT는 OpenAI, Claude는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없습니다.</span>
+    <span>Apple, Mac, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
   </div>
 </footer>
 </body>
@@ -115,22 +136,217 @@ def version(path):
 
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
-    css_v, js_v = version('assets/site.css'), version('assets/site.js')
+    data = load_releases()
+    write_release_outputs(data)
+    css_v, js_v, release_v = version('assets/site.css'), version('assets/site.js'), version('assets/release.js')
+    entries = changelog_entries(data)
+    # A page removed or renamed in src/pages goes from public/ too (else links to it would pass).
+    for stale in OUT.glob('*.html'):
+        if not (SRC / stale.name).exists():
+            stale.unlink()
+    current = ' aria-current="page"'
     for page in sorted(SRC.glob('*.html')):
-        text = page.read_text()
-        header = re.match(r'<!--(\{.*?\})-->\n', text, re.S)
+        text = page.read_text(encoding='utf-8')
+        header = re.match(r'<!--(\{.*?\})-->\r?\n', text, re.S)
+        if not header:
+            fail(f'{page.name}: 첫 줄에 <!--{{"title": ...}}--> 머리가 없습니다.')
         meta = json.loads(header.group(1))
         body = text[header.end():]
         body = re.sub(r'\{\{icon:(\w+)(?::(\d+))?\}\}', lambda m: icon(m.group(1), int(m.group(2) or 20)), body)
-        body = body.replace('{{email}}', EMAIL)
+        body = body.replace('{{email}}', EMAIL).replace('{{releases}}', entries)
+        body = re.sub(r'<!--form-->(.*?)<!--/form-->', lambda m: m.group(1).replace('{{form}}', FORM_URL) if FORM_URL else '', body, flags=re.S)
         here = meta.get('nav')
         prefix = '' if page.stem == 'index' else './'
         sections = ''.join(f'<a href="{prefix}#{key}">{label}</a>' for key, label in SECTIONS)
-        pages = ''.join(f'<a href="{href}"{" aria-current=\"page\"" if key == here else ""}>{label}</a>' for key, href, label in PAGES)
+        pages = ''.join(f'<a href="{href}"{current if key == here else ""}>{label}</a>' for key, href, label in PAGES)
         url = SITE_URL + ('' if page.stem == 'index' else page.name)
-        html = LAYOUT.format(css_v=css_v, js_v=js_v, site=SITE_URL, url=url, title=meta['title'], description=meta['description'], nav=meta.get('nav', page.stem), sections=sections, pages=pages, download=icon('download', 16), body=body, email=EMAIL)
-        (OUT / page.name).write_text(html)
+        page_html = LAYOUT.format(css_v=css_v, js_v=js_v, release_v=release_v, site=SITE_URL, url=url, title=html.escape(meta['title']), description=html.escape(meta['description']), nav=meta.get('nav', page.stem), sections=sections, pages=pages, download=icon('download', 16), body=body, email=EMAIL)
+        if page.stem == '404':
+            # Served for any missing path, also deep ones: the links resolve from the site's root.
+            page_html = page_html.replace('<head>\n', f'<head>\n<base href="{SITE_URL}">\n', 1)
+        (OUT / page.name).write_text(page_html, encoding='utf-8')
         print('built', page.name)
+    write_crawl_files()
+    check_links()
+
+
+def write_crawl_files():
+    pages = sorted(p.stem for p in SRC.glob('*.html') if p.stem != '404')
+    urls = ''.join(f'  <url><loc>{SITE_URL}{"" if p == "index" else p + ".html"}</loc></url>\n' for p in pages)
+    # No robots.txt: under donkey-haw.github.io/SAYU-app/ crawlers would not read it (only the
+    # host's root counts); the sitemap can be given to a search console directly.
+    (OUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding='utf-8')
+
+
+# ---- Releases ---------------------------------------------------------------------------
+
+PLATFORMS = {'mac': 'macOS (Apple Silicon)', 'windows': 'Windows (x64)'}
+
+
+def fail(message):
+    sys.exit(f'build.py: {message}')
+
+
+def parse_version(text):
+    if not re.fullmatch(r'\d+\.\d+\.\d+', text):
+        fail(f'판 번호 {text!r}는 0.15.0 같은 꼴이어야 합니다.')
+    return tuple(int(p) for p in text.split('.'))
+
+
+def load_releases():
+    """releases.json, checked: newest first, one entry per version, each file complete."""
+    data = json.loads(DATA.read_text(encoding='utf-8'))
+    releases = data['releases']
+    versions = [parse_version(r['version']) for r in releases]
+    if versions != sorted(versions, reverse=True) or len(set(versions)) != len(versions):
+        fail('releases.json의 판은 새 판부터 한 번씩만 적어야 합니다.')
+    for r in releases:
+        where = f"releases.json {r['version']}"
+        datetime.strptime(r['date'], '%Y-%m-%d')
+        if r.get('app') not in ('tauri', 'swift') or r.get('channel') not in ('stable', 'test'):
+            fail(f'{where}: app은 tauri/swift, channel은 stable/test여야 합니다.')
+        if r['app'] == 'tauri' and (not r.get('title') or not r.get('changes')):
+            fail(f'{where}: 새 앱의 판에는 title과 changes(소제목별 목록)가 있어야 합니다.')
+        if r['app'] == 'tauri' and r['channel'] == 'stable' and not r.get('files'):
+            # latest.json and the old app's notice would announce a version nobody can download.
+            fail(f'{where}: 사이트에 올리는 판(stable)에는 설치 파일(files)이 있어야 합니다.')
+        for f in r.get('files', []):
+            if f.get('platform') not in PLATFORMS:
+                fail(f"{where}: platform은 {'/'.join(PLATFORMS)} 중 하나여야 합니다.")
+            if not re.fullmatch(r'[0-9a-f]{64}', f.get('sha256', '')) or not isinstance(f.get('size'), int) or f['size'] <= 0:
+                fail(f"{where}: {f.get('name')}의 size·sha256이 없거나 잘못됐습니다.")
+            if not f.get('name') or '/' in f['name']:
+                fail(f'{where}: 파일 이름이 잘못됐습니다.')
+    return data
+
+
+def file_url(data, release, f):
+    return f"https://github.com/{data['repository']}/releases/download/v{release['version']}/{f['name']}"
+
+
+def megabytes(size):
+    return f'{round(size / 1_000_000)}MB'
+
+
+def date_label(text):
+    d = datetime.strptime(text, '%Y-%m-%d')
+    return f'{d.year}년 {d.month}월 {d.day}일'
+
+
+def stable(data):
+    return [r for r in data['releases'] if r['channel'] == 'stable']
+
+
+def write_release_outputs(data):
+    # Download buttons: the newest stable release that has a file for each platform.
+    downloads = {}
+    for platform in PLATFORMS:
+        for r in stable(data):
+            f = next((f for f in r.get('files', []) if f['platform'] == platform), None)
+            if f:
+                label = f"{r['version']}{' 체험판' if r['app'] == 'swift' else ''}"
+                downloads[platform] = {'url': file_url(data, r, f), 'version': label, 'date': r['date'],
+                                       'size': megabytes(f['size']), 'sha256': f['sha256'], 'name': PLATFORMS[platform]}
+                break
+    (OUT / 'assets').mkdir(parents=True, exist_ok=True)
+    (OUT / 'assets/release.js').write_text(
+        '// Made by site/build.py from site/data/releases.json. Do not edit.\n'
+        f'window.SAYU_RELEASE = {json.dumps(downloads, ensure_ascii=False, indent=2)};\n', encoding='utf-8')
+    # The new app's update check.
+    updates = OUT / 'updates'
+    updates.mkdir(parents=True, exist_ok=True)
+    latest = next((r for r in stable(data) if r['app'] == 'tauri'), None)
+    if latest:
+        (updates / 'latest.json').write_text(json.dumps({
+            'version': latest['version'], 'date': latest['date'], 'title': latest['title'],
+            'notes': data['site'] + 'changelog.html#v' + latest['version'].replace('.', '-'),
+            'download': data['site'] + 'download.html',
+            'files': {f['platform']: {'url': file_url(data, latest, f), 'size': f['size'], 'sha256': f['sha256']} for f in latest.get('files', [])},
+        }, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    else:
+        (updates / 'latest.json').unlink(missing_ok=True)
+    for published, source in FEEDS.items():
+        (OUT / published).write_text(swift_feed(data, latest, source), encoding='utf-8')
+
+
+def changes_html(release, level='h3'):
+    parts = []
+    for heading, items in release['changes'].items():
+        parts.append(f'<{level}>{html.escape(heading)}</{level}>')
+        parts.append('<ul>' + ''.join(f'<li>{html.escape(i)}</li>' for i in items) + '</ul>')
+    return '\n      '.join(parts)
+
+
+def changelog_entries(data):
+    sections = []
+    for r in stable(data):
+        if r['app'] != 'tauri':
+            continue
+        anchor = 'v' + r['version'].replace('.', '-')
+        sections.append(f'''<section id="{anchor}">
+      <h2>{r['version']}</h2>
+      <p><time datetime="{r['date']}">{date_label(r['date'])}</time> · {html.escape(r['title'])}</p>
+      {changes_html(r)}
+    </section>''')
+    return '\n    '.join(sections)
+
+
+def swift_feed(data, latest, source):
+    """One of the old Mac app's feeds. With the new app out, one informational item first:
+    Sparkle shows the notes and a button to the download page, and installs nothing (another
+    identifier and signature; the teacher installs the new app over it)."""
+    feed = source.read_text(encoding='utf-8')
+    if not latest:
+        return feed
+    major, minor, patch = parse_version(latest['version'])
+    when = datetime.strptime(latest['date'], '%Y-%m-%d').replace(hour=9, tzinfo=timezone.utc)
+    # The same look as the feed's own notes (their <style>: dark mode, the system font).
+    style = re.search(r'<!\[CDATA\[(<style>.*?</style>)', feed, re.S)
+    notes = ((style.group(1) if style else '')
+             + f'<p class="date"><time datetime="{latest["date"]}">{date_label(latest["date"])}</time> · {html.escape(latest["title"])}</p>'
+             f'<p>새 SAYU가 나왔습니다({latest["version"]}). 이 앱 안에서는 바로 설치되지 않습니다. '
+             '내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. '
+             '처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p>'
+             + changes_html(latest))
+    item = f'''    <item>
+      <title>SAYU {latest['version']}</title>
+      <pubDate>{format_datetime(when)}</pubDate>
+      <sparkle:version>{major * 10000 + minor * 100 + patch}</sparkle:version>
+      <sparkle:shortVersionString>{latest['version']}</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:informationalUpdate></sparkle:informationalUpdate>
+      <link>{data['site']}download.html#from-old-app</link>
+      <description><![CDATA[{notes}]]></description>
+    </item>
+'''
+    marker = re.search(r'^\s*<language>ko</language>\r?\n', feed, re.M)
+    if not marker:
+        fail(f'{source.name}에서 <language> 줄을 찾지 못했습니다.')
+    return feed[:marker.end()] + item + feed[marker.end():]
+
+
+# ---- Links ------------------------------------------------------------------------------
+
+def check_links():
+    """Every href between the pages points at a page that exists and an id on it."""
+    pages = {p.name: p.read_text(encoding='utf-8') for p in OUT.glob('*.html')}
+    ids = {name: set(re.findall(r'\sid="([^"]+)"', text)) for name, text in pages.items()}
+    faults = []
+    for name, text in pages.items():
+        for href in re.findall(r'href="([^"]+)"', text):
+            if re.match(r'(https?:|mailto:|data:)', href) or href.startswith('assets/') or href.endswith(('.svg', '.png', '.xml', '.json', '.css')):
+                continue
+            target, _, anchor = href.partition('#')
+            if target in ('./', '.') or target.startswith('./'):
+                target = target[2:] or 'index.html'  # "./" and "./#flow": the first page
+            target = target or name
+            if target not in pages:
+                faults.append(f'{name}: {href} (페이지 없음)')
+            elif anchor and anchor not in ids[target]:
+                faults.append(f'{name}: {href} (#{anchor} 없음)')
+    if faults:
+        fail('깨진 링크:\n  ' + '\n  '.join(faults))
+    print('links ok', sum(len(re.findall(r'href=', t)) for t in pages.values()))
 
 
 if __name__ == '__main__':
