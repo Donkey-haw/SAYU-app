@@ -1,19 +1,19 @@
 {
-  "version": "0.15.0",
+  "version": "0.15.1",
   "date": "2026-11-30",
-  "title": "새 SAYU: Mac과 Windows, 대화와 탭, 앱 보드",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-15-0",
+  "title": "앱 안에서 업데이트",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-15-1",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.0/SAYU-0.15.0.dmg",
-      "size": 109402604,
-      "sha256": "dd1812a3eb0fae35cff67ef65a634dae69785f33bc13d5fc3070a3af1fa20264"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.1/SAYU-0.15.1.dmg",
+      "size": 111017016,
+      "sha256": "68f60512955ddfcff12ac0f88b1f1453d4be3ca4e81a56060c8d75dde1de75c6"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.0/SAYU_0.15.0_x64-setup.exe",
-      "size": 65466610,
-      "sha256": "e9eb9a1e39fcf54b390c0a59e2a00fd90e171ca010d9b6e493e3e282b476bd19"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.1/SAYU_0.15.1_x64-setup.exe",
+      "size": 66579605,
+      "sha256": "f10fc3e9c1c91e812670dece5450721eb927155fb6aaacba930d70e4b51bbf93"
     }
   }
 }

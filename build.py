@@ -10,6 +10,8 @@ The releases come from one source, site/data/releases.json (docs/배포-사이�
 - public/assets/release.js      the download buttons (newest release per platform)
 - `{{releases}}` in a page       the changelog entries of the new app (app "tauri")
 - public/updates/latest.json    what the new app reads to say a newer version is out
+- public/updates/updater.json   what its updater reads to install it: each platform's signed file
+                                (a file with `signature`; Mac's is the role "update" .app.tar.gz)
 - public/updates/appcast.xml    the old Mac app's Sparkle feed (src/updates/appcast-swift.xml,
                                 its signed items unchanged) with, once the new app is out, an
                                 informational item that points its users to the download page
@@ -181,6 +183,8 @@ def write_crawl_files():
 # ---- Releases ---------------------------------------------------------------------------
 
 PLATFORMS = {'mac': 'macOS (Apple Silicon)', 'windows': 'Windows (x64)'}
+# The updater's names for them (Tauri's updater: <os>-<arch>).
+UPDATER_TARGETS = {'mac': 'darwin-aarch64', 'windows': 'windows-x86_64'}
 
 
 def fail(message):
@@ -217,7 +221,30 @@ def load_releases():
                 fail(f"{where}: {f.get('name')}의 size·sha256이 없거나 잘못됐습니다.")
             if not f.get('name') or '/' in f['name']:
                 fail(f'{where}: 파일 이름이 잘못됐습니다.')
+            if f.get('role', 'download') not in ('download', 'update'):
+                fail(f"{where}: {f['name']}의 role은 download(내려받기 단추)나 update(앱 안 업데이트 전용)여야 합니다.")
+            if f.get('role') == 'update' and 'signature' not in f:
+                fail(f"{where}: 업데이트 전용 파일 {f['name']}에는 signature가 있어야 합니다.")
+            if 'signature' in f and not valid_signature(f['signature']):
+                fail(f"{where}: {f['name']}의 signature가 업데이트 서명(scripts/sign_update.py의 .sig 내용)이 아닙니다.")
+            # Only what the app's updater can install: Mac's app archive, Windows' installer.
+            installable = {'mac': ('.app.tar.gz',), 'windows': ('-setup.exe', '.msi')}.get(f['platform'], ())
+            if 'signature' in f and not f['name'].endswith(installable):
+                fail(f"{where}: {f['name']}에는 signature를 둘 수 없습니다. 앱 안 업데이트는 Mac은 .app.tar.gz, Windows는 설치 파일(-setup.exe·.msi)만 설치합니다.")
+        signed = [f['platform'] for f in r.get('files', []) if 'signature' in f]
+        if len(signed) != len(set(signed)):
+            fail(f'{where}: 한 플랫폼에 서명된 업데이트 파일은 하나여야 합니다.')
     return data
+
+
+def valid_signature(text):
+    """A .sig as scripts/sign_update.py writes it: base64 of a minisign signature."""
+    import base64, binascii
+    try:
+        decoded = base64.b64decode(text, validate=True).decode('utf-8')
+    except (binascii.Error, UnicodeDecodeError):
+        return False
+    return decoded.startswith('untrusted comment:') and 'trusted comment:' in decoded
 
 
 def file_url(data, release, f):
@@ -242,7 +269,7 @@ def write_release_outputs(data):
     downloads = {}
     for platform in PLATFORMS:
         for r in stable(data):
-            f = next((f for f in r.get('files', []) if f['platform'] == platform), None)
+            f = next((f for f in r.get('files', []) if f['platform'] == platform and f.get('role', 'download') == 'download'), None)
             if f:
                 label = f"{r['version']}{' 체험판' if r['app'] == 'swift' else ''}"
                 downloads[platform] = {'url': file_url(data, r, f), 'version': label, 'date': r['date'],
@@ -261,10 +288,23 @@ def write_release_outputs(data):
             'version': latest['version'], 'date': latest['date'], 'title': latest['title'],
             'notes': data['site'] + 'changelog.html#v' + latest['version'].replace('.', '-'),
             'download': data['site'] + 'download.html',
-            'files': {f['platform']: {'url': file_url(data, latest, f), 'size': f['size'], 'sha256': f['sha256']} for f in latest.get('files', [])},
+            # The download buttons' files only (an update-only archive is not an installer).
+            'files': {f['platform']: {'url': file_url(data, latest, f), 'size': f['size'], 'sha256': f['sha256']}
+                      for f in latest.get('files', []) if f.get('role', 'download') == 'download'},
         }, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     else:
         (updates / 'latest.json').unlink(missing_ok=True)
+    # The installed app's updater (자동 업데이트): the newest version's signed file per platform.
+    signed = [f for f in (latest or {}).get('files', []) if 'signature' in f]
+    if signed:
+        (updates / 'updater.json').write_text(json.dumps({
+            'version': latest['version'],
+            'notes': latest['title'],
+            'pub_date': f"{latest['date']}T00:00:00Z",
+            'platforms': {UPDATER_TARGETS[f['platform']]: {'signature': f['signature'], 'url': file_url(data, latest, f)} for f in signed},
+        }, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    else:
+        (updates / 'updater.json').unlink(missing_ok=True)
     for published, source in FEEDS.items():
         (OUT / published).write_text(swift_feed(data, latest, source), encoding='utf-8')
 
