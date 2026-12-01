@@ -4,6 +4,42 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.16.1",
+      "date": "2026-12-01",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "Windows 화면 정리",
+      "changes": {
+        "바뀐 것": [
+          "Windows에서 창 위의 메뉴 줄(파일·편집·보기…)을 없앴습니다. 단축키(Ctrl+N 새 수업, Ctrl+, 설정, Ctrl+L 입력창, Ctrl+. 응답 중단, Ctrl+Alt+S 사이드바, Ctrl+Alt+0 수업 문서, F1 도움말, F11 전체 화면, Ctrl+Q 종료)는 그대로 됩니다.",
+          "설정 › 정보와 업데이트에서 'SAYU 도움말'과 '처음 사용 안내 다시 보기'를 열 수 있습니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.16.1.dmg",
+          "size": 111054540,
+          "sha256": "f9baaf8f805da46297a69951115a31232d575a49f4796d062809fed1c199d505"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.16.1.app.tar.gz",
+          "size": 111538343,
+          "sha256": "a798819697c7b23714b7c10cf7cf19727a50d53cb124d890a4a1b55424df2546",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVlVOFoyNitXNFBNMjFTaGlONDY0TWliTktEVkxyaVdBSE9icHl6alJKcC80OHFLSGVkZkRHTDcwWVJCY08yMUFuc0Q4THNBZW4vNnNEMTRjY0dWS2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAzODY2CWZpbGU6U0FZVS0wLjE2LjEuYXBwLnRhci5negppazByTE50bVVrdkVQRlZxeERjaE5DUFJLSFdwOTJ3eklUSGlEd2xTS29uUUIzdkxoV2twR2gvT0ZwS0hqVEE4RWtWLzJud3IxNExwM0xQZ2VjbGxBdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.16.1_x64-setup.exe",
+          "size": 66546711,
+          "sha256": "68b72229bfa49bfadbbd9b67b72f6bfe90e2aa270d5faeb17e5d15ad6bf3ac1f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVFRNGdSZk0yTHQyemtjSkV1bkNZbGVBM0Q4N001WURsN0tHMmVocDlLb0EwZ1FXb0JJQlJrQjcyWXpVNTZiK2NNRXlPSW9DRGRqQS9PeWNmZHh3M2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA1MTkxCWZpbGU6U0FZVV8wLjE2LjFfeDY0LXNldHVwLmV4ZQpsMGJ6b1RsM0dCQkxPdEZ5Vkd4YjliWVFOLzAxYXRYQ0xTOTAwOEpxdnF4MDZRMExsc0VKMWQwcTJUNy80aXJ0RmJVaTk3YWhSM1N3KzVoN2pReW9CZz09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.16.0",
       "date": "2026-12-01",
       "app": "tauri",
