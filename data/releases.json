@@ -4,6 +4,48 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.16.0",
+      "date": "2026-12-01",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "학습지 용지(A4 등)",
+      "changes": {
+        "바뀐 것": [
+          "앱 보드의 시트를 화이트보드 대신 용지(A4·A3·B4·B5·레터나 직접 정한 크기)로 쓸 수 있습니다. 한 시트에 같은 크기의 쪽이 위아래로 이어지고, 여백 점선과 쪽 번호가 보입니다.",
+          "시트 탭 옆 ＋에서 '새 학습지 · A4 세로'처럼 바로 만들고, 아무것도 고르지 않으면 포맷 패널에서 용지·방향·여백·쪽 수를 바꿉니다.",
+          "PDF로 저장·인쇄하면 학습지 시트는 쪽마다 그 용지 한 장으로 나갑니다. 용지 밖·쪽 경계에 걸친 객체를 알려 주고, 옆으로 나간 글상자·그림은 '여백 안으로 맞추기'로 들여옵니다.",
+          "AI에게 \"A4 학습지로 만들어 줘\"처럼 부탁하면 용지 시트로 만듭니다."
+        ],
+        "알려진 문제": [
+          "용지 시트가 든 보드는 0.16.0 이상에서 열립니다. 여러 컴퓨터에서 쓰면 모두 0.16.0으로 올려 주세요.",
+          "Numbers 파일에는 용지 없이 같은 자리로 들어갑니다. Numbers에서 시트 이름을 바꾸고 다시 가져오면 그 시트는 화이트보드로 돌아옵니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.16.0.dmg",
+          "size": 111049064,
+          "sha256": "ca060cf8f57852cfffcbecb5fc1bb77b4f23f78b5b284379fc5a79960a96939f"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.16.0.app.tar.gz",
+          "size": 111530655,
+          "sha256": "ef50524fb290d57f944b7a5dc354d3c106da2402f850c186a12bb972c9c21d02",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVo0czczK0NQRDk1NzRTMnpKclNOa3FwM3BCRENwWmgraDVISlpxT1VBang2Ly9mVGNLOWhkRTJFaWZtcmRXQ0x5NHlLd0t6NTdVRnVldzQzWUpySGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyNDEwCWZpbGU6U0FZVS0wLjE2LjAuYXBwLnRhci5negpoeXlNOFhTM1BiSFJtS1F4Y2pWcGpzTWxuclBmRUI5bm55Z2hiK3dtcE5uNXNsV2h4VFpQTWtYSkR3bUljTHR0NVNXL2JKeHhSeWgyekJnUU9TWHhDQT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.16.0_x64-setup.exe",
+          "size": 66559089,
+          "sha256": "033f5056296c1820916cc69ff12209da89c72ee642c4ae05f66b90eb4e4bdf55",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVFjUWpvV0xsRmxQa1JUaUVJVmlKdVVxaEtHeENHcDkvY0dOdGRUcWxpTU5Mci9WcUJvMnlqZ28xeVdPUG15SDN2dUhuUFZMcFJqaVZVUXVPMnF0REFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk0Mzk5CWZpbGU6U0FZVV8wLjE2LjBfeDY0LXNldHVwLmV4ZQptMWRHU2lMQ05tL3ZjdndydXdiSXB0bktGZVlxYmhFRmtLK3I1TytVcW1NOFZnQzhSRkltVnBHeFlXQlRzRFBNaERML2hzOE1BNXBDQ0F4VXhkQTZCQT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.15.1",
       "date": "2026-11-30",
       "app": "tauri",

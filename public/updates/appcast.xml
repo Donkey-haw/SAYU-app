@@ -5,17 +5,17 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.15.1</title>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1501</sparkle:version>
-      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <title>SAYU 0.16.0</title>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <sparkle:version>1600</sparkle:version>
+      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-11-30">2026년 11월 30일</time> · 앱 안에서 업데이트</p><p>새 SAYU가 나왔습니다(0.15.1). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>새 버전이 나오면 &#x27;지금 업데이트&#x27;를 눌러 SAYU 안에서 받아 설치합니다. 받은 파일의 서명을 확인한 뒤에만 설치하고, 끝나면 SAYU를 다시 엽니다. 저절로 설치하지는 않습니다.</li><li>AI가 일하는 중이거나 앱 보드가 열려 있거나 자료 등록·백업 같은 작업이 진행 중이면 끝난 뒤에 업데이트합니다.</li></ul>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-01">2026년 12월 1일</time> · 학습지 용지(A4 등)</p><p>새 SAYU가 나왔습니다(0.16.0). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>앱 보드의 시트를 화이트보드 대신 용지(A4·A3·B4·B5·레터나 직접 정한 크기)로 쓸 수 있습니다. 한 시트에 같은 크기의 쪽이 위아래로 이어지고, 여백 점선과 쪽 번호가 보입니다.</li><li>시트 탭 옆 ＋에서 &#x27;새 학습지 · A4 세로&#x27;처럼 바로 만들고, 아무것도 고르지 않으면 포맷 패널에서 용지·방향·여백·쪽 수를 바꿉니다.</li><li>PDF로 저장·인쇄하면 학습지 시트는 쪽마다 그 용지 한 장으로 나갑니다. 용지 밖·쪽 경계에 걸친 객체를 알려 주고, 옆으로 나간 글상자·그림은 &#x27;여백 안으로 맞추기&#x27;로 들여옵니다.</li><li>AI에게 &quot;A4 학습지로 만들어 줘&quot;처럼 부탁하면 용지 시트로 만듭니다.</li></ul>
       <h3>알려진 문제</h3>
-      <ul><li>0.15.0을 쓰고 있다면 이번 한 번은 내려받기 페이지에서 받아 덮어 설치해 주세요. 0.15.1부터는 다음 판을 앱 안에서 업데이트합니다.</li></ul>]]></description>
+      <ul><li>용지 시트가 든 보드는 0.16.0 이상에서 열립니다. 여러 컴퓨터에서 쓰면 모두 0.16.0으로 올려 주세요.</li><li>Numbers 파일에는 용지 없이 같은 자리로 들어갑니다. Numbers에서 시트 이름을 바꾸고 다시 가져오면 그 시트는 화이트보드로 돌아옵니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.18</title>

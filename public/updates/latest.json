@@ -1,19 +1,19 @@
 {
-  "version": "0.15.1",
-  "date": "2026-11-30",
-  "title": "앱 안에서 업데이트",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-15-1",
+  "version": "0.16.0",
+  "date": "2026-12-01",
+  "title": "학습지 용지(A4 등)",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-16-0",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.1/SAYU-0.15.1.dmg",
-      "size": 111017016,
-      "sha256": "68f60512955ddfcff12ac0f88b1f1453d4be3ca4e81a56060c8d75dde1de75c6"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.16.0/SAYU-0.16.0.dmg",
+      "size": 111049064,
+      "sha256": "ca060cf8f57852cfffcbecb5fc1bb77b4f23f78b5b284379fc5a79960a96939f"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.15.1/SAYU_0.15.1_x64-setup.exe",
-      "size": 66579605,
-      "sha256": "f10fc3e9c1c91e812670dece5450721eb927155fb6aaacba930d70e4b51bbf93"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.16.0/SAYU_0.16.0_x64-setup.exe",
+      "size": 66559089,
+      "sha256": "033f5056296c1820916cc69ff12209da89c72ee642c4ae05f66b90eb4e4bdf55"
     }
   }
 }
