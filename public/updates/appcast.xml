@@ -5,15 +5,17 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.16.1</title>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1601</sparkle:version>
-      <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
+      <title>SAYU 0.17.0</title>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <sparkle:version>1700</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-01">2026년 12월 1일</time> · Windows 화면 정리</p><p>새 SAYU가 나왔습니다(0.16.1). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>Windows에서 창 위의 메뉴 줄(파일·편집·보기…)을 없앴습니다. 단축키(Ctrl+N 새 수업, Ctrl+, 설정, Ctrl+L 입력창, Ctrl+. 응답 중단, Ctrl+Alt+S 사이드바, Ctrl+Alt+0 수업 문서, F1 도움말, F11 전체 화면, Ctrl+Q 종료)는 그대로 됩니다.</li><li>설정 › 정보와 업데이트에서 &#x27;SAYU 도움말&#x27;과 &#x27;처음 사용 안내 다시 보기&#x27;를 열 수 있습니다.</li></ul>]]></description>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-03">2026년 12월 3일</time> · 가지고 있는 Numbers 파일 열어 고치기</p><p>새 SAYU가 나왔습니다(0.17.0). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>가지고 있는 Numbers 파일을 열어 고칠 수 있습니다(Mac은 파일 › Numbers 파일 열기, Windows는 사이드바의 &#x27;Numbers 파일 열기&#x27; 단추나 Ctrl+O). 따로 창에서 앱 보드로 열리고, 저장하면 그 파일에 바로 씁니다. 쓰기 전의 파일은 앱 데이터에 남깁니다.</li><li>고친 것만 그 파일에 쓰고, 고치지 않은 객체(차트·그림·도형·수식 등)는 원래 파일 그대로 둡니다. 표는 값을 고친 칸만 쓰므로 Numbers의 숫자·날짜 형식, 체크박스, 팝업 메뉴, 별점, 스테퍼가 그대로 남습니다.</li><li>몇천 행의 기록 표도 열고 고칩니다. 보드에서도 Numbers의 날짜·숫자 형식, 필터로 거르거나 숨긴 행·열, 다른 표를 읽는 수식(예: 학급명렬표::C)이 그대로 보입니다. 아주 긴 표가 있는 시트는 폭에 맞춰 열립니다.</li><li>큰 보드에서 고치기가 빨라졌습니다(객체 하나 옮기기 270ms → 60ms).</li><li>Numbers 날짜를 306일 이르게 읽던 오류를 고쳤습니다.</li></ul>
+      <h3>알려진 문제</h3>
+      <ul><li>숫자 형식·숨긴 행 같은 Numbers 표 정보가 든 보드는 0.17.0 이상에서만 열립니다.</li><li>차트, 일부 그림 채우기, 보드가 계산하지 못하는 함수(RANK·LOOKUP 등)는 아직 보드에서 고치지 못합니다. 고치지 않으면 파일에는 그대로 남고, 함수 칸은 Numbers가 마지막으로 계산한 값으로 둡니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.18</title>

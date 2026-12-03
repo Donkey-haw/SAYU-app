@@ -1,15 +1,15 @@
 {
-  "version": "0.16.1",
-  "notes": "Windows 화면 정리",
-  "pub_date": "2026-12-01T00:00:00Z",
+  "version": "0.17.0",
+  "notes": "가지고 있는 Numbers 파일 열어 고치기",
+  "pub_date": "2026-12-03T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVlVOFoyNitXNFBNMjFTaGlONDY0TWliTktEVkxyaVdBSE9icHl6alJKcC80OHFLSGVkZkRHTDcwWVJCY08yMUFuc0Q4THNBZW4vNnNEMTRjY0dWS2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAzODY2CWZpbGU6U0FZVS0wLjE2LjEuYXBwLnRhci5negppazByTE50bVVrdkVQRlZxeERjaE5DUFJLSFdwOTJ3eklUSGlEd2xTS29uUUIzdkxoV2twR2gvT0ZwS0hqVEE4RWtWLzJud3IxNExwM0xQZ2VjbGxBdz09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.16.1/SAYU-0.16.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVh2Vnd0SjBnS2FuQkR5T0g1emtDcFVhYk42NmZPT0xIWlp6cmVOc1pOVXRmVmpGekxhdVJMUG5POE1STlJtUkpBdjFYMVgvWW1vdVdWYTcyQi9mNEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU2MzA2CWZpbGU6U0FZVS0wLjE3LjAuYXBwLnRhci5negp4eURxc1BidWw0enVyYnk1NXJzRHc5andxcHZjUGtSTkJPU3JDVkp1d0J1RVdmUDVuV1FZdkJ5RVpCMm5XWk9tNHB1NENmdElEQ1NNdGMwQ01yRWhBQT09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.0/SAYU-0.17.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVFRNGdSZk0yTHQyemtjSkV1bkNZbGVBM0Q4N001WURsN0tHMmVocDlLb0EwZ1FXb0JJQlJrQjcyWXpVNTZiK2NNRXlPSW9DRGRqQS9PeWNmZHh3M2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA1MTkxCWZpbGU6U0FZVV8wLjE2LjFfeDY0LXNldHVwLmV4ZQpsMGJ6b1RsM0dCQkxPdEZ5Vkd4YjliWVFOLzAxYXRYQ0xTOTAwOEpxdnF4MDZRMExsc0VKMWQwcTJUNy80aXJ0RmJVaTk3YWhSM1N3KzVoN2pReW9CZz09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.16.1/SAYU_0.16.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWNsMjMzc3RORVFXTGx5d1FUQWxyZUVNeUVxSTF5RVhYVDVkNVpJU3RGSXhjd0VUSVpvTVlmT3BHNUpOQVk3VTRJMkFjSkFOWDM3MkdheEViUkZycXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3ODQ4CWZpbGU6U0FZVV8wLjE3LjBfeDY0LXNldHVwLmV4ZQpleU53MG5sVkZ6MGZINHBrTmEzNzEwMFo3U3JlcnNaOFBoWWdzb2Y0WThsK1c2WGdHbjBsSjY5OHl0bWlQdDUySWpSaGdBM3Bac3pPN1hRZFgyOW1EZz09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.0/SAYU_0.17.0_x64-setup.exe"
     }
   }
 }
