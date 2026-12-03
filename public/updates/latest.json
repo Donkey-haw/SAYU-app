@@ -1,19 +1,19 @@
 {
-  "version": "0.17.0",
+  "version": "0.17.1",
   "date": "2026-12-03",
-  "title": "가지고 있는 Numbers 파일 열어 고치기",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-0",
+  "title": "AI가 같은 일을 더 적은 입력으로",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-1",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.0/SAYU-0.17.0.dmg",
-      "size": 118214829,
-      "sha256": "3bcf818d53d42851bd95b53faf16bbcf68d740624a67ebf1d35067def17e1c13"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.1/SAYU-0.17.1.dmg",
+      "size": 118206676,
+      "sha256": "75be3b306c8e9d518f41ea5bb8486fa407b3fd07402e068b54dbaefae3659ca6"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.0/SAYU_0.17.0_x64-setup.exe",
-      "size": 72362434,
-      "sha256": "d7c7428b59a46460d7b9db73a4368470e1c8fc75f0cb5da9346d2c7fce925081"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.1/SAYU_0.17.1_x64-setup.exe",
+      "size": 72373904,
+      "sha256": "2fb73ce272d7c9e94b2a36c3d366ef4139c04adc2869a1d638c7d9748e9f161e"
     }
   }
 }
