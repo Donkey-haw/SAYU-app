@@ -4,6 +4,44 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.17.3",
+      "date": "2026-12-03",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "파일 대화도 수업 대화와 같은 입력창으로",
+      "changes": {
+        "바뀐 것": [
+          "파일 창의 대화 입력창을 수업 대화와 같게 바꿨습니다. 'AI · 모델 · 추론'을 창마다 고르고, 사용량 고리와 컨텍스트를 함께 봅니다.",
+          "입력창 위에 지금 보는 시트와 고른 객체가 보이고, 요청에도 함께 보냅니다. \"이것\", \"고른 것\"이라고 말하면 AI가 그 객체를 고칩니다.",
+          "파일 대화에도 '보드에 쓸 자료'(PDF·이미지 쪽)를 첨부할 수 있습니다.",
+          "수업 대화와 파일 대화를 거의 동시에 보내면 둘 다 시작되던 문제를 고쳤습니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.3.dmg",
+          "size": 118276521,
+          "sha256": "cb478f6ec14af1cea8b161204e373d7c7e9859516ec90cf732e7aa3d9668391d"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.3.app.tar.gz",
+          "size": 119270920,
+          "sha256": "244853f4c8fef77b4e6d17d94212f7abb958c559529c8d25e103772471901d67",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVNCVGJNRXN5S0lHWE83cCtyeXpxNTg4VnVDeHBuRWJJQU90RDJCb3g5blNCY2RucmMzSy9GUUFwZEdNTXRLbWhqVEVGTUtKbGF5VW92ejduT0V3eGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3NzA4CWZpbGU6U0FZVS0wLjE3LjMuYXBwLnRhci5negppMDhWZm8zdkI0VzhtWVRKSGZ5SklOOVpENm5jWGF0bS85MldZSjFmb1ZrMURYNURnSVgySktHa3VqNWthMlBMdmQ0OGlxKzF0V2tuS3l5QjRuRENBdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.17.3_x64-setup.exe",
+          "size": 72490703,
+          "sha256": "eab25a2cd1cb775d4efaa71dea9daea4bd2c9668562c62e3fce5ec95e0febb6b",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWVQMGtwdFVKSTZnd3FvSnlQQkp1NjFqUzQ4b1ZQZlJ1YlRndEs1c2QwTzdoMGRNTWlHMW1zYVZ4d2c5VEwzWDVNN2wvWERlMjJXWU1kZnU2bGdTSXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM4MTY5CWZpbGU6U0FZVV8wLjE3LjNfeDY0LXNldHVwLmV4ZQp5MVM1bkxQUSsvRmtjWU1TTHdkM1NvRHFNSkQxdEdreXI3QjhXT2J2cUpoNWJGdGhUTWJYaFhpcXd0Rk1kancvWDA0UWQ5L29HQjhjRExZUGljaDlBQT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.17.2",
       "date": "2026-12-03",
       "app": "tauri",
