@@ -4,6 +4,45 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.17.2",
+      "date": "2026-12-03",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "가지고 있는 Numbers 파일을 대화로 고치기",
+      "changes": {
+        "바뀐 것": [
+          "사이드바에 '보드'가 생겼습니다. '파일 열기…'(⌘O, Windows는 Ctrl+O)로 가지고 있는 Numbers 파일을 열고, 연 파일은 최근 10개까지 목록에 남습니다.",
+          "파일 창 오른쪽의 대화 칸에서 고칠 것을 말로 요청합니다. AI가 고친 것은 보드에 바로 보이고, 답 아래 '되돌리기'로 그 요청 전으로 돌아갑니다. 파일에는 저장할 때만 쓰고, 대화는 창을 닫으면 남지 않습니다.",
+          "AI가 표의 칸을 읽고 고치며 행·열을 넣고 뺍니다. 새 행·열은 옆 칸의 모양을 따릅니다.",
+          "보드 창의 'AI 수정'을 뺐습니다. 수업 보드는 수업 대화에서, 파일은 파일 창의 대화에서 고칩니다. 파일 창의 포맷 패널은 처음에 닫혀 있고 필요할 때 '포맷'으로 엽니다.",
+          "Windows에서 Codex·Claude Code '받기'가 인증서 확인 서버에 닿지 못하거나 받은 파일이 잠깐 잠겨 실패하던 것을 고쳤습니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.2.dmg",
+          "size": 118225834,
+          "sha256": "f91fd43371af03105a368c1ae498612aee2f69ae84debfd137c116de2267d502"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.2.app.tar.gz",
+          "size": 119217192,
+          "sha256": "6d9393625d678f02020674dbaea5bd7b35ec2f9f74f5c89da38b67ee5cf3962e",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWFhcXhUbm1ZbFNNZVlRNThsYVJXbDBBOUd3MVllOSs5em9kK3BHSFhvS3hobUx3bXQ4SmFGdWN6dlJrcHhmdDE5SUpRYW5hTlRqbmdGRUN2UTVjUndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MTAwCWZpbGU6U0FZVS0wLjE3LjIuYXBwLnRhci5negpqVm40TnJuY3JmbVV4VjA5d3dRa1RhNjIrNlVnWnd6QzNnSWwrS3NlTW9rdTZIc2lwNU1BV3NobHNENFIyK1I4eGhHbGxReFJhaFVuUFhwZTVJdVNCUT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.17.2_x64-setup.exe",
+          "size": 72483130,
+          "sha256": "ecca63634c0aaee7474706e0ea22ce52b43de7fb134861b17896049ef41bb882",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWJNVDczYW03VUFjM2lncVNqczNIaEZHNUJDcWVNK3E4TTd4QTRHNTlBZlByT3IzeGdMZ2tTejFZNVErd1YwM25Ya2prMCsxVDgxMStEaUpBZnR0anc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk2MDM2CWZpbGU6U0FZVV8wLjE3LjJfeDY0LXNldHVwLmV4ZQpTb2lTajY2UzQ2a3BVVjdnaUJid2tINnJhTVFlTmxJd0RwK3ZXUEFvWEFzUDhWa1dOSXdEeE1nZTN0aHg1Zk83RFUvSkQzdXkyTUtVTTg0MVg1U3RDUT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.17.1",
       "date": "2026-12-03",
       "app": "tauri",
