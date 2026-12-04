@@ -5,15 +5,15 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.17.3</title>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1703</sparkle:version>
-      <sparkle:shortVersionString>0.17.3</sparkle:shortVersionString>
+      <title>SAYU 0.17.4</title>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <sparkle:version>1704</sparkle:version>
+      <sparkle:shortVersionString>0.17.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-03">2026년 12월 3일</time> · 파일 대화도 수업 대화와 같은 입력창으로</p><p>새 SAYU가 나왔습니다(0.17.3). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>파일 창의 대화 입력창을 수업 대화와 같게 바꿨습니다. &#x27;AI · 모델 · 추론&#x27;을 창마다 고르고, 사용량 고리와 컨텍스트를 함께 봅니다.</li><li>입력창 위에 지금 보는 시트와 고른 객체가 보이고, 요청에도 함께 보냅니다. &quot;이것&quot;, &quot;고른 것&quot;이라고 말하면 AI가 그 객체를 고칩니다.</li><li>파일 대화에도 &#x27;보드에 쓸 자료&#x27;(PDF·이미지 쪽)를 첨부할 수 있습니다.</li><li>수업 대화와 파일 대화를 거의 동시에 보내면 둘 다 시작되던 문제를 고쳤습니다.</li></ul>]]></description>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-04">2026년 12월 4일</time> · Windows에서 글자를 더 또렷하게</p><p>새 SAYU가 나왔습니다(0.17.4). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>Windows에서 화면 글자가 얇아 보이던 문제를 고쳤습니다. 화면 글꼴을 앱에 함께 넣은 Pretendard로 바꾸고 본문을 조금 더 굵게 그립니다.</li><li>Windows에서도 Mac처럼 제목·고른 항목·태그가 본문보다 한 단계 굵게 보입니다.</li><li>보드 글상자, PDF, 인쇄, AI가 보는 그림의 글자는 그대로입니다. Mac 화면도 바뀌지 않습니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.18</title>

@@ -4,6 +4,43 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.17.4",
+      "date": "2026-12-04",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "Windows에서 글자를 더 또렷하게",
+      "changes": {
+        "바뀐 것": [
+          "Windows에서 화면 글자가 얇아 보이던 문제를 고쳤습니다. 화면 글꼴을 앱에 함께 넣은 Pretendard로 바꾸고 본문을 조금 더 굵게 그립니다.",
+          "Windows에서도 Mac처럼 제목·고른 항목·태그가 본문보다 한 단계 굵게 보입니다.",
+          "보드 글상자, PDF, 인쇄, AI가 보는 그림의 글자는 그대로입니다. Mac 화면도 바뀌지 않습니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.4.dmg",
+          "size": 120343628,
+          "sha256": "494fe27ced541c00bc1e25e204370a9951d2d3598acc4f49445396202d62ad27"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.4.app.tar.gz",
+          "size": 121312213,
+          "sha256": "929bbe32ae6a4aad81b332697e8a78fd2e5a1b35584ef7baee14945753d588ff",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWNzSGRDdzdsTW1sWGxxRHhDTDFEcjhOdC91TUlMM3NUMVduUGY3dWhNZkc4MkkwNWhua2srWWIxS21NTjhsS0NyMWVpd1Z6RXFQK1Y2OWdnYWsvK0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ3NTUzCWZpbGU6U0FZVS0wLjE3LjQuYXBwLnRhci5negp6NFdxSjF4OG1ScGlzL2toNVBuVXBRVm43NWo0Y3lveWZkTnhCalNScHVKWTFWVlJhRExZcnVTeTNneHJLQzJQVUZFQmVMZGVYdDdPZ1lBU0M5eXFBdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.17.4_x64-setup.exe",
+          "size": 74564365,
+          "sha256": "a4efad587b917c499ac434e71f2d7bdfbc84d5fd2fe470330190db50b995468d",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWVYWlgxb1o0OEVETjdxY2pibFY0UmVnUW1vVmF2dnJrUWJjeGlOWmQrRDkveVlidWwvN0lMMzJpRjVHbExaNXFHcG1iQkFsVEwrck96VWUvQktHOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ5MjUxCWZpbGU6U0FZVV8wLjE3LjRfeDY0LXNldHVwLmV4ZQptbHNMS1lCS1R6azcxSTZkaVN4b0RTeEtUNkVLKyt5TEF4S1pJNGhuSGc3TnM4SGV5ZE8wNkJlak15Vm9uMmljZDNydjNBeUNaemdJVEVtbXN4WnlBdz09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.17.3",
       "date": "2026-12-03",
       "app": "tauri",

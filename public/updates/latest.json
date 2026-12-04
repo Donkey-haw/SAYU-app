@@ -1,19 +1,19 @@
 {
-  "version": "0.17.3",
-  "date": "2026-12-03",
-  "title": "파일 대화도 수업 대화와 같은 입력창으로",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-3",
+  "version": "0.17.4",
+  "date": "2026-12-04",
+  "title": "Windows에서 글자를 더 또렷하게",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-4",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.3/SAYU-0.17.3.dmg",
-      "size": 118276521,
-      "sha256": "cb478f6ec14af1cea8b161204e373d7c7e9859516ec90cf732e7aa3d9668391d"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU-0.17.4.dmg",
+      "size": 120343628,
+      "sha256": "494fe27ced541c00bc1e25e204370a9951d2d3598acc4f49445396202d62ad27"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.3/SAYU_0.17.3_x64-setup.exe",
-      "size": 72490703,
-      "sha256": "eab25a2cd1cb775d4efaa71dea9daea4bd2c9668562c62e3fce5ec95e0febb6b"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU_0.17.4_x64-setup.exe",
+      "size": 74564365,
+      "sha256": "a4efad587b917c499ac434e71f2d7bdfbc84d5fd2fe470330190db50b995468d"
     }
   }
 }
