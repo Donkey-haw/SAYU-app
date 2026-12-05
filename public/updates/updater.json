@@ -1,15 +1,15 @@
 {
-  "version": "0.17.4",
-  "notes": "Windows에서 글자를 더 또렷하게",
-  "pub_date": "2026-12-04T00:00:00Z",
+  "version": "0.17.5",
+  "notes": "보드 편집 다듬기와 AI 사용량 줄이기",
+  "pub_date": "2026-12-05T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWNzSGRDdzdsTW1sWGxxRHhDTDFEcjhOdC91TUlMM3NUMVduUGY3dWhNZkc4MkkwNWhua2srWWIxS21NTjhsS0NyMWVpd1Z6RXFQK1Y2OWdnYWsvK0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ3NTUzCWZpbGU6U0FZVS0wLjE3LjQuYXBwLnRhci5negp6NFdxSjF4OG1ScGlzL2toNVBuVXBRVm43NWo0Y3lveWZkTnhCalNScHVKWTFWVlJhRExZcnVTeTNneHJLQzJQVUZFQmVMZGVYdDdPZ1lBU0M5eXFBdz09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU-0.17.4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVRvQjdvd2N3d2JwMVg0Vml2Y08zWmhaY2daU1EwMlpySStZR3dpNC9iajF0T0lzVWR3dHFUQkxyODhpTmFBYkxtTGNtdGxJUWdlK1hQVEZ5Uzc4UndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5MzU4CWZpbGU6U0FZVS0wLjE3LjUuYXBwLnRhci5negpBZHJPbnZLUi95MnI5UDV4cWZvNnpiVXVwTjVPc3NMMEdBNUJWZDFCdktMVEhGemdFZXVXa2d6djRMSnM1ejFqSy8veUI4a05wak5UZGoxZEhwa2lBUT09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU-0.17.5.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWVYWlgxb1o0OEVETjdxY2pibFY0UmVnUW1vVmF2dnJrUWJjeGlOWmQrRDkveVlidWwvN0lMMzJpRjVHbExaNXFHcG1iQkFsVEwrck96VWUvQktHOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ5MjUxCWZpbGU6U0FZVV8wLjE3LjRfeDY0LXNldHVwLmV4ZQptbHNMS1lCS1R6azcxSTZkaVN4b0RTeEtUNkVLKyt5TEF4S1pJNGhuSGc3TnM4SGV5ZE8wNkJlak15Vm9uMmljZDNydjNBeUNaemdJVEVtbXN4WnlBdz09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU_0.17.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVR2cEZ5TFpNWXRYV2JpbHNpcGdPK281QlpUVTZyaTNSbkdIMUxBbzVsU1IxMTNmNktKV1hieTcwcS9PcTNsZUc5dFc4TUM4REhaYnBFMGVEajllRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMwOTI4CWZpbGU6U0FZVV8wLjE3LjVfeDY0LXNldHVwLmV4ZQpOc1A2U0I0elE4V2ttZ0JIaFhDUVROVmtJUU1tQnNGQVNLNm1WVVBvdWtlR0gwSm1PL1M3MGZMdWJmTmFDb2NmM3ZFUWs4Y29sa0dnTnBNUnh2b21EQT09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU_0.17.5_x64-setup.exe"
     }
   }
 }

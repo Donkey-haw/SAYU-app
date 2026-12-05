@@ -4,6 +4,45 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.17.5",
+      "date": "2026-12-05",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "보드 편집 다듬기와 AI 사용량 줄이기",
+      "changes": {
+        "바뀐 것": [
+          "보드에서 글을 입력하면 글상자와 도형이 줄에 맞춰 아래로 커집니다. 줄이 늘어나 윗줄이 가려지던 문제를 고쳤습니다.",
+          "보드의 빈 곳을 끌면 사각형이 그려지고, 그 안에 모두 들어간 요소가 한꺼번에 골라집니다. ⇧ 또는 ⌘를 누른 채 끌면 지금 고른 것에 더합니다.",
+          "요소를 클릭만 했는데 마우스를 따라 움직이던 문제를 고쳤습니다.",
+          "파일 창의 대화 입력칸에 네모 테두리가 보이던 문제를 고쳤습니다.",
+          "수업 대화에서 AI가 요청마다 보드를 다시 읽지 않고, 보드가 바뀌었거나 아직 읽지 않았을 때만 다시 봅니다. 긴 대화의 사용량이 줄어듭니다."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.5.dmg",
+          "size": 120356329,
+          "sha256": "6f81ddbb7a3836e7a4a973dc1727f76fd60dc0fc068a5e6e2a0f0addd430e4ae"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.5.app.tar.gz",
+          "size": 121313112,
+          "sha256": "3be4a9848458652fe36e3fea7894431c9bcf6e9048719cdd22a1a381d48e6763",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVRvQjdvd2N3d2JwMVg0Vml2Y08zWmhaY2daU1EwMlpySStZR3dpNC9iajF0T0lzVWR3dHFUQkxyODhpTmFBYkxtTGNtdGxJUWdlK1hQVEZ5Uzc4UndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5MzU4CWZpbGU6U0FZVS0wLjE3LjUuYXBwLnRhci5negpBZHJPbnZLUi95MnI5UDV4cWZvNnpiVXVwTjVPc3NMMEdBNUJWZDFCdktMVEhGemdFZXVXa2d6djRMSnM1ejFqSy8veUI4a05wak5UZGoxZEhwa2lBUT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.17.5_x64-setup.exe",
+          "size": 74571445,
+          "sha256": "66f08022931f30c82ae2a92ba7b59187245d8d290f387d9bfe7bf1debba97fc3",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVR2cEZ5TFpNWXRYV2JpbHNpcGdPK281QlpUVTZyaTNSbkdIMUxBbzVsU1IxMTNmNktKV1hieTcwcS9PcTNsZUc5dFc4TUM4REhaYnBFMGVEajllRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMwOTI4CWZpbGU6U0FZVV8wLjE3LjVfeDY0LXNldHVwLmV4ZQpOc1A2U0I0elE4V2ttZ0JIaFhDUVROVmtJUU1tQnNGQVNLNm1WVVBvdWtlR0gwSm1PL1M3MGZMdWJmTmFDb2NmM3ZFUWs4Y29sa0dnTnBNUnh2b21EQT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.17.4",
       "date": "2026-12-04",
       "app": "tauri",

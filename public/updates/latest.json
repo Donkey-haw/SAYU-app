@@ -1,19 +1,19 @@
 {
-  "version": "0.17.4",
-  "date": "2026-12-04",
-  "title": "Windows에서 글자를 더 또렷하게",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-4",
+  "version": "0.17.5",
+  "date": "2026-12-05",
+  "title": "보드 편집 다듬기와 AI 사용량 줄이기",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-5",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU-0.17.4.dmg",
-      "size": 120343628,
-      "sha256": "494fe27ced541c00bc1e25e204370a9951d2d3598acc4f49445396202d62ad27"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU-0.17.5.dmg",
+      "size": 120356329,
+      "sha256": "6f81ddbb7a3836e7a4a973dc1727f76fd60dc0fc068a5e6e2a0f0addd430e4ae"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.4/SAYU_0.17.4_x64-setup.exe",
-      "size": 74564365,
-      "sha256": "a4efad587b917c499ac434e71f2d7bdfbc84d5fd2fe470330190db50b995468d"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU_0.17.5_x64-setup.exe",
+      "size": 74571445,
+      "sha256": "66f08022931f30c82ae2a92ba7b59187245d8d290f387d9bfe7bf1debba97fc3"
     }
   }
 }
