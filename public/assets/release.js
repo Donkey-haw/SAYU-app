@@ -1,19 +1,19 @@
 // Made by site/build.py from site/data/releases.json. Do not edit.
 window.SAYU_RELEASE = {
   "mac": {
-    "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU-0.17.5.dmg",
-    "version": "0.17.5",
-    "date": "2026-12-05",
+    "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.6/SAYU-0.17.6.dmg",
+    "version": "0.17.6",
+    "date": "2026-12-06",
     "size": "120MB",
-    "sha256": "6f81ddbb7a3836e7a4a973dc1727f76fd60dc0fc068a5e6e2a0f0addd430e4ae",
+    "sha256": "525c356c3b1b205788f23fd0cf9c991d50785c142d8627143b4881333daa6d56",
     "name": "macOS (Apple Silicon)"
   },
   "windows": {
-    "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.5/SAYU_0.17.5_x64-setup.exe",
-    "version": "0.17.5",
-    "date": "2026-12-05",
+    "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.6/SAYU_0.17.6_x64-setup.exe",
+    "version": "0.17.6",
+    "date": "2026-12-06",
     "size": "75MB",
-    "sha256": "66f08022931f30c82ae2a92ba7b59187245d8d290f387d9bfe7bf1debba97fc3",
+    "sha256": "e2e3f1cbccb4f79146fb722e1c77671c5c7e2a916f2510c49415c9dcffd8dd1e",
     "name": "Windows (x64)"
   }
 };

@@ -5,15 +5,17 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.17.5</title>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1705</sparkle:version>
-      <sparkle:shortVersionString>0.17.5</sparkle:shortVersionString>
+      <title>SAYU 0.17.6</title>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <sparkle:version>1706</sparkle:version>
+      <sparkle:shortVersionString>0.17.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-05">2026년 12월 5일</time> · 보드 편집 다듬기와 AI 사용량 줄이기</p><p>새 SAYU가 나왔습니다(0.17.5). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>보드에서 글을 입력하면 글상자와 도형이 줄에 맞춰 아래로 커집니다. 줄이 늘어나 윗줄이 가려지던 문제를 고쳤습니다.</li><li>보드의 빈 곳을 끌면 사각형이 그려지고, 그 안에 모두 들어간 요소가 한꺼번에 골라집니다. ⇧ 또는 ⌘를 누른 채 끌면 지금 고른 것에 더합니다.</li><li>요소를 클릭만 했는데 마우스를 따라 움직이던 문제를 고쳤습니다.</li><li>파일 창의 대화 입력칸에 네모 테두리가 보이던 문제를 고쳤습니다.</li><li>수업 대화에서 AI가 요청마다 보드를 다시 읽지 않고, 보드가 바뀌었거나 아직 읽지 않았을 때만 다시 봅니다. 긴 대화의 사용량이 줄어듭니다.</li></ul>]]></description>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-06">2026년 12월 6일</time> · 홈 화면과 바로 만들기</p><p>새 SAYU가 나왔습니다(0.17.6). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>앱을 켜면 홈 화면이 뜹니다. 수업 설계·수업 보드·학습지·평가지·내 Numbers 파일 가운데 할 일을 고르고, &#x27;이어서 하기&#x27;로 하던 차시로 바로 돌아갑니다. 사이드바 맨 위 &#x27;홈&#x27;이나 ⇧⌘H(Windows는 Ctrl+Shift+H)로 언제든 홈에 옵니다.</li><li>수업 보드·학습지·평가지는 처음 시작하는 차시에서 &#x27;수업 이야기부터(권장)&#x27;와 &#x27;바로 만들기&#x27; 가운데 시작 방식을 고릅니다. 바로 만들기는 단원·차시처럼 꼭 필요한 것만 묻고 초안부터 만들며, 입력창 위 &#x27;수업 이야기 하기&#x27;로 언제든 수업 이야기로 돌아갈 수 있습니다.</li><li>학습지·평가지 수업에서 직접 여는 빈 보드는 A4 세로 용지 시트로 시작합니다.</li><li>AI 사용량을 줄였습니다. 이어지는 대화에서는 바뀐 맥락만 보내고, 긴 대화를 요약할 때 이미 읽은 내용을 다시 쓰며, 자료 쪽 그림을 알맞은 크기로 보냅니다.</li></ul>
+      <h3>알려진 문제</h3>
+      <ul><li>이 판을 설치하면 AI 지침이 바뀌어, 진행 중이던 수업 대화가 다음 요청에서 한 번 새로 시작됩니다. 대화 기록과 수업 문서는 그대로입니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.0</title>
