@@ -4,6 +4,47 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.17.7",
+      "date": "2026-12-08",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "화면 글자 정리",
+      "changes": {
+        "바뀐 것": [
+          "보드 표의 참·거짓 칸이 Numbers와 같게 TRUE/FALSE로 보입니다. 참·거짓 칸에는 '참'이나 '거짓'으로 써도 그대로 참·거짓이 됩니다.",
+          "보드 칸에 수식을 쓸 때 Mac이 따옴표를 둥근 따옴표(“ ”)로 바꿔도 수식이 그대로 들어갑니다(예: =A1&\"\"). 글 칸의 둥근 따옴표는 그대로 둡니다.",
+          "Mac 메뉴의 '글쓰기 도구'·'자동 완성'·'받아쓰기 시작'·'이모지 및 기호'·'모두 닫기'가 영어 대신 한국어로 보입니다.",
+          "Numbers 파일을 가져올 때 배경이 있는 글상자의 배경 이름을 '… 배경'으로 붙입니다(전에는 '… 상자').",
+          "도움말을 다듬었습니다. 설정 쪽 이름을 'AI 계정'으로 맞췄고, Windows에서는 보드를 iPad의 Numbers에서 여는 방법(보드 폴더를 iCloud Drive for Windows나 OneDrive 폴더로)과 Ctrl+O 안내를 보입니다.",
+          "Windows에서 단축키와 낱말 표기를 바로잡았습니다(예: '여러 개는 Shift 또는 Ctrl을 누른 채 클릭', 'Shift 45°씩').",
+          "영어 화면 준비(아직 쓸 수 없음)."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.7.dmg",
+          "size": 120736052,
+          "sha256": "9694098d1d0fcd32a9c77ac4b348579810e09c8768479402a1c82b6ef54a613c"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.17.7.app.tar.gz",
+          "size": 121723856,
+          "sha256": "4d31a18c8ec2b16cd19594fecbecd44317bb3c7df4a32183453292af4ad29a2f",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVpGZ2dTUjRYVjEzZy9TTEt2V3o0NG9NbGwrVWJBMkUvTEJUUk05czkzQzRwUElzeGRoa0pxMmlHaE1UY2g4MmpSaUwwc1gzTi9SbVBkVW9QbjRlWVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAyMzAwCWZpbGU6U0FZVS0wLjE3LjcuYXBwLnRhci5negpFQUI4b2pZWldTaVYzU0NqckNDUVdYK09WR3pZU2RLdG5OcDFwSU1VYitDbG9idHQ1UmoybVVUMXdVRVh5cXJsWFhmTU96Z3F5amY0U05FU3B5QjRDdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.17.7_x64-setup.exe",
+          "size": 74920753,
+          "sha256": "47006087bc04a05939156a6b0f78729f37e33c3c322ceb81c2dbe8db5415df4f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVh0Y3B0MlhQbnRycHpSMkpGTHg2WDlBVkxKSUk2cEJqalUvOWxJNXRObGRmRm1BR25XRE4wc2gzelN5VnUwT3FiQjM2RXdnMHo3cWRaZElhTUQ4L2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA1MjYwCWZpbGU6U0FZVV8wLjE3LjdfeDY0LXNldHVwLmV4ZQpKTTBub1lBZ2JTbitQMDkydXh1V1R2ZDV2QVNNM2l2TzJaQWdFSUJNNXhLajhzZXlocnNIcStrYVBZbzZIQTh3UXlwZkdWS3F1ZHN1cDc5MUprRU5BUT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.17.6",
       "date": "2026-12-06",
       "app": "tauri",
