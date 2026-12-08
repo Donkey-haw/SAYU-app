@@ -1,19 +1,19 @@
 {
-  "version": "0.17.7",
+  "version": "0.18.0",
   "date": "2026-12-08",
-  "title": "화면 글자 정리",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-17-7",
+  "title": "영어 화면과 영어 답",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-0",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.7/SAYU-0.17.7.dmg",
-      "size": 120736052,
-      "sha256": "9694098d1d0fcd32a9c77ac4b348579810e09c8768479402a1c82b6ef54a613c"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.0/SAYU-0.18.0.dmg",
+      "size": 120817255,
+      "sha256": "4ec076ddab87b5835f3ca69cf36a295963bb57949c916b84f3bb845e02075cc0"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.17.7/SAYU_0.17.7_x64-setup.exe",
-      "size": 74920753,
-      "sha256": "47006087bc04a05939156a6b0f78729f37e33c3c322ceb81c2dbe8db5415df4f"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.0/SAYU_0.18.0_x64-setup.exe",
+      "size": 74912011,
+      "sha256": "b4fce2982891c1e2f249855b0e13ac54c0784efa351c245e428eb43d5989caea"
     }
   }
 }

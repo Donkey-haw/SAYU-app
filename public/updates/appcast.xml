@@ -5,15 +5,15 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.17.7</title>
+      <title>SAYU 0.18.0</title>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1707</sparkle:version>
-      <sparkle:shortVersionString>0.17.7</sparkle:shortVersionString>
+      <sparkle:version>1800</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-08">2026년 12월 8일</time> · 화면 글자 정리</p><p>새 SAYU가 나왔습니다(0.17.7). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>보드 표의 참·거짓 칸이 Numbers와 같게 TRUE/FALSE로 보입니다. 참·거짓 칸에는 &#x27;참&#x27;이나 &#x27;거짓&#x27;으로 써도 그대로 참·거짓이 됩니다.</li><li>보드 칸에 수식을 쓸 때 Mac이 따옴표를 둥근 따옴표(“ ”)로 바꿔도 수식이 그대로 들어갑니다(예: =A1&amp;&quot;&quot;). 글 칸의 둥근 따옴표는 그대로 둡니다.</li><li>Mac 메뉴의 &#x27;글쓰기 도구&#x27;·&#x27;자동 완성&#x27;·&#x27;받아쓰기 시작&#x27;·&#x27;이모지 및 기호&#x27;·&#x27;모두 닫기&#x27;가 영어 대신 한국어로 보입니다.</li><li>Numbers 파일을 가져올 때 배경이 있는 글상자의 배경 이름을 &#x27;… 배경&#x27;으로 붙입니다(전에는 &#x27;… 상자&#x27;).</li><li>도움말을 다듬었습니다. 설정 쪽 이름을 &#x27;AI 계정&#x27;으로 맞췄고, Windows에서는 보드를 iPad의 Numbers에서 여는 방법(보드 폴더를 iCloud Drive for Windows나 OneDrive 폴더로)과 Ctrl+O 안내를 보입니다.</li><li>Windows에서 단축키와 낱말 표기를 바로잡았습니다(예: &#x27;여러 개는 Shift 또는 Ctrl을 누른 채 클릭&#x27;, &#x27;Shift 45°씩&#x27;).</li><li>영어 화면 준비(아직 쓸 수 없음).</li></ul>]]></description>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-08">2026년 12월 8일</time> · 영어 화면과 영어 답</p><p>새 SAYU가 나왔습니다(0.18.0). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>SAYU를 영어로 쓸 수 있습니다. 설정 › 모양 › 언어에서 &#x27;English&#x27;를 고르면 SAYU를 다시 켤 때부터 화면과 AI의 답·수업 문서·보드 글이 영어로 나옵니다. &#x27;시스템&#x27;을 고르면 컴퓨터의 언어를 따릅니다(영어 Mac·Windows는 영어, 그 밖에는 한국어). 영어 문구는 아직 다듬는 중입니다.</li><li>영어 화면에서는 새 보드의 기둥 제목·표지 단추·이름표와 사이드바의 단원·차시 이름도 영어로 보입니다. 수업 파일 이름은 그대로 둡니다.</li><li>한 시트에 표를 둘 넣으면 둘 다 이름이 &#x27;새 표&#x27;라 Numbers 파일로 저장되지 않던 문제를 고쳤습니다. 새 표는 Numbers처럼 &#x27;표 1&#x27;·&#x27;표 2&#x27;로 이름이 붙고, 이미 이름이 겹친 보드는 Numbers 파일에만 번호를 붙여 저장합니다(보드의 이름은 그대로).</li><li>Windows에서 찾기 단추의 단축키(Ctrl+Shift+A), 설정 › 보드 폴더의 iPad 안내(iCloud Drive for Windows나 OneDrive), 진단 정보의 빌드 설명을 Windows에 맞게 고쳤습니다.</li><li>좁은 곁 대화에서 답 아래 줄(고친 파일·참고·복사 단추)이 칸보다 길면 다음 줄로 내려가, 단추가 잘리지 않습니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.18</title>
