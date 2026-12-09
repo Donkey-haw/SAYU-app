@@ -169,6 +169,7 @@ a:hover { text-decoration: underline; }
 body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rgba(14, 128, 144, .1), transparent 70%), linear-gradient(180deg, #f4fafa, #fff 380px) no-repeat; }
 .doc-head { max-width: 1200px; margin: 0 auto; padding: 64px 24px 36px; }
 .doc-head .lead { margin-top: 12px; max-width: 680px; }
+.doc-head-second { padding-top: 8px; }
 .doc { max-width: 1200px; margin: 0 auto; padding: 8px 24px 112px; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 56px; }
 .doc.single { grid-template-columns: minmax(0, 1fr); }
 .doc.lead-in { padding-bottom: 36px; }
@@ -258,6 +259,8 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
   body { font-size: 16px; }
   .nav-pages { display: none; }
   .nav-lang { margin-left: auto; }
+  /* 404 has no language link (both languages are on the page): the button keeps the right edge. */
+  .page-404 .nav .btn-small { margin-left: auto; }
   .hero-copy .lead br { display: none; }
   .cards.four, .cards.three, .flow { grid-template-columns: 1fr; }
   .panel { padding: 28px 20px; }

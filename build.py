@@ -26,6 +26,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import re
 import sys
+import urllib.parse
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / 'src/pages'
@@ -117,9 +118,7 @@ LAYOUT = '''<!doctype html>
 <meta property="og:image" content="{site}assets/img/og.png">
 <meta property="og:locale" content="{og_locale}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="{url}">
-{alternates}
-<meta name="theme-color" content="#ffffff">
+{canonical}{alternates}<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{root}favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
@@ -173,6 +172,11 @@ def version(path):
 
 
 def build():
+    # 404.html is one page in both languages at the site's root (W6-c): GitHub Pages serves
+    # only the root's 404.html, for every missing address, also those under en/. Checked before
+    # anything in public/ changes.
+    if (SRC / 'en' / NOT_FOUND).exists():
+        fail('en/404.html은 두지 않습니다. 404는 루트의 404.html 하나가 두 언어로 보입니다.')
     OUT.mkdir(parents=True, exist_ok=True)
     data = load_releases()
     write_release_outputs(data)
@@ -185,9 +189,9 @@ def build():
                 stale.unlink()
     for lang in LANGS:
         (OUT / LANG_DIR[lang]).mkdir(parents=True, exist_ok=True)
-        names = {p.name for p in (SRC / LANG_DIR[lang]).glob('*.html')}
+        names = {p.name for p in (SRC / LANG_DIR[lang]).glob('*.html')} - {NOT_FOUND}
         other = 'en' if lang == 'ko' else 'ko'
-        others = {p.name for p in (SRC / LANG_DIR[other]).glob('*.html')}
+        others = {p.name for p in (SRC / LANG_DIR[other]).glob('*.html')} - {NOT_FOUND}
         if names != others:
             fail(f'한국어 쪽과 영어 쪽이 짝이 맞지 않습니다: {sorted(names ^ others)}')
         for page in sorted((SRC / LANG_DIR[lang]).glob('*.html')):
@@ -198,6 +202,25 @@ def build():
 
 # Each language's folder under src/pages and public.
 LANG_DIR = {'ko': '', 'en': 'en'}
+# The page GitHub Pages shows for a missing address, and the site's own path on the host.
+NOT_FOUND = '404.html'
+SITE_PATH = urllib.parse.urlsplit(SITE_URL).path.rstrip('/') + '/'
+
+
+def absolute(page_html):
+    """404.html shows at the missing address itself (such as /SAYU-app/en/x/y), so its relative
+    links and files would resolve from there: they become the site's absolute paths. Links within
+    the page (#main) stay. No <base>: it would send #main to the first page."""
+    def fix(m):
+        attr, url = m.group(1), m.group(2)
+        if re.match(r'(https?:|mailto:|data:|#|/)', url):
+            return m.group(0)
+        path = url[2:] if url.startswith('./') else url
+        return f'{attr}="{SITE_PATH}{path}"'
+    # Kinds of address this does not rewrite: the build stops rather than ship a broken one.
+    if re.search(r"""\b(srcset|poster|action)=|\b(href|src)='|url\(""", page_html):
+        fail(f'{NOT_FOUND}: srcset·poster·action·url()·작은따옴표 주소는 404에서 절대 경로로 바꾸지 못합니다.')
+    return re.sub(r'\b(href|src)="([^"]*)"', fix, page_html)
 
 
 def render(page, lang, entries, css_v, js_v, release_v):
@@ -226,16 +249,22 @@ def render(page, lang, entries, css_v, js_v, release_v):
     # The same page in the other language, relative to this one.
     other_href = ('en/' if lang == 'ko' else '../') + ('' if page.name == 'index.html' else page.name)
     alternates = '\n'.join([f'<link rel="alternate" hreflang="{l}" href="{page_url(l, page.name)}">' for l in LANGS]
-                           + [f'<link rel="alternate" hreflang="x-default" href="{page_url("ko", page.name)}">'])
+                           + [f'<link rel="alternate" hreflang="x-default" href="{page_url("ko", page.name)}">']) + '\n'
     base = ''
-    if page.stem == '404':
-        # Served for any missing path, also deep ones: the links resolve from the language's root.
-        base = f'<base href="{SITE_URL}{LANG_DIR[lang] + "/" if LANG_DIR[lang] else ""}">\n'
-    page_html = LAYOUT.format(lang=lang, base=base, css_v=css_v, js_v=js_v, release_v=release_v, site=SITE_URL, url=page_url(lang, page.name),
+    canonical = f'<link rel="canonical" href="{page_url(lang, page.name)}">\n'
+    not_found = page.name == NOT_FOUND
+    if not_found:
+        # Not a page to find in search, and it has no other-language page: both languages are on it.
+        base = '<meta name="robots" content="noindex">\n'
+        alternates = canonical = ''
+    page_html = LAYOUT.format(lang=lang, base=base, canonical=canonical, css_v=css_v, js_v=js_v, release_v=release_v, site=SITE_URL, url=page_url(lang, page.name),
                               title=html.escape(meta['title']), description=html.escape(meta['description']), nav=meta.get('nav', page.stem),
                               og_locale='ko_KR' if lang == 'ko' else 'en_US', alternates=alternates, root=root,
                               sections=sections, pages=pages, cols=cols, w=w, other_href=other_href, other_lang=other,
                               download=icon('download', 16), body=body)
+    if not_found:
+        page_html = re.sub(r'\n    <a class="nav-lang"[^\n]*', '', page_html)
+        page_html = absolute(page_html)
     target = OUT / LANG_DIR[lang] / page.name
     target.write_text(page_html, encoding='utf-8')
     print('built', (LANG_DIR[lang] + '/' if LANG_DIR[lang] else '') + page.name)
@@ -469,10 +498,17 @@ def check_links():
                 continue
             target, _, anchor = href.partition('#')
             target = target.split('?')[0]
-            path = posixpath.normpath(posixpath.join(here, target)) if target else name
+            base = here
+            if target.startswith('/'):
+                # The site's absolute paths (404.html): from the site's root.
+                if not target.startswith(SITE_PATH):
+                    faults.append(f'{name}: {href} (사이트 밖)')
+                    continue
+                target, base = target[len(SITE_PATH):] or './', ''
+            path = posixpath.normpath(posixpath.join(base, target)) if target else name
             if target.endswith('/') or target in ('.', '..'):
                 # A folder means its index.html; a '../' that leaves the site stays '../index.html'.
-                path = posixpath.normpath(posixpath.join(here, target, 'index.html'))
+                path = posixpath.normpath(posixpath.join(base, target, 'index.html'))
             if path.startswith('..'):
                 faults.append(f'{name}: {href} (사이트 밖)')
             elif not path.endswith('.html'):
