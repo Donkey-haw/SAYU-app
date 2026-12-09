@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>알려진 문제 — SAYU</title>
-<meta name="description" content="SAYU 시험 배포판에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta name="description" content="SAYU 시험 배포판(0.18.0)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:title" content="알려진 문제 — SAYU">
-<meta property="og:description" content="SAYU 시험 배포판에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta property="og:description" content="SAYU 시험 배포판(0.18.0)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://donkey-haw.github.io/SAYU-app/known-issues.html">
 <meta property="og:image" content="https://donkey-haw.github.io/SAYU-app/assets/img/og.png">
@@ -34,7 +34,7 @@
 <main id="main">
 <header class="doc-head">
   <h1 class="h-l">알려진 문제</h1>
-  <p class="lead">지금 판에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
+  <p class="lead">지금 판(0.18.0)에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
 </header>
 
 <div class="doc">
@@ -42,9 +42,12 @@
     <h2>이 페이지</h2>
     <a href="#tested">시험한 환경</a>
     <a href="#install">설치</a>
-    <a href="#windows">Windows</a>
     <a href="#ai">AI 연결</a>
-    <a href="#board">앱 보드</a>
+    <a href="#board">앱 보드와 Numbers 파일</a>
+    <a href="#library">자료실</a>
+    <a href="#lessons">수업 목록</a>
+    <a href="#language">영어 화면</a>
+    <a href="#windows">Windows</a>
   </nav>
   <div class="prose">
     <section id="tested">
@@ -53,6 +56,7 @@
         <tr><th>Mac</th><td>Apple Silicon, macOS 26. 다른 macOS 판과 Intel Mac은 시험하지 않았습니다(Intel은 지원하지 않음).</td></tr>
         <tr><th>Windows</th><td>Windows 11 64비트(x64). Windows 10과 ARM PC는 시험하지 않았습니다.</td></tr>
         <tr><th>AI</th><td>ChatGPT(Codex)와 Claude(Claude Code)의 유료 구독.</td></tr>
+        <tr><th>화면 언어</th><td>한국어와 English. English는 한국어 Mac·Windows에서 언어를 바꿔 확인했습니다. 영어 운영체제에서 ‘시스템’이 영어를 따르는 것은 Mac에서 흉내로만 확인했습니다.</td></tr>
       </table>
     </section>
     <section id="install">
@@ -62,11 +66,6 @@
       <h3>학교 관리 컴퓨터에서 설치가 막힐 수 있습니다</h3>
       <p>관리 정책이 확인되지 않은 앱이나 실행 도구 받기를 막을 수 있습니다. 개인 컴퓨터나 관리자의 허락을 받은 컴퓨터에서 써 주세요.</p>
     </section>
-    <section id="windows">
-      <h2>Windows</h2>
-      <h3>보드 글꼴이 다르게 보일 수 있습니다</h3>
-      <p>기본 보드의 제목 글꼴(배달의민족 주아체)이 PC에 없으면 SAYU 안에서는 비슷한 글꼴로 보입니다. 글자 크기와 줄은 같게 잡으며, 아이패드의 Numbers에서는 주아체로 보입니다.</p>
-    </section>
     <section id="ai">
       <h2>AI 연결</h2>
       <h3>학교망에서 실행 도구 받기가 실패할 수 있습니다</h3>
@@ -75,9 +74,42 @@
       <p>설치된 Codex나 Claude Code가 최신이 아니면 하루 한 번 확인 때 SAYU가 최신 판을 받아 씁니다(수백 MB). 설치된 도구 자체는 바꾸지 않습니다. 원하지 않으시면 <span class="path">설정 › AI 도구</span>에서 자동 확인을 끌 수 있습니다.</p>
     </section>
     <section id="board">
-      <h2>앱 보드</h2>
+      <h2>앱 보드와 Numbers 파일</h2>
+      <h3>AI가 표의 크기를 바꾼 보드는 Numbers 파일로 저장되지 않습니다</h3>
+      <p>AI가 보드를 고치며 표의 전체 크기를 줄이거나 늘리면, 그 보드는 Numbers 파일로 저장되지 않습니다. 보드 위 안내줄과 보드를 닫을 때 알림에 ‘Numbers로 옮길 수 없는 내용’과 함께 <span class="path">SCALED_TABLE</span>이 보입니다. 아이패드의 Numbers로 쓰실 보드라면 보드 폴더의 Numbers 파일이 최신인지 확인해 주세요.</p>
       <h3>Numbers에서 다르게 보일 수 있습니다</h3>
-      <p>앱 보드를 Numbers 파일로 저장할 때, 일부 서식은 Numbers에서 조금 다르게 보일 수 있습니다. 학생과 쓰기 전에 실제 아이패드의 Numbers에서 글자·그림·배치를 확인해 주세요. 옮길 수 없는 내용이 있으면 SAYU가 저장할 때 알려 줍니다.</p>
+      <p>앱 보드를 Numbers 파일로 저장할 때, 일부 서식은 Numbers에서 조금 다르게 보일 수 있습니다. 학습지·평가지의 용지는 Numbers 파일에 들어가지 않고, 객체만 같은 자리로 들어갑니다. 학생과 쓰기 전에 실제 아이패드의 Numbers에서 글자·그림·배치를 확인해 주세요. 옮길 수 없는 내용이 있으면 SAYU가 저장할 때 알려 줍니다.</p>
+      <h3>화이트보드와 학습지가 함께 있는 보드는 인쇄할 때 줄어듭니다</h3>
+      <p>한 보드에 화이트보드 시트와 용지 시트가 섞여 있거나 용지가 서로 다르면, 인쇄할 때 모든 쪽을 여백 안에 맞춰 줄입니다. 인쇄 창에서 학습지 쪽만 골라도 그렇습니다. PDF는 용지 시트를 그 용지 크기 그대로 저장하니, PDF로 저장한 뒤 그 PDF에서 필요한 쪽을 인쇄해 주세요.</p>
+    </section>
+    <section id="library">
+      <h2>자료실</h2>
+      <h3>앱 보드가 열려 있으면 자료 등록이 시작되지 않습니다</h3>
+      <p>앱 보드가 열려 있거나 AI가 답하는 중이면 <strong>등록 시작</strong>을 눌러도 아무 일도 일어나지 않고, 까닭도 보이지 않습니다. 사이드바 ‘열린 탭’에서 앱 보드를 닫고(×) AI의 답이 끝난 뒤 다시 누르면 등록됩니다.</p>
+    </section>
+    <section id="lessons">
+      <h2>수업 목록</h2>
+      <h3>바로 만든 평가지가 ‘새 수업’으로 남습니다</h3>
+      <p>홈 › 평가지 › 새 차시 › 바로 만들기로 만든 평가지는 단원 아래로 가지 않고, 사이드바 ‘대화’에 ‘새 수업’으로 남습니다. 평가지는 그대로 있으니 사이드바 ‘대화’나 홈의 ‘이어서 하기’에서 열어 주세요.</p>
+    </section>
+    <section id="language">
+      <h2>영어 화면</h2>
+      <p>영어 문구는 아직 다듬는 중입니다. 영어 화면에서 지금 확인된 것은 아래와 같습니다.</p>
+      <h3>한국어가 남은 곳</h3>
+      <ul>
+        <li>나의 수업 설정의 ‘교육 철학’이 비어 있을 때 보이는 앱 기본 안내문이 한국어입니다.</li>
+        <li>보드 폴더 안에 Numbers 파일을 모으는 폴더 이름이 <span class="path">수업 보드-통합앱</span>이고, 보드 위 안내줄에도 그대로 보입니다.</li>
+        <li>평가를 설계하면 AI의 답에 평가 설계 파일 이름(<span class="path">평가설계.md</span>)이 한국어로 보입니다.</li>
+      </ul>
+      <h3>Mac: 화면 언어와 macOS 언어가 다르면 메뉴가 섞입니다</h3>
+      <p>macOS가 넣는 메뉴 항목은 macOS의 언어를 따릅니다. 그래서 영어 Mac에서 SAYU를 한국어로 쓰면 ‘Close All’, ‘Writing Tools’, ‘AutoFill’, ‘Start Dictation…’, ‘Emoji &amp; Symbols’가 영어로 섞이고, 한국어 Mac에서 English로 쓰면 ‘모두 닫기’ 같은 항목이 한국어로 섞입니다. 한국어나 영어 macOS에서는 SAYU의 언어를 ‘시스템’으로 두면 화면과 메뉴가 같은 언어가 됩니다. 다음 판에서 고칩니다.</p>
+      <h3>Windows: ‘새 탭’ 메뉴의 ‘&amp;’가 밑줄로 보입니다</h3>
+      <p>영어 화면의 ‘새 탭’ 메뉴에서 ‘Philosophy &amp; Guidelines’가 ‘Philosophy _Guidelines’처럼 보입니다.</p>
+    </section>
+    <section id="windows">
+      <h2>Windows</h2>
+      <h3>저장 알림의 파일 경로 표기가 섞여 보입니다</h3>
+      <p>보드를 저장한 뒤(<span class="path">Ctrl+S</span>) 알림에 보이는 Numbers 파일 경로에 <span class="path">~/</span>와 <span class="path">\</span>가 섞여 보입니다. 저장되는 폴더는 <span class="path">설정 › 보드 폴더</span>에서 확인할 수 있습니다.</p>
     </section>
   </div>
 </div>
@@ -90,12 +122,12 @@
     <nav class="foot-cols" aria-label="바닥글">
       <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a><a href="known-issues.html">알려진 문제</a></div>
       <div><h2>도움</h2><a href="guide.html">사용 설명서</a><a href="faq.html">자주 묻는 질문</a><a href="support.html">문의·문제 알리기</a><a href="pilot.html">시험 배포 참여</a></div>
-      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a></div>
+      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a><a href="about.html">만든 사람과 저작권</a></div>
     </nav>
   </div>
   <div class="foot-legal">
-    <span>© 2026 SAYU</span>
-    <span>Apple, Mac, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
+    <span>© 2026 임종혁</span>
+    <span>Apple, Mac, iPad, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
   </div>
 </footer>
 </body>

@@ -117,12 +117,12 @@ LAYOUT = '''<!doctype html>
     <nav class="foot-cols" aria-label="바닥글">
       <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a><a href="known-issues.html">알려진 문제</a></div>
       <div><h2>도움</h2><a href="guide.html">사용 설명서</a><a href="faq.html">자주 묻는 질문</a><a href="support.html">문의·문제 알리기</a><a href="pilot.html">시험 배포 참여</a></div>
-      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a></div>
+      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a><a href="about.html">만든 사람과 저작권</a></div>
     </nav>
   </div>
   <div class="foot-legal">
-    <span>© 2026 SAYU</span>
-    <span>Apple, Mac, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
+    <span>© 2026 임종혁</span>
+    <span>Apple, Mac, iPad, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
   </div>
 </footer>
 </body>

@@ -35,7 +35,7 @@
 <header class="doc-head">
   <h1 class="h-l">개인정보 처리방침</h1>
   <p class="lead">SAYU는 선생님의 수업 기록을 선생님의 컴퓨터에 둡니다. SAYU에는 서버나 계정이 없습니다. 무엇이 어디에 저장되고, 무엇이 밖으로 나가는지 적었습니다.</p>
-  <p class="dl-meta"><time datetime="2026-11-30">2026년 11월 30일</time> 기준 · 시험 배포판(0.15부터)</p>
+  <p class="dl-meta"><time datetime="2026-12-09">2026년 12월 9일</time> 기준 · 시험 배포판(0.15부터) · <a href="#history">바뀐 기록</a></p>
 </header>
 
 <div class="doc">
@@ -48,6 +48,7 @@
     <a href="#site">이 웹사이트</a>
     <a href="#mail">보내 주신 문의</a>
     <a href="#rights">선생님의 권리와 문의</a>
+    <a href="#history">바뀐 기록</a>
   </nav>
   <div class="prose">
     <section id="app">
@@ -56,8 +57,9 @@
       <ul>
         <li><strong>Mac</strong>: <span class="path">~/라이브러리/Application Support/kr.sayu.app</span></li>
         <li><strong>Windows</strong>: <span class="path">%LOCALAPPDATA%\kr.sayu.app</span></li>
-        <li>앱 보드의 Numbers 파일: 선생님이 정한 보드 폴더(정하지 않았으면 <span class="path">문서/SAYU 앱 보드</span>)</li>
+        <li>앱 보드의 Numbers 파일: 선생님이 정한 보드 폴더(정하지 않았으면 <span class="path">문서/SAYU 앱 보드</span>) 안의 <span class="path">수업 보드-통합앱</span> 폴더</li>
       </ul>
+      <p>‘내 Numbers 파일’로 연 파일은 그 파일 자리에 저장하고, 쓰기 전의 파일과 최근에 연 파일 목록(경로만)은 위 데이터 폴더에 둡니다. 파일 창의 대화는 창이 열려 있는 동안만 이어지고 기록으로 남기지 않습니다.</p>
       <p>SAYU는 사용 통계나 오류 보고를 자동으로 수집하지 않습니다. 진단 정보는 선생님이 <strong>진단 정보 내보내기</strong>를 눌렀을 때만 파일로 만들어지고, 보낼지는 선생님이 정합니다.</p>
       <p>백업 파일은 선생님이 고른 위치에 만들어지며, AI 로그인 정보는 백업에 들어가지 않습니다. 앱을 지워도 작업 공간과 백업은 선생님이 직접 정리하기 전까지 남습니다.</p>
     </section>
@@ -68,7 +70,7 @@
       <table>
         <tr><th>AI 서비스</th><td>선생님이 연결한 ChatGPT(OpenAI) 또는 Claude(Anthropic). 아래 ‘AI 서비스로 가는 것’.</td></tr>
         <tr><th>AI 실행 도구 받기·확인</th><td>Codex는 GitHub(OpenAI의 공개 배포처), Claude Code는 Anthropic의 배포처(Google 저장소)에서 받습니다. 받기를 눌렀을 때와 하루 한 번 새 판 확인 때 접속합니다. 판 번호만 읽고 받으며, 보내는 것은 없습니다. 하루 한 번 확인은 <span class="path">설정 › AI 도구</span>에서 끌 수 있습니다.</td></tr>
-        <tr><th>앱 업데이트 확인</th><td>하루 한 번 이 사이트의 판 목록(<span class="path">updates/latest.json</span>)을 읽습니다. 판 비교는 앱 안에서 하며 보내는 것은 없습니다. <span class="path">설정 › 정보와 업데이트</span>에서 끌 수 있습니다.</td></tr>
+        <tr><th>앱 업데이트 확인</th><td>하루 한 번 이 사이트의 판 목록(<span class="path">updates/latest.json</span>)을 읽습니다. 판 비교는 앱 안에서 하며 보내는 것은 없습니다. <span class="path">설정 › 정보와 업데이트</span>에서 끌 수 있습니다. 선생님이 <strong>지금 업데이트</strong>를 누르면 새 판을 GitHub Releases에서 받습니다.</td></tr>
         <tr><th>웹 자료 확인</th><td>AI가 공개 웹 자료를 확인할 때, 그 주소의 페이지·그림·PDF를 SAYU가 직접 엽니다. 작업 공간에서 읽은 내용이 주소에 담겨 나가지 않는지 한 번 더 확인합니다. 로그인은 쓰지 않습니다.</td></tr>
       </table>
     </section>
@@ -79,9 +81,10 @@
       <ul>
         <li>선생님이 쓴 메시지와 그 대화의 앞부분</li>
         <li>AI가 답을 만들려고 읽은 수업 문서, 설정, 자료의 쪽, 보드 내용</li>
+        <li>‘내 Numbers 파일’ 창에서 대화할 때는 그 파일의 보드 내용</li>
         <li>AI가 확인한 공개 웹 자료의 주소</li>
       </ul>
-      <p>AI는 작업 공간과 선생님이 연결한 폴더 안의 파일만 읽습니다. ChatGPT·Claude가 자체 웹 검색에 쓰는 검색어는 SAYU가 확인할 수 없습니다.</p>
+      <p>AI는 작업 공간과 선생님이 연결한 폴더, 선생님이 연 파일만 읽습니다. ChatGPT·Claude가 자체 웹 검색에 쓰는 검색어는 SAYU가 확인할 수 없습니다.</p>
       <p>로그인은 각 회사의 실행 도구가 선생님 컴퓨터에서 처리하고 보관합니다. ‘SAYU만 따로 로그인’을 고르면 그 로그인 정보는 SAYU의 데이터 폴더 안에 실행 도구가 보관합니다. SAYU는 로그인 정보를 읽거나 보내지 않습니다. 보낸 내용을 그 회사가 어떻게 보관하고 쓰는지는 선생님 계정의 요금제와 설정, 각 회사의 개인정보 처리방침을 따릅니다. 학습에 쓰이지 않기를 원하시면 각 서비스의 데이터 설정을 확인해 주세요.</p>
     </section>
 
@@ -111,8 +114,19 @@
 
     <section id="rights">
       <h2>선생님의 권리와 문의</h2>
-      <p>보내 주신 내용을 보거나 고치거나 지워 달라고 하실 수 있습니다. 개인정보에 관한 문의와 요청은 SAYU를 만드는 사람에게 <a href="mailto:jonyeock@gmail.com">jonyeock@gmail.com</a>로 보내 주세요.</p>
-      <p>이 방침이 바뀌면 이 페이지의 기준 날짜를 고치고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
+      <p>보내 주신 내용을 보거나 고치거나 지워 달라고 하실 수 있습니다.</p>
+      <table>
+        <tr><th>개인정보 책임자</th><td>임종혁(초등교사). SAYU를 만든 사람입니다(<a href="about.html">만든 사람과 저작권</a>).</td></tr>
+        <tr><th>연락</th><td><a href="mailto:jonyeock@gmail.com">jonyeock@gmail.com</a></td></tr>
+      </table>
+      <p>이 방침이 바뀌면 이 페이지의 기준 날짜를 고치고, 아래 <a href="#history">바뀐 기록</a>에 무엇이 바뀌었는지 적습니다. 새 판과 함께 바뀌면 <a href="changelog.html">업데이트 기록</a>에도 적습니다.</p>
+    </section>
+    <section id="history">
+      <h2>바뀐 기록</h2>
+      <ul>
+        <li><time datetime="2026-12-09">2026년 12월 9일</time>: 개인정보 책임자를 적었습니다. ‘내 Numbers 파일’로 연 파일이 어디에 저장되고 무엇이 AI로 가는지, 앱 안 업데이트(‘지금 업데이트’)가 새 판을 받는 곳을 더했습니다.</li>
+        <li><time datetime="2026-11-30">2026년 11월 30일</time>: 처음 적었습니다(0.15).</li>
+      </ul>
     </section>
   </div>
 </div>
@@ -125,12 +139,12 @@
     <nav class="foot-cols" aria-label="바닥글">
       <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a><a href="known-issues.html">알려진 문제</a></div>
       <div><h2>도움</h2><a href="guide.html">사용 설명서</a><a href="faq.html">자주 묻는 질문</a><a href="support.html">문의·문제 알리기</a><a href="pilot.html">시험 배포 참여</a></div>
-      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a></div>
+      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a><a href="about.html">만든 사람과 저작권</a></div>
     </nav>
   </div>
   <div class="foot-legal">
-    <span>© 2026 SAYU</span>
-    <span>Apple, Mac, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
+    <span>© 2026 임종혁</span>
+    <span>Apple, Mac, iPad, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
   </div>
 </footer>
 </body>

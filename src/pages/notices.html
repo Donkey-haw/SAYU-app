@@ -1,7 +1,7 @@
 <!--{"title": "오픈소스 고지 — SAYU", "description": "SAYU에 들어 있는 오픈소스 소프트웨어와 라이선스, 그리고 SAYU에 들어 있지 않은 AI 실행 도구에 대한 안내.", "nav": "notices"}-->
 <header class="doc-head">
   <h1 class="h-l">오픈소스 고지</h1>
-  <p class="lead">SAYU는 아래 오픈소스 소프트웨어 덕분에 만들어졌습니다. 각 소프트웨어의 라이선스 전문은 앱 안에 함께 담겨 있습니다.</p>
+  <p class="lead">SAYU는 아래 오픈소스 소프트웨어 덕분에 만들어졌습니다. 자료·보드 도구(Python)와 보드 글꼴의 라이선스 전문은 앱 안에 있습니다. 앱의 틀과 화면에 쓴 소프트웨어의 전문은 아직 앱에 없어, 다음 판(0.18.1)에서 함께 넣습니다. SAYU 자체의 저작권은 <a href="about.html">만든 사람과 저작권</a>에 있습니다.</p>
 </header>
 
 <div class="doc">
@@ -20,15 +20,17 @@
         <li><strong>Mac</strong>: <span class="path">SAYU.app/Contents/Resources/runtime/notices</span> (응용 프로그램 폴더에서 SAYU를 오른쪽 클릭 › 패키지 내용 보기)</li>
         <li><strong>Windows</strong>: SAYU를 설치한 폴더의 <span class="path">runtime\notices</span></li>
       </ul>
+      <p>같은 <span class="path">runtime</span> 폴더 안에 Python 자체의 라이선스(<span class="path">python</span> 폴더의 <span class="path">LICENSE.txt</span>)와 보드 글꼴(나눔고딕, 나눔명조, 주아)의 SIL Open Font License 전문(<span class="path">board/picture/fonts</span>)도 있습니다.</p>
+      <p>아래 ‘앱과 화면’ 표의 소프트웨어(Tauri와 Rust 라이브러리, React 등 화면 라이브러리, PDF.js, Pretendard)의 라이선스 전문은 아직 앱에서 열어 볼 수 없습니다. 다음 판(0.18.1)에서 <span class="path">설정 › 정보와 업데이트</span>에 오픈소스 고지와 함께 넣습니다.</p>
     </section>
     <section id="app">
       <h2>앱과 화면</h2>
       <table>
         <tr><th>Tauri</th><td>앱의 틀(Mac·Windows). MIT 또는 Apache-2.0</td></tr>
-        <tr><th>Rust 라이브러리</th><td>serde, tokio 등. 대부분 MIT 또는 Apache-2.0</td></tr>
+        <tr><th>Rust 라이브러리</th><td>serde, tokio, reqwest 등 300여 개. 대부분 MIT 또는 Apache-2.0이고, 일부는 BSD-3-Clause, ISC, MPL-2.0, Unicode-3.0, Zlib</td></tr>
         <tr><th>React</th><td>화면. MIT</td></tr>
         <tr><th>i18next, react-i18next</th><td>화면 문구 번역. MIT</td></tr>
-        <tr><th>PDF.js</th><td>PDF 쪽 보기. Apache-2.0. 함께 든 Liberation Sans 글꼴은 SIL Open Font License 1.1</td></tr>
+        <tr><th>PDF.js</th><td>PDF 쪽 보기. Apache-2.0. 함께 든 표준 글꼴 가운데 Liberation Sans는 SIL Open Font License 1.1, Foxit 글꼴은 BSD 형식(PDFium Authors), 문자 대응표(cmaps)는 Adobe의 BSD-3-Clause</td></tr>
         <tr><th>Ajv, @noble/hashes</th><td>보드 문서 검사·해시. MIT</td></tr>
         <tr><th>numbers-parser 형식 정의</th><td>Numbers 파일 읽기·쓰기에 쓰는 형식 정의. MIT</td></tr>
         <tr><th>Pretendard</th><td>Windows의 화면 글꼴. Copyright 2021 Kil Hyung-jin. SIL Open Font License 1.1</td></tr>
