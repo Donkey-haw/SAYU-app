@@ -4,6 +4,55 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.2",
+      "date": "2026-12-09",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "Windows 보안 강화와 줄바꿈 고침",
+      "changes": {
+        "보안": [
+          "Windows에서 AI가 만든 Python 작업(학습지 docx·PDF 만들기 등)의 격리를 강화했습니다. 이제 작업 공간 밖의 파일(로그인 파일·인증서 등)을 읽지 못하고, 인터넷은 AI가 인터넷 사용을 켠 작업에서만 닿습니다. Mac에서는 처음부터 이렇게 막혀 있었습니다.",
+          "경로를 다르게 적어 내부 파일과 개인 설정의 보호를 피하던 길을 막았습니다."
+        ],
+        "바뀐 것": [
+          "메모장 등에서 만든 Windows 줄바꿈 글 파일을 AI가 고쳐도 원래 줄바꿈이 그대로 남고, 고칠 문구도 줄바꿈과 상관없이 찾습니다."
+        ]
+      },
+      "title_en": "Stronger isolation on Windows and line-ending fixes",
+      "changes_en": {
+        "Security": [
+          "On Windows, Python jobs written by the AI (such as making worksheet docx and PDF files) are now more tightly isolated. They can no longer read files outside the workspace (such as login files and certificates), and they reach the internet only in jobs where the AI turns internet access on. On a Mac, they were blocked this way from the start.",
+          "Closed a way to get around the protection of internal files and personal settings by writing a path differently."
+        ],
+        "Changes": [
+          "When the AI edits a text file with Windows line endings (for example one made in Notepad), the file keeps its original line endings, and the text to change is found whatever its line endings."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.2.dmg",
+          "size": 121035121,
+          "sha256": "3a9c9551efde343b0202d026e43eea173f8a53b2d5f99a2b9f21afca4410b3c6"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.2.app.tar.gz",
+          "size": 122049562,
+          "sha256": "7ae2a63fe6410ee8e6b97801fe46d0fffb7fc1aa59aabb732e19bfdf282eb083",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVo2UTE5bXQxdlBjMlQ4NGgvOGZqdnpZZUJzVVZhQTk2RTE3c1I4R3FNSmVES1Q2ODBXS25tVnpMNTF4RFprZlZvdFhzbkl0Vy9iRk5hTGlhdFBXUEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5MjU5CWZpbGU6U0FZVS0wLjE4LjIuYXBwLnRhci5negpocXJQRFVyemM2UVV6US9jSkIydDZRODNvTUtiVHVKOTYrNHBreXV0Q1lCN295NzVSWit6b2x1L3NqWVd2N3VnNTVldEFWQWJKeVJXTXhJOHNhU2dDQT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.2_x64-setup.exe",
+          "size": 75005542,
+          "sha256": "eeaaafbcb2b8f806d7314347334fb3e80cb5282f961a944886c0cf66571aa5ec",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVlSWDdnemxlVzNzNWg0Q3pXTnEyMmRIZmxibnFrSlFmZFFUbDJ0bmR3NkgrZEZIeWlJcUszMWh5SDZmVXVnZkMwVGpGLy8zbXdkZTgzdVlBS09hcGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU3NjYwCWZpbGU6U0FZVV8wLjE4LjJfeDY0LXNldHVwLmV4ZQpVWW1RbWs3bVo1bDIrS2NCZGNEZlNXcVNhTXhiSkVQdUhpYlp4MkIzZS9qMGkvZnFGUzlHa0szaEhWUkt4RldxeU9DamlhWCt4RzIyMmpEQ0wxb3FBZz09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.1",
       "date": "2026-12-09",
       "app": "tauri",

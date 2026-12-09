@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css?v=4f15799dbc">
-<script src="assets/release.js?v=d9bab3e657" defer></script>
+<script src="assets/release.js?v=2904cf91d2" defer></script>
 <script src="assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-changelog">
@@ -45,6 +45,14 @@
 
 <div class="doc single">
   <div class="prose">
+    <section id="v0-18-2">
+      <h2>0.18.2</h2>
+      <p><time datetime="2026-12-09">2026년 12월 9일</time> · Windows 보안 강화와 줄바꿈 고침</p>
+      <h3>보안</h3>
+      <ul><li>Windows에서 AI가 만든 Python 작업(학습지 docx·PDF 만들기 등)의 격리를 강화했습니다. 이제 작업 공간 밖의 파일(로그인 파일·인증서 등)을 읽지 못하고, 인터넷은 AI가 인터넷 사용을 켠 작업에서만 닿습니다. Mac에서는 처음부터 이렇게 막혀 있었습니다.</li><li>경로를 다르게 적어 내부 파일과 개인 설정의 보호를 피하던 길을 막았습니다.</li></ul>
+      <h3>바뀐 것</h3>
+      <ul><li>메모장 등에서 만든 Windows 줄바꿈 글 파일을 AI가 고쳐도 원래 줄바꿈이 그대로 남고, 고칠 문구도 줄바꿈과 상관없이 찾습니다.</li></ul>
+    </section>
     <section id="v0-18-1">
       <h2>0.18.1</h2>
       <p><time datetime="2026-12-09">2026년 12월 9일</time> · 보안 고침과 만든 사람·오픈소스 고지</p>

@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css?v=4f15799dbc">
-<script src="../assets/release.js?v=d9bab3e657" defer></script>
+<script src="../assets/release.js?v=2904cf91d2" defer></script>
 <script src="../assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-changelog">
@@ -45,6 +45,14 @@
 
 <div class="doc single">
   <div class="prose">
+    <section id="v0-18-2">
+      <h2>0.18.2</h2>
+      <p><time datetime="2026-12-09">December 9, 2026</time> · Stronger isolation on Windows and line-ending fixes</p>
+      <h3>Security</h3>
+      <ul><li>On Windows, Python jobs written by the AI (such as making worksheet docx and PDF files) are now more tightly isolated. They can no longer read files outside the workspace (such as login files and certificates), and they reach the internet only in jobs where the AI turns internet access on. On a Mac, they were blocked this way from the start.</li><li>Closed a way to get around the protection of internal files and personal settings by writing a path differently.</li></ul>
+      <h3>Changes</h3>
+      <ul><li>When the AI edits a text file with Windows line endings (for example one made in Notepad), the file keeps its original line endings, and the text to change is found whatever its line endings.</li></ul>
+    </section>
     <section id="v0-18-1">
       <h2>0.18.1</h2>
       <p><time datetime="2026-12-09">December 9, 2026</time> · Security fixes, maker and open source notices</p>
