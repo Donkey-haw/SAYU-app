@@ -1,7 +1,7 @@
 <!--{"title": "Open source notices — SAYU", "description": "The open source software and licenses in SAYU, and a note on the AI tools, which aren't part of SAYU.", "nav": "notices"}-->
 <header class="doc-head">
   <h1 class="h-l">Open source notices</h1>
-  <p class="lead">SAYU is built on the open source software below. The full license texts for the material and board tools (Python) and the board fonts are inside the app. The full texts for the software used in the app's frame and screens aren't in the app yet; they're coming in the next version (0.18.1). SAYU's own copyright is in <a href="about.html">Maker and copyright</a>.</p>
+  <p class="lead">SAYU is built on the open source software below. The full license texts for all of it are inside the app (from 0.18.1): open them with <span class="path">Settings › About and updates › Open source notices</span>. SAYU's own copyright is in <a href="about.html">Maker and copyright</a>.</p>
 </header>
 
 <div class="doc">
@@ -15,13 +15,12 @@
   <div class="prose">
     <section id="where">
       <h2>Where the full texts are</h2>
-      <p>The license files and list (<span class="path">dependencies.json</span>) of the Python packages used by the material and board tools are in the app's <span class="path">runtime/notices</span> folder.</p>
+      <p>The list and full license texts of the software that comes with the app (Tauri and the Rust libraries, React and other screen libraries, PDF.js, the fonts, and Python and its packages for the material and board tools) are in one file, <span class="path">runtime/notices/THIRD-PARTY-NOTICES.txt</span>. In the app, open it with <span class="path">Settings › About and updates › Open source notices</span>. The same folder also holds each Python package's license files and their list (<span class="path">dependencies.json</span>).</p>
       <ul>
         <li><strong>Mac</strong>: <span class="path">SAYU.app/Contents/Resources/runtime/notices</span> (in Applications, right-click SAYU › Show Package Contents)</li>
         <li><strong>Windows</strong>: <span class="path">runtime\notices</span> in the folder where SAYU is installed</li>
       </ul>
       <p>The same <span class="path">runtime</span> folder also holds Python's own license (<span class="path">LICENSE.txt</span> in the <span class="path">python</span> folder) and the full SIL Open Font License texts for the board fonts (NanumGothic, NanumMyeongjo, Jua) in <span class="path">board/picture/fonts</span>.</p>
-      <p>The full license texts for the software in the ‘App and screens’ table below (Tauri and the Rust libraries, React and other screen libraries, PDF.js, Pretendard) can't be opened in the app yet. The next version (0.18.1) adds them, with open source notices, to <span class="path">Settings › About and updates</span>.</p>
     </section>
     <section id="app">
       <h2>App and screens</h2>

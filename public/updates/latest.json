@@ -1,22 +1,22 @@
 {
-  "version": "0.18.0",
-  "date": "2026-12-08",
-  "title": "영어 화면과 영어 답",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-0",
+  "version": "0.18.1",
+  "date": "2026-12-09",
+  "title": "보안 고침과 만든 사람·오픈소스 고지",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-1",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
-  "titleEn": "SAYU in English",
-  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-0",
+  "titleEn": "Security fixes, maker and open source notices",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-1",
   "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.0/SAYU-0.18.0.dmg",
-      "size": 120817255,
-      "sha256": "4ec076ddab87b5835f3ca69cf36a295963bb57949c916b84f3bb845e02075cc0"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.1/SAYU-0.18.1.dmg",
+      "size": 121007890,
+      "sha256": "3e2a51b5b79838e533b729378407fce4c574da6919a576df9ce6d4e126a2e04a"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.0/SAYU_0.18.0_x64-setup.exe",
-      "size": 74912011,
-      "sha256": "b4fce2982891c1e2f249855b0e13ac54c0784efa351c245e428eb43d5989caea"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.1/SAYU_0.18.1_x64-setup.exe",
+      "size": 74979930,
+      "sha256": "d4f475c78b110bf2ab949dbafef887f798dce6aaaa2320624b40249afa49415e"
     }
   }
 }

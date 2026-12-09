@@ -1,7 +1,7 @@
-<!--{"title": "Known issues — SAYU", "description": "Problems confirmed in the SAYU trial (0.18.0), ways around them, and the setups we tested.", "nav": "known-issues"}-->
+<!--{"title": "Known issues — SAYU", "description": "Problems confirmed in the SAYU trial (0.18.1), ways around them, and the setups we tested.", "nav": "known-issues"}-->
 <header class="doc-head">
   <h1 class="h-l">Known issues</h1>
-  <p class="lead">Problems confirmed in the current version (0.18.0) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
+  <p class="lead">Problems confirmed in the current version (0.18.1) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
 </header>
 
 <div class="doc">
@@ -11,7 +11,6 @@
     <a href="#install">Installing</a>
     <a href="#ai">Connecting the AI</a>
     <a href="#board">Boards and Numbers files</a>
-    <a href="#library">Library</a>
     <a href="#lessons">Lesson list</a>
     <a href="#language">English screens</a>
     <a href="#windows">Windows</a>
@@ -42,17 +41,10 @@
     </section>
     <section id="board">
       <h2>Boards and Numbers files</h2>
-      <h3>A board where the AI resized a table isn't saved as a Numbers file</h3>
-      <p>If the AI shrinks or stretches a whole table while editing a board, that board isn't saved as a Numbers file. The notice above the board, and the alert when you close it, show ‘Content that can't go into Numbers’ with <span class="path">SCALED_TABLE</span>. For a board you'll use in Numbers on an iPad, check that the Numbers file in the board folder is up to date.</p>
       <h3>It may look different in Numbers</h3>
       <p>When a board is saved as a Numbers file, some formatting may look a little different in Numbers. Worksheets' and assessments' paper size doesn't go into the Numbers file; only the objects go into the same places. Before using it with students, check the text, pictures and layout in Numbers on a real iPad. If something can't go into Numbers, SAYU tells you when it saves.</p>
       <h3>A board with both a whiteboard and a worksheet is shrunk when printed</h3>
       <p>If a board mixes whiteboard sheets and paper sheets, or uses different paper sizes, printing shrinks every page to fit inside the margins, even if you choose only the worksheet pages in the print dialog. A PDF keeps each paper sheet at its paper size, so save a PDF and print the pages you need from it.</p>
-    </section>
-    <section id="library">
-      <h2>Library</h2>
-      <h3>Adding to the Library doesn't start while a board is open</h3>
-      <p>If a board is open or the AI is replying, clicking <strong>Start</strong> does nothing and shows no reason. Close the board under ‘Open tabs’ in the sidebar (×), wait for the AI's reply to finish, and click it again.</p>
     </section>
     <section id="lessons">
       <h2>Lesson list</h2>
@@ -64,14 +56,10 @@
       <p>The English wording is still being polished. On English screens, we know of the following.</p>
       <h3>Places where Korean still shows</h3>
       <ul>
-        <li>The app's default text shown when ‘Teaching philosophy’ in My teaching preferences is empty is in Korean.</li>
+        <li>Opening a personal settings document you haven't written yet from ‘Philosophy &amp; Guidelines’ on the left shows the app's default text in Korean. In Settings › My teaching preferences it shows in English.</li>
         <li>The folder that holds Numbers files inside the board folder is named <span class="path">수업 보드-통합앱</span>, and the notice above the board shows that name. The default board folder is <span class="path">Documents/SAYU 앱 보드</span>.</li>
         <li>When designing an assessment, the AI's replies show the design file's name in Korean (<span class="path">평가설계.md</span>).</li>
       </ul>
-      <h3>Mac: menus mix languages when SAYU's language differs from macOS</h3>
-      <p>Menu items that macOS adds follow the macOS language. So on an English Mac with SAYU in Korean, ‘Close All’, ‘Writing Tools’, ‘AutoFill’, ‘Start Dictation…’ and ‘Emoji &amp; Symbols’ show in English, and on a Korean Mac with SAYU in English, items like ‘모두 닫기’ show in Korean. On English or Korean macOS, setting SAYU's language to ‘System’ keeps the screens and menus in the same language. This will be fixed in the next version.</p>
-      <h3>Windows: the ‘&amp;’ in the ‘New tab’ menu shows as an underscore</h3>
-      <p>In the ‘New tab’ menu on English screens, ‘Philosophy &amp; Guidelines’ shows as ‘Philosophy _Guidelines’.</p>
     </section>
     <section id="windows">
       <h2>Windows</h2>
