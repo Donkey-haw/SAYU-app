@@ -1,15 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://donkey-haw.github.io/SAYU-app/about.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/changelog.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/download.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/faq.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/guide.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/known-issues.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/notices.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/pilot.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/privacy.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/support.html</loc></url>
-  <url><loc>https://donkey-haw.github.io/SAYU-app/terms.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/about.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/changelog.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/download.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/faq.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/guide.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/known-issues.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/known-issues.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/known-issues.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/known-issues.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/notices.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/notices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/notices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/notices.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/pilot.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/pilot.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/support.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/terms.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/about.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/changelog.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/download.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/faq.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/guide.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/known-issues.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/known-issues.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/known-issues.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/known-issues.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/notices.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/notices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/notices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/notices.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/pilot.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/pilot.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/support.html"/>
+  </url>
+  <url>
+    <loc>https://donkey-haw.github.io/SAYU-app/en/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/terms.html"/>
+  </url>
 </urlset>

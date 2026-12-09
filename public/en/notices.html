@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source notices — SAYU</title>
+<meta name="description" content="The open source software and licenses in SAYU, and a note on the AI tools, which aren&#x27;t part of SAYU.">
+<meta property="og:title" content="Open source notices — SAYU">
+<meta property="og:description" content="The open source software and licenses in SAYU, and a note on the AI tools, which aren&#x27;t part of SAYU.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://donkey-haw.github.io/SAYU-app/en/notices.html">
+<meta property="og:image" content="https://donkey-haw.github.io/SAYU-app/assets/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://donkey-haw.github.io/SAYU-app/en/notices.html">
+<link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/notices.html">
+<link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/notices.html">
+<link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/notices.html">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=1bf0c7f84b">
+<script src="../assets/release.js?v=96b3f0921a" defer></script>
+<script src="../assets/site.js?v=458e612b39" defer></script>
+</head>
+<body class="page-notices">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="./" aria-label="SAYU home"><img src="../assets/img/sayu-mark.svg" alt="" width="26" height="22">SAYU</a>
+    <nav class="nav-links" aria-label="Sections of the intro page"><a href="./#features">Features</a><a href="./#flow">How it works</a><a href="./#screens">Screens</a><a href="./#examples">Examples</a></nav>
+    <nav class="nav-pages" aria-label="Site"><a href="guide.html">Guide</a><a href="faq.html">FAQ</a><a href="pilot.html">Try it</a></nav>
+    <a class="nav-lang" href="../notices.html" hreflang="ko" lang="ko" title="이 페이지의 한국어판">한국어</a>
+    <a class="btn btn-small" href="download.html"><svg class="icon" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4 16.5h12"/></svg>Download free</a>
+  </div>
+</header>
+<main id="main">
+<header class="doc-head">
+  <h1 class="h-l">Open source notices</h1>
+  <p class="lead">SAYU is built on the open source software below. The full license texts for the material and board tools (Python) and the board fonts are inside the app. The full texts for the software used in the app's frame and screens aren't in the app yet; they're coming in the next version (0.18.1). SAYU's own copyright is in <a href="about.html">Maker and copyright</a>.</p>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="On this page">
+    <h2>On this page</h2>
+    <a href="#where">Where the full texts are</a>
+    <a href="#app">App and screens</a>
+    <a href="#runtime">Material and board tools</a>
+    <a href="#ai-tools">AI tools</a>
+  </nav>
+  <div class="prose">
+    <section id="where">
+      <h2>Where the full texts are</h2>
+      <p>The license files and list (<span class="path">dependencies.json</span>) of the Python packages used by the material and board tools are in the app's <span class="path">runtime/notices</span> folder.</p>
+      <ul>
+        <li><strong>Mac</strong>: <span class="path">SAYU.app/Contents/Resources/runtime/notices</span> (in Applications, right-click SAYU › Show Package Contents)</li>
+        <li><strong>Windows</strong>: <span class="path">runtime\notices</span> in the folder where SAYU is installed</li>
+      </ul>
+      <p>The same <span class="path">runtime</span> folder also holds Python's own license (<span class="path">LICENSE.txt</span> in the <span class="path">python</span> folder) and the full SIL Open Font License texts for the board fonts (NanumGothic, NanumMyeongjo, Jua) in <span class="path">board/picture/fonts</span>.</p>
+      <p>The full license texts for the software in the ‘App and screens’ table below (Tauri and the Rust libraries, React and other screen libraries, PDF.js, Pretendard) can't be opened in the app yet. The next version (0.18.1) adds them, with open source notices, to <span class="path">Settings › About and updates</span>.</p>
+    </section>
+    <section id="app">
+      <h2>App and screens</h2>
+      <table>
+        <tr><th>Tauri</th><td>The app's frame (Mac and Windows). MIT or Apache-2.0</td></tr>
+        <tr><th>Rust libraries</th><td>About 300, including serde, tokio and reqwest. Mostly MIT or Apache-2.0; some BSD-3-Clause, ISC, MPL-2.0, Unicode-3.0 or Zlib</td></tr>
+        <tr><th>React</th><td>Screens. MIT</td></tr>
+        <tr><th>i18next, react-i18next</th><td>Translating screen text. MIT</td></tr>
+        <tr><th>PDF.js</th><td>Viewing PDF pages. Apache-2.0. Of its bundled standard fonts, Liberation Sans is under the SIL Open Font License 1.1 and the Foxit fonts under a BSD-style license (PDFium Authors); the character maps (cmaps) are under Adobe's BSD-3-Clause</td></tr>
+        <tr><th>Ajv, @noble/hashes</th><td>Checking and hashing board documents. MIT</td></tr>
+        <tr><th>numbers-parser format definitions</th><td>Format definitions for reading and writing Numbers files. MIT</td></tr>
+        <tr><th>Pretendard</th><td>The screen font on Windows. Copyright 2021 Kil Hyung-jin. SIL Open Font License 1.1</td></tr>
+        <tr><th>NanumGothic, NanumMyeongjo</th><td>Board fonts. Copyright 2010 NHN Corporation. SIL Open Font License 1.1</td></tr>
+        <tr><th>Jua (BM JUA)</th><td>Board font. Copyright 2018 The Jua Project Authors. SIL Open Font License 1.1</td></tr>
+      </table>
+      <p>The app draws its screens with the system's web view (WebKit on Mac, WebView2 on Windows). These come with the operating system and aren't part of SAYU. The fonts above are included in the app as the original, unmodified files.</p>
+    </section>
+    <section id="runtime">
+      <h2>Material and board tools</h2>
+      <p>Library PDF handling, making output files and the board tools run on the Python bundled with the app.</p>
+      <table>
+        <tr><th>Python</th><td>PSF License</td></tr>
+        <tr><th>PyInstaller</th><td>Used to bundle the tools. GPLv2 or later (with an exception for bundled programs)</td></tr>
+        <tr><th>pypdfium2, PDFium</th><td>Reading PDFs. Apache-2.0 or BSD-3-Clause</td></tr>
+        <tr><th>numbers-parser</th><td>Numbers files. MIT</td></tr>
+        <tr><th>Pillow</th><td>Image processing. MIT-CMU</td></tr>
+        <tr><th>python-docx, ReportLab</th><td>Making documents and PDFs. MIT, BSD</td></tr>
+        <tr><th>MCP Python SDK</th><td>Connecting the tools. MIT</td></tr>
+        <tr><th>Others</th><td>protobuf (BSD-3-Clause), certifi (MPL-2.0), enum-tools (LGPL-3.0 or later) and more. The full list with versions is in the <span class="path">notices</span> folder above.</td></tr>
+      </table>
+    </section>
+    <section id="ai-tools">
+      <h2>AI tools</h2>
+      <p>Codex (OpenAI) and Claude Code (Anthropic) aren't part of SAYU. SAYU uses the copy installed on your computer, or downloads it from the company's official source when you click Download, and uses it unchanged. Each company's license and terms apply to these tools. Codex is under Apache-2.0, and Claude Code follows Anthropic's terms.</p>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand"><a class="brand" href="./"><img src="../assets/img/sayu-mark.svg" alt="" width="22" height="19">SAYU</a>
+      <p>Lesson design that starts from the teacher's thinking. Free trial for Mac and Windows.</p></div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div><h2>SAYU</h2><a href="./">About SAYU</a><a href="download.html">Download</a><a href="changelog.html">Release notes</a><a href="known-issues.html">Known issues</a></div>
+      <div><h2>Help</h2><a href="guide.html">Guide</a><a href="faq.html">FAQ</a><a href="support.html">Contact and report a problem</a><a href="pilot.html">Try it and tell us</a></div>
+      <div><h2>Policies</h2><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="notices.html">Open source notices</a><a href="about.html">Maker and copyright</a></div>
+    </nav>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 LIM JONG HYEOK</span>
+    <span>Apple, Mac, iPad and Numbers are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. ChatGPT and Codex are trademarks of OpenAI. Claude and Claude Code are trademarks of Anthropic. SAYU is not affiliated with these companies, and they do not make or endorse SAYU.</span>
+  </div>
+</footer>
+</body>
+</html>

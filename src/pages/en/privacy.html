@@ -1,0 +1,101 @@
+<!--{"title": "Privacy policy — SAYU", "description": "What the SAYU app and this website store and where, what they send and where to, and how we handle messages you send us.", "nav": "privacy"}-->
+<header class="doc-head">
+  <h1 class="h-l">Privacy policy</h1>
+  <p class="lead">SAYU keeps your lesson records on your computer. SAYU has no server and no accounts. This page sets out what is stored where, and what leaves your computer.</p>
+  <p class="dl-meta">As of <time datetime="2026-12-09">December 9, 2026</time> · Trial version (from 0.15) · <a href="#history">Change history</a></p>
+  <div class="note"><strong>This is a translation</strong>If it differs from the <a href="../privacy.html" hreflang="ko" lang="ko">Korean version</a>, the Korean version applies.</div>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="On this page">
+    <h2>On this page</h2>
+    <a href="#app">What the app stores</a>
+    <a href="#outbound">What the app sends out</a>
+    <a href="#ai">What goes to the AI service</a>
+    <a href="#students">Student information</a>
+    <a href="#site">This website</a>
+    <a href="#mail">Messages you send us</a>
+    <a href="#rights">Your rights and contact</a>
+    <a href="#history">Change history</a>
+  </nav>
+  <div class="prose">
+    <section id="app">
+      <h2>What the app stores</h2>
+      <p>Lesson chats, lesson documents, My teaching preferences, PDFs added to the Library, and boards are all stored in the workspace on your computer.</p>
+      <ul>
+        <li><strong>Mac</strong>: <span class="path">~/Library/Application Support/kr.sayu.app</span></li>
+        <li><strong>Windows</strong>: <span class="path">%LOCALAPPDATA%\kr.sayu.app</span></li>
+        <li>Boards' Numbers files: the <span class="path">수업 보드-통합앱</span> folder inside the board folder you chose (<span class="path">Documents/SAYU 앱 보드</span> if you haven't chosen one)</li>
+      </ul>
+      <p>Files opened with ‘My Numbers files’ are saved in their own place. The file as it was before saving, and the list of recently opened files (paths only), are kept in the data folder above. The chat in a file window lasts only while the window is open and isn't kept.</p>
+      <p>SAYU doesn't collect usage statistics or error reports automatically. Diagnostics are made into a file only when you click <strong>Export diagnostics…</strong>, and you decide whether to send it.</p>
+      <p>Backup files are made where you choose, and AI sign-in details aren't included. Uninstalling the app leaves the workspace and backups until you remove them yourself.</p>
+    </section>
+
+    <section id="outbound">
+      <h2>What the app sends out</h2>
+      <p>These are all of SAYU's outside connections. It doesn't send lesson records or account details to SAYU. Any place it connects to can see the IP address that connects.</p>
+      <table>
+        <tr><th>AI service</th><td>The ChatGPT (OpenAI) or Claude (Anthropic) account you connected. See ‘What goes to the AI service’ below.</td></tr>
+        <tr><th>Downloading and checking AI tools</th><td>Codex comes from GitHub (OpenAI's public distribution) and Claude Code from Anthropic's distribution (Google storage). SAYU connects when you click Download and at the daily check for new versions. It only reads version numbers and downloads; it sends nothing. You can turn off the daily check in <span class="path">Settings › AI tools</span>.</td></tr>
+        <tr><th>Checking for app updates</th><td>Once a day it reads this site's list of versions (<span class="path">updates/latest.json</span>). Versions are compared inside the app, and nothing is sent. You can turn it off in <span class="path">Settings › About and updates</span>. When you click <strong>Update now</strong>, the new version is downloaded from GitHub Releases.</td></tr>
+        <tr><th>Checking web materials</th><td>When the AI checks public web materials, SAYU itself opens the pages, pictures and PDFs at those addresses. It double-checks that nothing read from your workspace goes out inside an address. No sign-in is used.</td></tr>
+      </table>
+    </section>
+
+    <section id="ai">
+      <h2>What goes to the AI service</h2>
+      <p>SAYU sends requests to the ChatGPT (OpenAI) or Claude (Anthropic) account you connected, through each company's official AI tool. What goes to that company is:</p>
+      <ul>
+        <li>The messages you write and the earlier part of that chat</li>
+        <li>The lesson documents, preferences, material pages and board content the AI reads to answer</li>
+        <li>In a ‘My Numbers files’ window, the content of that file's board</li>
+        <li>The addresses of public web materials the AI checked</li>
+      </ul>
+      <p>The AI reads only the workspace, folders you linked and files you opened. SAYU can't see the search words ChatGPT or Claude use in their own web searches.</p>
+      <p>Sign-in is handled and kept on your computer by each company's AI tool. If you choose to sign in separately for SAYU, the AI tool keeps that sign-in inside SAYU's data folder. SAYU never reads or sends sign-in details. How the company keeps and uses what you send depends on your account's plan and settings and on that company's privacy policy. If you don't want it used for training, check the data settings of each service.</p>
+    </section>
+
+    <section id="students">
+      <h2>Student information</h2>
+      <p>SAYU doesn't ask for, and doesn't need, students' real names, student numbers, contact details, report cards or the original text of counseling or assessments. Classes are made with anonymous nicknames, and SAYU asks you to describe students at the class level.</p>
+      <p>Still, whatever you write in chats or materials may go to the AI service. Please don't write anything that identifies a student. If your school or district has rules on data protection or AI use, follow them first.</p>
+    </section>
+
+    <section id="site">
+      <h2>This website</h2>
+      <p>This site uses no cookies, visitor statistics or ad tracking. The services that host it may keep access logs.</p>
+      <ul>
+        <li>The site is served by GitHub Pages, and the installers by GitHub Releases. GitHub may record IP addresses and similar information for security.</li>
+        <li>The font (Pretendard) loads from jsDelivr, which receives connection information in doing so.</li>
+      </ul>
+    </section>
+
+    <section id="mail">
+      <h2>Messages you send us</h2>
+      <table>
+        <tr><th>What we receive</th><td>Your email address, what you write, and any screenshots or diagnostics files you attach</td></tr>
+        <tr><th>How we use it</th><td>Only to reply and to improve SAYU. We don't publish it or pass it on.</td></tr>
+        <tr><th>Keeping and deleting</th><td>Kept during the trial and deleted when the trial ends. If you ask, we delete it right away.</td></tr>
+      </table>
+    </section>
+
+    <section id="rights">
+      <h2>Your rights and contact</h2>
+      <p>You can ask to see, correct or delete what you sent us.</p>
+      <table>
+        <tr><th>Responsible for privacy</th><td>{{maker_en}}, an elementary school teacher in Korea, who made SAYU (<a href="about.html">Maker and copyright</a>).</td></tr>
+        <tr><th>Contact</th><td><a href="mailto:{{email}}">{{email}}</a></td></tr>
+      </table>
+      <p>If this policy changes, we update the date at the top of this page and note what changed in the <a href="#history">Change history</a> below. If it changes with a new version, we also note it in the <a href="changelog.html">Release notes</a>.</p>
+    </section>
+
+    <section id="history">
+      <h2>Change history</h2>
+      <ul>
+        <li><time datetime="2026-12-09">December 9, 2026</time>: Named the person responsible for privacy. Added where files opened with ‘My Numbers files’ are stored and what goes to the AI, and where in-app updates (‘Update now’) are downloaded from. Published this English translation.</li>
+        <li><time datetime="2026-11-30">November 30, 2026</time>: First written (0.15).</li>
+      </ul>
+    </section>
+  </div>
+</div>

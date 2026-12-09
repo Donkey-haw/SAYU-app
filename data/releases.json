@@ -18,6 +18,16 @@
           "좁은 곁 대화에서 답 아래 줄(고친 파일·참고·복사 단추)이 칸보다 길면 다음 줄로 내려가, 단추가 잘리지 않습니다."
         ]
       },
+      "title_en": "SAYU in English",
+      "changes_en": {
+        "Changes": [
+          "You can now use SAYU in English. Choose ‘English’ in Settings › Appearance › Language, and from the next time you open SAYU, the screens, the AI's replies, lesson documents and board text are in English. ‘System’ follows your computer's language (English on an English Mac or Windows PC, Korean otherwise). The English wording is still being polished.",
+          "On English screens, new boards' column titles, cover button and badges, and the unit and lesson names in the sidebar, are also in English. Lesson file names stay as they are.",
+          "Fixed a problem where a board couldn't be saved as a Numbers file when a sheet had two tables, because both were named ‘New table’. New tables are now named ‘Table 1’, ‘Table 2’ and so on, as in Numbers. Boards that already have duplicate names get numbers only in the Numbers file (the names on the board stay).",
+          "On Windows, the Find button's shortcut (Ctrl+Shift+A), the iPad note in Settings › Board folder (iCloud Drive for Windows or OneDrive) and the build description in Diagnostics now fit Windows.",
+          "In a narrow side chat, the line under a reply (edited files, references and the copy button) wraps to the next line when it's too long, so the buttons aren't cut off."
+        ]
+      },
       "files": [
         {
           "platform": "mac",

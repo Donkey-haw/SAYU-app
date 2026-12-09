@@ -1,8 +1,10 @@
 // SAYU site script. No tracking, no cookies.
 // The released files come from assets/release.js (site/build.py makes it from
-// site/data/releases.json): { mac: {url, version, date, size, sha256, name}, windows: {...} }.
+// site/data/releases.json): { mac: {url, version, trial, date, size, sha256, name}, windows: {...} }.
+// trial: the old Swift app's release, worded here in the page's language.
 const RELEASE = window.SAYU_RELEASE || {};
-const LABELS = { mac: 'macOS용 내려받기', windows: 'Windows용 내려받기' };
+const EN = document.documentElement.lang === 'en';
+const LABELS = EN ? { mac: 'Download for macOS', windows: 'Download for Windows' } : { mac: 'macOS용 내려받기', windows: 'Windows용 내려받기' };
 // "primary": the visitor's own system only. Without a file for it the button says it is not
 // ready, and the per-system links below it offer the other one (never a file that cannot
 // be installed on this computer).
@@ -29,12 +31,14 @@ document.querySelectorAll('[data-download]').forEach((el) => {
   } else {
     el.setAttribute('aria-disabled', 'true');
     el.removeAttribute('href');
-    if (label) label.textContent = primary ? `${platform === 'windows' ? 'Windows' : 'macOS'}용 파일 준비 중` : `${label.textContent}(준비 중)`;
+    const os = platform === 'windows' ? 'Windows' : 'macOS';
+    if (label) label.textContent = EN ? (primary ? `${os} file coming soon` : `${label.textContent} (coming soon)`) : (primary ? `${os}용 파일 준비 중` : `${label.textContent}(준비 중)`);
   }
 });
 document.querySelectorAll('[data-version]').forEach((el) => {
   const file = RELEASE[platformOf(el.dataset.version)];
-  el.textContent = file ? `${file.version} · ${file.size} · ${file.name}` : '이 운영체제용 파일은 준비 중입니다.';
+  const version = file && file.trial ? `${file.version}${EN ? ' trial' : ' 체험판'}` : file && file.version;
+  el.textContent = file ? `${version} · ${file.size} · ${file.name}` : (EN ? 'The file for this system is not ready yet.' : '이 운영체제용 파일은 준비 중입니다.');
 });
 
 // Reading pages: highlight the section in view.

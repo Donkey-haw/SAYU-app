@@ -4,6 +4,9 @@
   "title": "영어 화면과 영어 답",
   "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-0",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
+  "titleEn": "SAYU in English",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-0",
+  "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
       "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.0/SAYU-0.18.0.dmg",

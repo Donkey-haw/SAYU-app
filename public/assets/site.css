@@ -48,6 +48,8 @@ a:hover { text-decoration: underline; }
 .nav-links a, .nav-pages a { color: var(--ink-2); font-weight: 500; }
 .nav-links a:hover, .nav-pages a:hover { color: var(--ink); text-decoration: none; }
 .nav-pages a[aria-current="page"] { color: var(--teal); font-weight: 650; }
+.nav-lang { flex: none; font-size: 14px; font-weight: 600; color: var(--ink-2); border: 1px solid var(--hair); border-radius: 999px; padding: 4px 11px; white-space: nowrap; }
+.nav-lang:hover { color: var(--ink); text-decoration: none; border-color: var(--ink-2); }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(180deg, var(--teal-2), var(--teal)); color: #fff; border-radius: 12px; font-weight: 650; font-size: 15px; padding: 10px 18px; border: 0; cursor: pointer; box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 8px 18px -8px rgba(10, 107, 121, .65); transition: filter .2s, transform .2s var(--ease), box-shadow .2s; }
@@ -185,8 +187,8 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
 .prose ul, .prose ol { margin: 0 0 16px; padding-left: 1.3em; }
 .prose li { margin-bottom: 6px; }
 .prose strong { color: var(--ink); font-weight: 650; }
-.prose .note { background: var(--teal-mist); border-radius: 14px; padding: 16px 20px; margin: 20px 0; font-size: 15.5px; box-shadow: inset 0 0 0 1px rgba(10, 107, 121, .1); }
-.prose .note strong { display: block; margin-bottom: 2px; color: var(--teal-ink); }
+.prose .note, .doc-head .note { background: var(--teal-mist); border-radius: 14px; padding: 16px 20px; margin: 20px 0; font-size: 15.5px; box-shadow: inset 0 0 0 1px rgba(10, 107, 121, .1); }
+.prose .note strong, .doc-head .note strong { display: block; margin-bottom: 2px; color: var(--teal-ink); }
 .prose table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 15px; margin: 8px 0 20px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--hair); overflow: hidden; background: #fff; }
 .prose th, .prose td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--hair); vertical-align: top; }
 .prose tr:last-child th, .prose tr:last-child td { border-bottom: 0; }
@@ -255,7 +257,7 @@ body:not(.page-index) main { background: radial-gradient(50% 380px at 85% 0%, rg
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .nav-pages { display: none; }
-  .nav .btn-small { margin-left: auto; }
+  .nav-lang { margin-left: auto; }
   .hero-copy .lead br { display: none; }
   .cards.four, .cards.three, .flow { grid-template-columns: 1fr; }
   .panel { padding: 28px 20px; }
@@ -299,3 +301,9 @@ a.shot-link { display: block; }
 .shots figcaption, .prose figure.app-figure figcaption { margin-top: 10px; }
 .prose figure.app-figure { margin: 18px 0 22px; }
 @media (max-width: 860px) { .shots.two { grid-template-columns: 1fr; } }
+@media (max-width: 420px) {
+  .nav-in { gap: 10px; padding: 0 14px; }
+  .brand { flex: none; }
+  .nav-lang { padding: 3px 8px; font-size: 13px; }
+  .nav .btn-small { flex: none; white-space: nowrap; padding: 8px 10px; }
+}

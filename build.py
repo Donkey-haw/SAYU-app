@@ -68,43 +68,75 @@ def icon(name, size=20, cls='icon'):
             f'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>')
 
 
-# Section links of the intro page, then the reading pages.
-SECTIONS = [('features', '주요 기능'), ('flow', '이용 과정'), ('screens', '실제 화면'), ('examples', '활용 예시')]
-PAGES = [('guide', 'guide.html', '사용 설명서'), ('faq', 'faq.html', '자주 묻는 질문'), ('pilot', 'pilot.html', '시험 배포 참여')]
+# The maker's name on the English pages, as the teacher writes it (2026-12-09).
+MAKER_EN = 'LIM JONG HYEOK'
+
+# The site's words per language (docs/배포-사이트-계획.md, W6-b): Korean at the site's root,
+# English under en/. Each page in one language links to the same page in the other.
+LANGS = ('ko', 'en')
+WORDS = {
+    'ko': {
+        'sections': [('features', '주요 기능'), ('flow', '이용 과정'), ('screens', '실제 화면'), ('examples', '활용 예시')],
+        'pages': [('guide', 'guide.html', '사용 설명서'), ('faq', 'faq.html', '자주 묻는 질문'), ('pilot', 'pilot.html', '시험 배포 참여')],
+        'skip': '본문으로 건너뛰기', 'home': 'SAYU 처음으로', 'nav_sections': '소개 페이지 구역', 'nav_site': '사이트',
+        'download': '무료로 내려받기', 'other': 'English', 'other_label': 'English version of this page',
+        'tagline': '선생님의 생각에서 시작하는 수업 설계. Mac·Windows 시험 배포판.', 'footer': '바닥글',
+        'cols': [('SAYU', [('./', '소개'), ('download.html', '내려받기'), ('changelog.html', '업데이트 기록'), ('known-issues.html', '알려진 문제')]),
+                 ('도움', [('guide.html', '사용 설명서'), ('faq.html', '자주 묻는 질문'), ('support.html', '문의·문제 알리기'), ('pilot.html', '시험 배포 참여')]),
+                 ('정책', [('privacy.html', '개인정보 처리방침'), ('terms.html', '이용 조건'), ('notices.html', '오픈소스 고지'), ('about.html', '만든 사람과 저작권')])],
+        'copyright': '© 2026 임종혁',
+        'trademarks': 'Apple, Mac, iPad, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.',
+    },
+    'en': {
+        'sections': [('features', 'Features'), ('flow', 'How it works'), ('screens', 'Screens'), ('examples', 'Examples')],
+        'pages': [('guide', 'guide.html', 'Guide'), ('faq', 'faq.html', 'FAQ'), ('pilot', 'pilot.html', 'Try it')],
+        'skip': 'Skip to content', 'home': 'SAYU home', 'nav_sections': 'Sections of the intro page', 'nav_site': 'Site',
+        'download': 'Download free', 'other': '한국어', 'other_label': '이 페이지의 한국어판',
+        'tagline': "Lesson design that starts from the teacher's thinking. Free trial for Mac and Windows.", 'footer': 'Footer',
+        'cols': [('SAYU', [('./', 'About SAYU'), ('download.html', 'Download'), ('changelog.html', 'Release notes'), ('known-issues.html', 'Known issues')]),
+                 ('Help', [('guide.html', 'Guide'), ('faq.html', 'FAQ'), ('support.html', 'Contact and report a problem'), ('pilot.html', 'Try it and tell us')]),
+                 ('Policies', [('privacy.html', 'Privacy policy'), ('terms.html', 'Terms of use'), ('notices.html', 'Open source notices'), ('about.html', 'Maker and copyright')])],
+        'copyright': '© 2026 ' + MAKER_EN,
+        'trademarks': 'Apple, Mac, iPad and Numbers are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. ChatGPT and Codex are trademarks of OpenAI. Claude and Claude Code are trademarks of Anthropic. SAYU is not affiliated with these companies, and they do not make or endorse SAYU.',
+    },
+}
 # The report form (문의·신고). Empty: the support page offers mail only.
 FORM_URL = ''
 
 LAYOUT = '''<!doctype html>
-<html lang="ko">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
+{base}<title>{title}</title>
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{site}assets/img/og.png">
+<meta property="og:locale" content="{og_locale}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
+{alternates}
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v={css_v}">
-<script src="assets/release.js?v={release_v}" defer></script>
-<script src="assets/site.js?v={js_v}" defer></script>
+<link rel="stylesheet" href="{root}assets/site.css?v={css_v}">
+<script src="{root}assets/release.js?v={release_v}" defer></script>
+<script src="{root}assets/site.js?v={js_v}" defer></script>
 </head>
 <body class="page-{nav}">
-<a class="skip" href="#main">본문으로 건너뛰기</a>
+<a class="skip" href="#main">{w[skip]}</a>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="./" aria-label="SAYU 처음으로"><img src="assets/img/sayu-mark.svg" alt="" width="26" height="22">SAYU</a>
-    <nav class="nav-links" aria-label="소개 페이지 구역">{sections}</nav>
-    <nav class="nav-pages" aria-label="사이트">{pages}</nav>
-    <a class="btn btn-small" href="download.html">{download}무료로 내려받기</a>
+    <a class="brand" href="./" aria-label="{w[home]}"><img src="{root}assets/img/sayu-mark.svg" alt="" width="26" height="22">SAYU</a>
+    <nav class="nav-links" aria-label="{w[nav_sections]}">{sections}</nav>
+    <nav class="nav-pages" aria-label="{w[nav_site]}">{pages}</nav>
+    <a class="nav-lang" href="{other_href}" hreflang="{other_lang}" lang="{other_lang}" title="{w[other_label]}">{w[other]}</a>
+    <a class="btn btn-small" href="download.html">{download}{w[download]}</a>
   </div>
 </header>
 <main id="main">
@@ -112,22 +144,26 @@ LAYOUT = '''<!doctype html>
 </main>
 <footer class="foot">
   <div class="foot-in">
-    <div class="foot-brand"><a class="brand" href="./"><img src="assets/img/sayu-mark.svg" alt="" width="22" height="19">SAYU</a>
-      <p>선생님의 생각에서 시작하는 수업 설계. Mac·Windows 시험 배포판.</p></div>
-    <nav class="foot-cols" aria-label="바닥글">
-      <div><h2>SAYU</h2><a href="./">소개</a><a href="download.html">내려받기</a><a href="changelog.html">업데이트 기록</a><a href="known-issues.html">알려진 문제</a></div>
-      <div><h2>도움</h2><a href="guide.html">사용 설명서</a><a href="faq.html">자주 묻는 질문</a><a href="support.html">문의·문제 알리기</a><a href="pilot.html">시험 배포 참여</a></div>
-      <div><h2>정책</h2><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용 조건</a><a href="notices.html">오픈소스 고지</a><a href="about.html">만든 사람과 저작권</a></div>
+    <div class="foot-brand"><a class="brand" href="./"><img src="{root}assets/img/sayu-mark.svg" alt="" width="22" height="19">SAYU</a>
+      <p>{w[tagline]}</p></div>
+    <nav class="foot-cols" aria-label="{w[footer]}">
+      {cols}
     </nav>
   </div>
   <div class="foot-legal">
-    <span>© 2026 임종혁</span>
-    <span>Apple, Mac, iPad, Numbers는 Apple Inc.의, Windows는 Microsoft Corporation의 상표입니다. ChatGPT와 Codex는 OpenAI의, Claude와 Claude Code는 Anthropic의 상표입니다. SAYU는 이들 회사와 관련이 없으며, 이들 회사가 SAYU를 만들거나 보증하지 않습니다.</span>
+    <span>{w[copyright]}</span>
+    <span>{w[trademarks]}</span>
   </div>
 </footer>
 </body>
 </html>
 '''
+
+
+def page_url(lang, name):
+    """A page's address on the site: Korean at the root, English under en/."""
+    stem = '' if name == 'index.html' else name
+    return SITE_URL + ('en/' if lang == 'en' else '') + stem
 
 
 def version(path):
@@ -141,43 +177,84 @@ def build():
     data = load_releases()
     write_release_outputs(data)
     css_v, js_v, release_v = version('assets/site.css'), version('assets/site.js'), version('assets/release.js')
-    entries = changelog_entries(data)
+    entries = {lang: changelog_entries(data, lang) for lang in LANGS}
     # A page removed or renamed in src/pages goes from public/ too (else links to it would pass).
-    for stale in OUT.glob('*.html'):
-        if not (SRC / stale.name).exists():
-            stale.unlink()
-    current = ' aria-current="page"'
-    for page in sorted(SRC.glob('*.html')):
-        text = page.read_text(encoding='utf-8')
-        header = re.match(r'<!--(\{.*?\})-->\r?\n', text, re.S)
-        if not header:
-            fail(f'{page.name}: 첫 줄에 <!--{{"title": ...}}--> 머리가 없습니다.')
-        meta = json.loads(header.group(1))
-        body = text[header.end():]
-        body = re.sub(r'\{\{icon:(\w+)(?::(\d+))?\}\}', lambda m: icon(m.group(1), int(m.group(2) or 20)), body)
-        body = body.replace('{{email}}', EMAIL).replace('{{releases}}', entries)
-        body = re.sub(r'<!--form-->(.*?)<!--/form-->', lambda m: m.group(1).replace('{{form}}', FORM_URL) if FORM_URL else '', body, flags=re.S)
-        here = meta.get('nav')
-        prefix = '' if page.stem == 'index' else './'
-        sections = ''.join(f'<a href="{prefix}#{key}">{label}</a>' for key, label in SECTIONS)
-        pages = ''.join(f'<a href="{href}"{current if key == here else ""}>{label}</a>' for key, href, label in PAGES)
-        url = SITE_URL + ('' if page.stem == 'index' else page.name)
-        page_html = LAYOUT.format(css_v=css_v, js_v=js_v, release_v=release_v, site=SITE_URL, url=url, title=html.escape(meta['title']), description=html.escape(meta['description']), nav=meta.get('nav', page.stem), sections=sections, pages=pages, download=icon('download', 16), body=body, email=EMAIL)
-        if page.stem == '404':
-            # Served for any missing path, also deep ones: the links resolve from the site's root.
-            page_html = page_html.replace('<head>\n', f'<head>\n<base href="{SITE_URL}">\n', 1)
-        (OUT / page.name).write_text(page_html, encoding='utf-8')
-        print('built', page.name)
+    for lang in LANGS:
+        for stale in (OUT / LANG_DIR[lang]).glob('*.html'):
+            if not (SRC / LANG_DIR[lang] / stale.name).exists():
+                stale.unlink()
+    for lang in LANGS:
+        (OUT / LANG_DIR[lang]).mkdir(parents=True, exist_ok=True)
+        names = {p.name for p in (SRC / LANG_DIR[lang]).glob('*.html')}
+        other = 'en' if lang == 'ko' else 'ko'
+        others = {p.name for p in (SRC / LANG_DIR[other]).glob('*.html')}
+        if names != others:
+            fail(f'한국어 쪽과 영어 쪽이 짝이 맞지 않습니다: {sorted(names ^ others)}')
+        for page in sorted((SRC / LANG_DIR[lang]).glob('*.html')):
+            render(page, lang, entries[lang], css_v, js_v, release_v)
     write_crawl_files()
     check_links()
 
 
+# Each language's folder under src/pages and public.
+LANG_DIR = {'ko': '', 'en': 'en'}
+
+
+def render(page, lang, entries, css_v, js_v, release_v):
+    w = WORDS[lang]
+    current = ' aria-current="page"'
+    text = page.read_text(encoding='utf-8')
+    header = re.match(r'<!--(\{.*?\})-->\r?\n', text, re.S)
+    if not header:
+        fail(f'{LANG_DIR[lang]}/{page.name}: 첫 줄에 <!--{{"title": ...}}--> 머리가 없습니다.')
+    meta = json.loads(header.group(1))
+    body = text[header.end():]
+    body = re.sub(r'\{\{icon:(\w+)(?::(\d+))?\}\}', lambda m: icon(m.group(1), int(m.group(2) or 20)), body)
+    body = body.replace('{{email}}', EMAIL).replace('{{maker_en}}', MAKER_EN)
+    body = re.sub(r'<!--form-->(.*?)<!--/form-->', lambda m: m.group(1).replace('{{form}}', FORM_URL) if FORM_URL else '', body, flags=re.S)
+    # Checked before the release notes go in: their text may hold '{{' of its own.
+    if '{{' in body.replace('{{releases}}', ''):
+        fail(f'{(LANG_DIR[lang] + "/") if LANG_DIR[lang] else ""}{page.name}: 바꾸지 못한 {{{{…}}}}가 남았습니다.')
+    body = body.replace('{{releases}}', entries)
+    here = meta.get('nav')
+    prefix = '' if page.stem == 'index' else './'
+    sections = ''.join(f'<a href="{prefix}#{key}">{label}</a>' for key, label in w['sections'])
+    pages = ''.join(f'<a href="{href}"{current if key == here else ""}>{label}</a>' for key, href, label in w['pages'])
+    cols = '\n      '.join(f'<div><h2>{head}</h2>' + ''.join(f'<a href="{href}">{label}</a>' for href, label in links) + '</div>' for head, links in w['cols'])
+    other = 'en' if lang == 'ko' else 'ko'
+    root = '../' if lang == 'en' else ''
+    # The same page in the other language, relative to this one.
+    other_href = ('en/' if lang == 'ko' else '../') + ('' if page.name == 'index.html' else page.name)
+    alternates = '\n'.join([f'<link rel="alternate" hreflang="{l}" href="{page_url(l, page.name)}">' for l in LANGS]
+                           + [f'<link rel="alternate" hreflang="x-default" href="{page_url("ko", page.name)}">'])
+    base = ''
+    if page.stem == '404':
+        # Served for any missing path, also deep ones: the links resolve from the language's root.
+        base = f'<base href="{SITE_URL}{LANG_DIR[lang] + "/" if LANG_DIR[lang] else ""}">\n'
+    page_html = LAYOUT.format(lang=lang, base=base, css_v=css_v, js_v=js_v, release_v=release_v, site=SITE_URL, url=page_url(lang, page.name),
+                              title=html.escape(meta['title']), description=html.escape(meta['description']), nav=meta.get('nav', page.stem),
+                              og_locale='ko_KR' if lang == 'ko' else 'en_US', alternates=alternates, root=root,
+                              sections=sections, pages=pages, cols=cols, w=w, other_href=other_href, other_lang=other,
+                              download=icon('download', 16), body=body)
+    target = OUT / LANG_DIR[lang] / page.name
+    target.write_text(page_html, encoding='utf-8')
+    print('built', (LANG_DIR[lang] + '/' if LANG_DIR[lang] else '') + page.name)
+
+
 def write_crawl_files():
-    pages = sorted(p.stem for p in SRC.glob('*.html') if p.stem != '404')
-    urls = ''.join(f'  <url><loc>{SITE_URL}{"" if p == "index" else p + ".html"}</loc></url>\n' for p in pages)
+    pages = sorted(p.name for p in SRC.glob('*.html') if p.stem != '404')
+    urls = ''
+    for lang in LANGS:
+        for name in pages:
+            # The same alternates as each page's <head>: both languages and x-default (Korean).
+            links = ''.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(l, name)}"/>\n' for l in LANGS)
+            links += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url("ko", name)}"/>\n'
+            urls += f'  <url>\n    <loc>{page_url(lang, name)}</loc>\n{links}  </url>\n'
     # No robots.txt: under donkey-haw.github.io/SAYU-app/ crawlers would not read it (only the
     # host's root counts); the sitemap can be given to a search console directly.
-    (OUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding='utf-8')
+    (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+                                     f'{urls}</urlset>\n', encoding='utf-8')
 
 
 # ---- Releases ---------------------------------------------------------------------------
@@ -211,6 +288,8 @@ def load_releases():
             fail(f'{where}: app은 tauri/swift, channel은 stable/test여야 합니다.')
         if r['app'] == 'tauri' and (not r.get('title') or not r.get('changes')):
             fail(f'{where}: 새 앱의 판에는 title과 changes(소제목별 목록)가 있어야 합니다.')
+        if ('title_en' in r) != ('changes_en' in r):
+            fail(f'{where}: 영어는 title_en과 changes_en을 함께 적어야 합니다.')
         if r['app'] == 'tauri' and r['channel'] == 'stable' and not r.get('files'):
             # latest.json and the old app's notice would announce a version nobody can download.
             fail(f'{where}: 사이트에 올리는 판(stable)에는 설치 파일(files)이 있어야 합니다.')
@@ -255,8 +334,10 @@ def megabytes(size):
     return f'{round(size / 1_000_000)}MB'
 
 
-def date_label(text):
+def date_label(text, lang='ko'):
     d = datetime.strptime(text, '%Y-%m-%d')
+    if lang == 'en':
+        return f'{d.strftime("%B")} {d.day}, {d.year}'
     return f'{d.year}년 {d.month}월 {d.day}일'
 
 
@@ -271,8 +352,8 @@ def write_release_outputs(data):
         for r in stable(data):
             f = next((f for f in r.get('files', []) if f['platform'] == platform and f.get('role', 'download') == 'download'), None)
             if f:
-                label = f"{r['version']}{' 체험판' if r['app'] == 'swift' else ''}"
-                downloads[platform] = {'url': file_url(data, r, f), 'version': label, 'date': r['date'],
+                # site.js words the old Swift app's 'trial' in the page's language.
+                downloads[platform] = {'url': file_url(data, r, f), 'version': r['version'], 'trial': r['app'] == 'swift', 'date': r['date'],
                                        'size': megabytes(f['size']), 'sha256': f['sha256'], 'name': PLATFORMS[platform]}
                 break
     (OUT / 'assets').mkdir(parents=True, exist_ok=True)
@@ -288,6 +369,11 @@ def write_release_outputs(data):
             'version': latest['version'], 'date': latest['date'], 'title': latest['title'],
             'notes': data['site'] + 'changelog.html#v' + latest['version'].replace('.', '-'),
             'download': data['site'] + 'download.html',
+            # The English page and title (W6-b). The app reads them from 0.18.1; older apps
+            # ignore fields they do not know (crates/sayu-core/src/app_update.rs).
+            **({'titleEn': latest['title_en'],
+                'notesEn': data['site'] + 'en/changelog.html#v' + latest['version'].replace('.', '-'),
+                'downloadEn': data['site'] + 'en/download.html'} if 'title_en' in latest else {}),
             # The download buttons' files only (an update-only archive is not an installer).
             'files': {f['platform']: {'url': file_url(data, latest, f), 'size': f['size'], 'sha256': f['sha256']}
                       for f in latest.get('files', []) if f.get('role', 'download') == 'download'},
@@ -309,24 +395,26 @@ def write_release_outputs(data):
         (OUT / published).write_text(swift_feed(data, latest, source), encoding='utf-8')
 
 
-def changes_html(release, level='h3'):
+def changes_html(release, level='h3', lang='ko'):
     parts = []
-    for heading, items in release['changes'].items():
+    for heading, items in release['changes_en' if lang == 'en' else 'changes'].items():
         parts.append(f'<{level}>{html.escape(heading)}</{level}>')
         parts.append('<ul>' + ''.join(f'<li>{html.escape(i)}</li>' for i in items) + '</ul>')
     return '\n      '.join(parts)
 
 
-def changelog_entries(data):
+def changelog_entries(data, lang='ko'):
+    """The new app's releases; in English only those written in English (0.18.0 on)."""
     sections = []
     for r in stable(data):
-        if r['app'] != 'tauri':
+        if r['app'] != 'tauri' or (lang == 'en' and 'title_en' not in r):
             continue
         anchor = 'v' + r['version'].replace('.', '-')
+        title = r['title_en'] if lang == 'en' else r['title']
         sections.append(f'''<section id="{anchor}">
       <h2>{r['version']}</h2>
-      <p><time datetime="{r['date']}">{date_label(r['date'])}</time> · {html.escape(r['title'])}</p>
-      {changes_html(r)}
+      <p><time datetime="{r['date']}">{date_label(r['date'], lang)}</time> · {html.escape(title)}</p>
+      {changes_html(r, lang=lang)}
     </section>''')
     return '\n    '.join(sections)
 
@@ -368,21 +456,31 @@ def swift_feed(data, latest, source):
 # ---- Links ------------------------------------------------------------------------------
 
 def check_links():
-    """Every href between the pages points at a page that exists and an id on it."""
-    pages = {p.name: p.read_text(encoding='utf-8') for p in OUT.glob('*.html')}
+    """Every href between the pages points at a page that exists and an id on it, in both
+    languages; every picture, stylesheet and script a page names exists."""
+    import posixpath
+    pages = {str(p.relative_to(OUT)): p.read_text(encoding='utf-8') for p in [*OUT.glob('*.html'), *OUT.glob('en/*.html')]}
     ids = {name: set(re.findall(r'\sid="([^"]+)"', text)) for name, text in pages.items()}
     faults = []
     for name, text in pages.items():
-        for href in re.findall(r'href="([^"]+)"', text):
-            if re.match(r'(https?:|mailto:|data:)', href) or href.startswith('assets/') or href.endswith(('.svg', '.png', '.xml', '.json', '.css')):
+        here = posixpath.dirname(name)
+        for href in re.findall(r'href="([^"]+)"', text) + re.findall(r'src="([^"]+)"', text):
+            if re.match(r'(https?:|mailto:|data:)', href):
                 continue
             target, _, anchor = href.partition('#')
-            if target in ('./', '.') or target.startswith('./'):
-                target = target[2:] or 'index.html'  # "./" and "./#flow": the first page
-            target = target or name
-            if target not in pages:
+            target = target.split('?')[0]
+            path = posixpath.normpath(posixpath.join(here, target)) if target else name
+            if target.endswith('/') or target in ('.', '..'):
+                # A folder means its index.html; a '../' that leaves the site stays '../index.html'.
+                path = posixpath.normpath(posixpath.join(here, target, 'index.html'))
+            if path.startswith('..'):
+                faults.append(f'{name}: {href} (사이트 밖)')
+            elif not path.endswith('.html'):
+                if not (OUT / path).exists():
+                    faults.append(f'{name}: {href} (파일 없음)')
+            elif path not in pages:
                 faults.append(f'{name}: {href} (페이지 없음)')
-            elif anchor and anchor not in ids[target]:
+            elif anchor and anchor not in ids[path]:
                 faults.append(f'{name}: {href} (#{anchor} 없음)')
     if faults:
         fail('깨진 링크:\n  ' + '\n  '.join(faults))

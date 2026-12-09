@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Known issues — SAYU</title>
+<meta name="description" content="Problems confirmed in the SAYU trial (0.18.0), ways around them, and the setups we tested.">
+<meta property="og:title" content="Known issues — SAYU">
+<meta property="og:description" content="Problems confirmed in the SAYU trial (0.18.0), ways around them, and the setups we tested.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://donkey-haw.github.io/SAYU-app/en/known-issues.html">
+<meta property="og:image" content="https://donkey-haw.github.io/SAYU-app/assets/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://donkey-haw.github.io/SAYU-app/en/known-issues.html">
+<link rel="alternate" hreflang="ko" href="https://donkey-haw.github.io/SAYU-app/known-issues.html">
+<link rel="alternate" hreflang="en" href="https://donkey-haw.github.io/SAYU-app/en/known-issues.html">
+<link rel="alternate" hreflang="x-default" href="https://donkey-haw.github.io/SAYU-app/known-issues.html">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=1bf0c7f84b">
+<script src="../assets/release.js?v=96b3f0921a" defer></script>
+<script src="../assets/site.js?v=458e612b39" defer></script>
+</head>
+<body class="page-known-issues">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="./" aria-label="SAYU home"><img src="../assets/img/sayu-mark.svg" alt="" width="26" height="22">SAYU</a>
+    <nav class="nav-links" aria-label="Sections of the intro page"><a href="./#features">Features</a><a href="./#flow">How it works</a><a href="./#screens">Screens</a><a href="./#examples">Examples</a></nav>
+    <nav class="nav-pages" aria-label="Site"><a href="guide.html">Guide</a><a href="faq.html">FAQ</a><a href="pilot.html">Try it</a></nav>
+    <a class="nav-lang" href="../known-issues.html" hreflang="ko" lang="ko" title="이 페이지의 한국어판">한국어</a>
+    <a class="btn btn-small" href="download.html"><svg class="icon" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4 16.5h12"/></svg>Download free</a>
+  </div>
+</header>
+<main id="main">
+<header class="doc-head">
+  <h1 class="h-l">Known issues</h1>
+  <p class="lead">Problems confirmed in the current version (0.18.0) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="On this page">
+    <h2>On this page</h2>
+    <a href="#tested">Tested setups</a>
+    <a href="#install">Installing</a>
+    <a href="#ai">Connecting the AI</a>
+    <a href="#board">Boards and Numbers files</a>
+    <a href="#library">Library</a>
+    <a href="#lessons">Lesson list</a>
+    <a href="#language">English screens</a>
+    <a href="#windows">Windows</a>
+  </nav>
+  <div class="prose">
+    <section id="tested">
+      <h2>Tested setups</h2>
+      <table>
+        <tr><th>Mac</th><td>Apple Silicon, macOS 26. Other macOS versions and Intel Macs weren't tested (Intel isn't supported).</td></tr>
+        <tr><th>Windows</th><td>64-bit Windows 11 (x64). Windows 10 and ARM PCs weren't tested.</td></tr>
+        <tr><th>AI</th><td>Paid ChatGPT (Codex) and Claude (Claude Code) subscriptions.</td></tr>
+        <tr><th>Language</th><td>English and Korean. English was checked by switching the language on a Korean Mac and Windows PC. ‘System’ following an English operating system was only checked by simulating it on a Mac.</td></tr>
+      </table>
+    </section>
+    <section id="install">
+      <h2>Installing</h2>
+      <h3>A warning appears the first time you open SAYU</h3>
+      <p>That's because the trial isn't notarized or code-signed. Allow it once by following the steps in <a href="download.html#install">Installing</a>.</p>
+      <h3>Installing may be blocked on school-managed computers</h3>
+      <p>Management policies may block apps that haven't been checked, or downloading the AI tools. Use a personal computer or one your administrator allows.</p>
+    </section>
+    <section id="ai">
+      <h2>Connecting the AI</h2>
+      <h3>Downloading the AI tool may fail on school networks</h3>
+      <p>On networks that block GitHub or Google storage addresses, the download fails. Download it once on another network, and it keeps working after that.</p>
+      <h3>If the tool on this computer is old, SAYU downloads a new one separately</h3>
+      <p>If the Codex or Claude Code installed on this computer isn't the latest, SAYU downloads the latest version (a few hundred MB) at its daily check and uses that. It doesn't change the installed tool itself. If you don't want this, turn off the automatic check in <span class="path">Settings › AI tools</span>.</p>
+    </section>
+    <section id="board">
+      <h2>Boards and Numbers files</h2>
+      <h3>A board where the AI resized a table isn't saved as a Numbers file</h3>
+      <p>If the AI shrinks or stretches a whole table while editing a board, that board isn't saved as a Numbers file. The notice above the board, and the alert when you close it, show ‘Content that can't go into Numbers’ with <span class="path">SCALED_TABLE</span>. For a board you'll use in Numbers on an iPad, check that the Numbers file in the board folder is up to date.</p>
+      <h3>It may look different in Numbers</h3>
+      <p>When a board is saved as a Numbers file, some formatting may look a little different in Numbers. Worksheets' and assessments' paper size doesn't go into the Numbers file; only the objects go into the same places. Before using it with students, check the text, pictures and layout in Numbers on a real iPad. If something can't go into Numbers, SAYU tells you when it saves.</p>
+      <h3>A board with both a whiteboard and a worksheet is shrunk when printed</h3>
+      <p>If a board mixes whiteboard sheets and paper sheets, or uses different paper sizes, printing shrinks every page to fit inside the margins, even if you choose only the worksheet pages in the print dialog. A PDF keeps each paper sheet at its paper size, so save a PDF and print the pages you need from it.</p>
+    </section>
+    <section id="library">
+      <h2>Library</h2>
+      <h3>Adding to the Library doesn't start while a board is open</h3>
+      <p>If a board is open or the AI is replying, clicking <strong>Start</strong> does nothing and shows no reason. Close the board under ‘Open tabs’ in the sidebar (×), wait for the AI's reply to finish, and click it again.</p>
+    </section>
+    <section id="lessons">
+      <h2>Lesson list</h2>
+      <h3>An assessment made with Draft now stays as ‘New lesson’</h3>
+      <p>An assessment made with Home › Assessment › Start a new lesson › Draft now doesn't move under its unit; it stays under ‘Chats’ in the sidebar as ‘New lesson’. The assessment is still there; open it from ‘Chats’ in the sidebar or from ‘Continue’ on Home.</p>
+    </section>
+    <section id="language">
+      <h2>English screens</h2>
+      <p>The English wording is still being polished. On English screens, we know of the following.</p>
+      <h3>Places where Korean still shows</h3>
+      <ul>
+        <li>The app's default text shown when ‘Teaching philosophy’ in My teaching preferences is empty is in Korean.</li>
+        <li>The folder that holds Numbers files inside the board folder is named <span class="path">수업 보드-통합앱</span>, and the notice above the board shows that name. The default board folder is <span class="path">Documents/SAYU 앱 보드</span>.</li>
+        <li>When designing an assessment, the AI's replies show the design file's name in Korean (<span class="path">평가설계.md</span>).</li>
+      </ul>
+      <h3>Mac: menus mix languages when SAYU's language differs from macOS</h3>
+      <p>Menu items that macOS adds follow the macOS language. So on an English Mac with SAYU in Korean, ‘Close All’, ‘Writing Tools’, ‘AutoFill’, ‘Start Dictation…’ and ‘Emoji &amp; Symbols’ show in English, and on a Korean Mac with SAYU in English, items like ‘모두 닫기’ show in Korean. On English or Korean macOS, setting SAYU's language to ‘System’ keeps the screens and menus in the same language. This will be fixed in the next version.</p>
+      <h3>Windows: the ‘&amp;’ in the ‘New tab’ menu shows as an underscore</h3>
+      <p>In the ‘New tab’ menu on English screens, ‘Philosophy &amp; Guidelines’ shows as ‘Philosophy _Guidelines’.</p>
+    </section>
+    <section id="windows">
+      <h2>Windows</h2>
+      <h3>The file path in the save notice mixes separators</h3>
+      <p>After saving a board (<span class="path">Ctrl+S</span>), the Numbers file path in the notice mixes <span class="path">~/</span> and <span class="path">\</span>. You can see the folder it saves to in <span class="path">Settings › Board folder</span>.</p>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand"><a class="brand" href="./"><img src="../assets/img/sayu-mark.svg" alt="" width="22" height="19">SAYU</a>
+      <p>Lesson design that starts from the teacher's thinking. Free trial for Mac and Windows.</p></div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div><h2>SAYU</h2><a href="./">About SAYU</a><a href="download.html">Download</a><a href="changelog.html">Release notes</a><a href="known-issues.html">Known issues</a></div>
+      <div><h2>Help</h2><a href="guide.html">Guide</a><a href="faq.html">FAQ</a><a href="support.html">Contact and report a problem</a><a href="pilot.html">Try it and tell us</a></div>
+      <div><h2>Policies</h2><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="notices.html">Open source notices</a><a href="about.html">Maker and copyright</a></div>
+    </nav>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 LIM JONG HYEOK</span>
+    <span>Apple, Mac, iPad and Numbers are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. ChatGPT and Codex are trademarks of OpenAI. Claude and Claude Code are trademarks of Anthropic. SAYU is not affiliated with these companies, and they do not make or endorse SAYU.</span>
+  </div>
+</footer>
+</body>
+</html>

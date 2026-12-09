@@ -1,0 +1,82 @@
+<!--{"title": "Known issues — SAYU", "description": "Problems confirmed in the SAYU trial (0.18.0), ways around them, and the setups we tested.", "nav": "known-issues"}-->
+<header class="doc-head">
+  <h1 class="h-l">Known issues</h1>
+  <p class="lead">Problems confirmed in the current version (0.18.0) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
+</header>
+
+<div class="doc">
+  <nav class="doc-nav" aria-label="On this page">
+    <h2>On this page</h2>
+    <a href="#tested">Tested setups</a>
+    <a href="#install">Installing</a>
+    <a href="#ai">Connecting the AI</a>
+    <a href="#board">Boards and Numbers files</a>
+    <a href="#library">Library</a>
+    <a href="#lessons">Lesson list</a>
+    <a href="#language">English screens</a>
+    <a href="#windows">Windows</a>
+  </nav>
+  <div class="prose">
+    <section id="tested">
+      <h2>Tested setups</h2>
+      <table>
+        <tr><th>Mac</th><td>Apple Silicon, macOS 26. Other macOS versions and Intel Macs weren't tested (Intel isn't supported).</td></tr>
+        <tr><th>Windows</th><td>64-bit Windows 11 (x64). Windows 10 and ARM PCs weren't tested.</td></tr>
+        <tr><th>AI</th><td>Paid ChatGPT (Codex) and Claude (Claude Code) subscriptions.</td></tr>
+        <tr><th>Language</th><td>English and Korean. English was checked by switching the language on a Korean Mac and Windows PC. ‘System’ following an English operating system was only checked by simulating it on a Mac.</td></tr>
+      </table>
+    </section>
+    <section id="install">
+      <h2>Installing</h2>
+      <h3>A warning appears the first time you open SAYU</h3>
+      <p>That's because the trial isn't notarized or code-signed. Allow it once by following the steps in <a href="download.html#install">Installing</a>.</p>
+      <h3>Installing may be blocked on school-managed computers</h3>
+      <p>Management policies may block apps that haven't been checked, or downloading the AI tools. Use a personal computer or one your administrator allows.</p>
+    </section>
+    <section id="ai">
+      <h2>Connecting the AI</h2>
+      <h3>Downloading the AI tool may fail on school networks</h3>
+      <p>On networks that block GitHub or Google storage addresses, the download fails. Download it once on another network, and it keeps working after that.</p>
+      <h3>If the tool on this computer is old, SAYU downloads a new one separately</h3>
+      <p>If the Codex or Claude Code installed on this computer isn't the latest, SAYU downloads the latest version (a few hundred MB) at its daily check and uses that. It doesn't change the installed tool itself. If you don't want this, turn off the automatic check in <span class="path">Settings › AI tools</span>.</p>
+    </section>
+    <section id="board">
+      <h2>Boards and Numbers files</h2>
+      <h3>A board where the AI resized a table isn't saved as a Numbers file</h3>
+      <p>If the AI shrinks or stretches a whole table while editing a board, that board isn't saved as a Numbers file. The notice above the board, and the alert when you close it, show ‘Content that can't go into Numbers’ with <span class="path">SCALED_TABLE</span>. For a board you'll use in Numbers on an iPad, check that the Numbers file in the board folder is up to date.</p>
+      <h3>It may look different in Numbers</h3>
+      <p>When a board is saved as a Numbers file, some formatting may look a little different in Numbers. Worksheets' and assessments' paper size doesn't go into the Numbers file; only the objects go into the same places. Before using it with students, check the text, pictures and layout in Numbers on a real iPad. If something can't go into Numbers, SAYU tells you when it saves.</p>
+      <h3>A board with both a whiteboard and a worksheet is shrunk when printed</h3>
+      <p>If a board mixes whiteboard sheets and paper sheets, or uses different paper sizes, printing shrinks every page to fit inside the margins, even if you choose only the worksheet pages in the print dialog. A PDF keeps each paper sheet at its paper size, so save a PDF and print the pages you need from it.</p>
+    </section>
+    <section id="library">
+      <h2>Library</h2>
+      <h3>Adding to the Library doesn't start while a board is open</h3>
+      <p>If a board is open or the AI is replying, clicking <strong>Start</strong> does nothing and shows no reason. Close the board under ‘Open tabs’ in the sidebar (×), wait for the AI's reply to finish, and click it again.</p>
+    </section>
+    <section id="lessons">
+      <h2>Lesson list</h2>
+      <h3>An assessment made with Draft now stays as ‘New lesson’</h3>
+      <p>An assessment made with Home › Assessment › Start a new lesson › Draft now doesn't move under its unit; it stays under ‘Chats’ in the sidebar as ‘New lesson’. The assessment is still there; open it from ‘Chats’ in the sidebar or from ‘Continue’ on Home.</p>
+    </section>
+    <section id="language">
+      <h2>English screens</h2>
+      <p>The English wording is still being polished. On English screens, we know of the following.</p>
+      <h3>Places where Korean still shows</h3>
+      <ul>
+        <li>The app's default text shown when ‘Teaching philosophy’ in My teaching preferences is empty is in Korean.</li>
+        <li>The folder that holds Numbers files inside the board folder is named <span class="path">수업 보드-통합앱</span>, and the notice above the board shows that name. The default board folder is <span class="path">Documents/SAYU 앱 보드</span>.</li>
+        <li>When designing an assessment, the AI's replies show the design file's name in Korean (<span class="path">평가설계.md</span>).</li>
+      </ul>
+      <h3>Mac: menus mix languages when SAYU's language differs from macOS</h3>
+      <p>Menu items that macOS adds follow the macOS language. So on an English Mac with SAYU in Korean, ‘Close All’, ‘Writing Tools’, ‘AutoFill’, ‘Start Dictation…’ and ‘Emoji &amp; Symbols’ show in English, and on a Korean Mac with SAYU in English, items like ‘모두 닫기’ show in Korean. On English or Korean macOS, setting SAYU's language to ‘System’ keeps the screens and menus in the same language. This will be fixed in the next version.</p>
+      <h3>Windows: the ‘&amp;’ in the ‘New tab’ menu shows as an underscore</h3>
+      <p>In the ‘New tab’ menu on English screens, ‘Philosophy &amp; Guidelines’ shows as ‘Philosophy _Guidelines’.</p>
+    </section>
+    <section id="windows">
+      <h2>Windows</h2>
+      <h3>The file path in the save notice mixes separators</h3>
+      <p>After saving a board (<span class="path">Ctrl+S</span>), the Numbers file path in the notice mixes <span class="path">~/</span> and <span class="path">\</span>. You can see the folder it saves to in <span class="path">Settings › Board folder</span>.</p>
+    </section>
+  </div>
+</div>
