@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>알려진 문제 — SAYU</title>
-<meta name="description" content="SAYU 시험 배포판(0.18.2)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta name="description" content="SAYU 시험 배포판(0.18.3)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:title" content="알려진 문제 — SAYU">
-<meta property="og:description" content="SAYU 시험 배포판(0.18.2)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta property="og:description" content="SAYU 시험 배포판(0.18.3)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://donkey-haw.github.io/SAYU-app/known-issues.html">
 <meta property="og:image" content="https://donkey-haw.github.io/SAYU-app/assets/img/og.png">
@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css?v=4f15799dbc">
-<script src="assets/release.js?v=2904cf91d2" defer></script>
+<script src="assets/release.js?v=be1739595e" defer></script>
 <script src="assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-known-issues">
@@ -39,7 +39,7 @@
 <main id="main">
 <header class="doc-head">
   <h1 class="h-l">알려진 문제</h1>
-  <p class="lead">지금 판(0.18.2)에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
+  <p class="lead">지금 판(0.18.3)에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
 </header>
 
 <div class="doc">
@@ -51,7 +51,6 @@
     <a href="#board">앱 보드와 Numbers 파일</a>
     <a href="#lessons">수업 목록</a>
     <a href="#language">영어 화면</a>
-    <a href="#windows">Windows</a>
   </nav>
   <div class="prose">
     <section id="tested">
@@ -86,8 +85,8 @@
     </section>
     <section id="lessons">
       <h2>수업 목록</h2>
-      <h3>바로 만든 평가지가 ‘새 수업’으로 남습니다</h3>
-      <p>홈 › 평가지 › 새 차시 › 바로 만들기로 만든 평가지는 단원 아래로 가지 않고, 사이드바 ‘대화’에 ‘새 수업’으로 남습니다. 평가지는 그대로 있으니 사이드바 ‘대화’나 홈의 ‘이어서 하기’에서 열어 주세요.</p>
+      <h3>바로 만든 평가지가 단원 밖에 남을 때가 있습니다</h3>
+      <p>홈 › 평가지 › (차시 고르기) › 바로 만들기로 만든 평가지는 그 단원 아래에 평가 이름으로 보입니다. 다만 SAYU가 단원을 알 수 없으면 사이드바 ‘대화’에 평가 이름으로 남습니다. 예를 들어 AI가 그 단원의 수업 파일을 읽지 않고 만들었고 평가 이름에도 단원이 없을 때, 또는 여러 단원의 수업 파일을 읽었을 때입니다. 0.18.3 전에 만든 평가지 대화는 한 번 열면, 단원을 알 수 있을 때 그 단원 아래로 옮겨집니다.</p>
     </section>
     <section id="language">
       <h2>영어 화면</h2>
@@ -98,11 +97,6 @@
         <li>보드 폴더 안에 Numbers 파일을 모으는 폴더 이름이 <span class="path">수업 보드-통합앱</span>이고, 보드 위 안내줄에도 그대로 보입니다.</li>
         <li>평가를 설계하면 AI의 답에 평가 설계 파일 이름(<span class="path">평가설계.md</span>)이 한국어로 보입니다.</li>
       </ul>
-    </section>
-    <section id="windows">
-      <h2>Windows</h2>
-      <h3>저장 알림의 파일 경로 표기가 섞여 보입니다</h3>
-      <p>보드를 저장한 뒤(<span class="path">Ctrl+S</span>) 알림에 보이는 Numbers 파일 경로에 <span class="path">~/</span>와 <span class="path">\</span>가 섞여 보입니다. 저장되는 폴더는 <span class="path">설정 › 보드 폴더</span>에서 확인할 수 있습니다.</p>
     </section>
   </div>
 </div>

@@ -4,6 +4,59 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.3",
+      "date": "2026-12-11",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "한글 이름 보호와 작은 고침",
+      "changes": {
+        "보안": [
+          "한국어 Windows가 한글 폴더 이름에 붙이는 짧은 이름(예: ‘나의교~1’)으로 적은 경로도 다른 철자처럼 막습니다."
+        ],
+        "바뀐 것": [
+          "단원이나 수업을 보관하거나 지운 뒤에도 홈과 새 차시가 마지막에 고른 AI를 따릅니다.",
+          "홈에서 ‘바로 만들기’로 만든 평가지 대화가 ‘새 수업’ 대신 평가 이름으로 보이고, 단원을 알 수 있으면 그 단원 아래에 놓입니다. 이 판 전에 만든 평가지 대화는 한 번 열면 옮겨집니다.",
+          "Windows에서 보드를 저장한 뒤 알림의 파일 경로가 한 가지 표기(~\\… 또는 문서\\…)로 보입니다.",
+          "문서 작업용 Python에서 앱이 쓰지 않는 빌드 도구를 빼 설치 크기를 줄였습니다."
+        ]
+      },
+      "title_en": "Protecting Korean folder names, and small fixes",
+      "changes_en": {
+        "Security": [
+          "On Korean Windows, a path written with the short name Windows gives a Korean folder name (such as ‘나의교~1’) is now blocked like any other spelling."
+        ],
+        "Changes": [
+          "After you archive or delete a unit or lesson, Home and a new lesson follow the AI you chose last.",
+          "An assessment chat made with ‘Draft now’ on Home shows the assessment's name instead of ‘New lesson’, and sits under its unit when SAYU can tell the unit. One made before this version moves once you open it.",
+          "On Windows, the file path in the notice after saving a board is written one way (~\\… or Documents\\…).",
+          "Removed build tools the app does not use from the Python for document jobs, making the install smaller."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.3.dmg",
+          "size": 116439836,
+          "sha256": "428dfa2ec0ab1599d73ec2a9e1adec6057339bf597afb400b66e6d8390855a04"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.3.app.tar.gz",
+          "size": 117315995,
+          "sha256": "a21c14cdee16b1a716c39315c30d677ae2ae22b1083eac9a015a673f827e9905",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWUrMTBOeCsxTnFVUy9PdzBoVXA2ZExMVmRJZHlwQXBpZ2dXVVQwbi8zWGNCaGtXeFdzc3p4YllGTlUwcjZDN2VRMWU4SzFlQVhYOWJ1Y2hkRlBKdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwNzU4CWZpbGU6U0FZVS0wLjE4LjMuYXBwLnRhci5negphTjRyMHpySG10ZU1UOUlLdkN3SDB5cmRnRjFkL01yNStjakpObnRHNzNTWVJFKzV3Zm5Ibmlld0NKVXROamRLaEltVkJQak45SUpsb2dsWmxNT0NDdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.3_x64-setup.exe",
+          "size": 71437100,
+          "sha256": "e11b8f4a584644df2c494db2c631e5b73b7d609082a25f4d50a04c8830c78dfa",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWQ2TWZUSGFVOWNJKzlNNmRnMnBvcXRaTU1yUC9tZGNxamRoZGdNMVlyUFgxdHpTWmtVYUlKcjJ3K0ZFRXhCa0lNSWhqaTRwK2orV3E5cmxzd0s0UFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY3ODk3CWZpbGU6U0FZVV8wLjE4LjNfeDY0LXNldHVwLmV4ZQo1MTZyMjZyTHU2NlBiY2RhZVl5NXVqdUdCL2l3N2t0VzBMdzRmL05FUGhhVVhsNXZJb204aUIvT2Vza05SVkNGaW9pQ3E4ZEtDVGxyS3lFcnJiMEhDZz09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.2",
       "date": "2026-12-09",
       "app": "tauri",

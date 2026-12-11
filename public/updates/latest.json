@@ -1,22 +1,22 @@
 {
-  "version": "0.18.2",
-  "date": "2026-12-09",
-  "title": "Windows 보안 강화와 줄바꿈 고침",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-2",
+  "version": "0.18.3",
+  "date": "2026-12-11",
+  "title": "한글 이름 보호와 작은 고침",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-3",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
-  "titleEn": "Stronger isolation on Windows and line-ending fixes",
-  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-2",
+  "titleEn": "Protecting Korean folder names, and small fixes",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-3",
   "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.2/SAYU-0.18.2.dmg",
-      "size": 121035121,
-      "sha256": "3a9c9551efde343b0202d026e43eea173f8a53b2d5f99a2b9f21afca4410b3c6"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.3/SAYU-0.18.3.dmg",
+      "size": 116439836,
+      "sha256": "428dfa2ec0ab1599d73ec2a9e1adec6057339bf597afb400b66e6d8390855a04"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.2/SAYU_0.18.2_x64-setup.exe",
-      "size": 75005542,
-      "sha256": "eeaaafbcb2b8f806d7314347334fb3e80cb5282f961a944886c0cf66571aa5ec"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.3/SAYU_0.18.3_x64-setup.exe",
+      "size": 71437100,
+      "sha256": "e11b8f4a584644df2c494db2c631e5b73b7d609082a25f4d50a04c8830c78dfa"
     }
   }
 }

@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css?v=4f15799dbc">
-<script src="../assets/release.js?v=2904cf91d2" defer></script>
+<script src="../assets/release.js?v=be1739595e" defer></script>
 <script src="../assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-changelog">
@@ -45,6 +45,14 @@
 
 <div class="doc single">
   <div class="prose">
+    <section id="v0-18-3">
+      <h2>0.18.3</h2>
+      <p><time datetime="2026-12-11">December 11, 2026</time> · Protecting Korean folder names, and small fixes</p>
+      <h3>Security</h3>
+      <ul><li>On Korean Windows, a path written with the short name Windows gives a Korean folder name (such as ‘나의교~1’) is now blocked like any other spelling.</li></ul>
+      <h3>Changes</h3>
+      <ul><li>After you archive or delete a unit or lesson, Home and a new lesson follow the AI you chose last.</li><li>An assessment chat made with ‘Draft now’ on Home shows the assessment&#x27;s name instead of ‘New lesson’, and sits under its unit when SAYU can tell the unit. One made before this version moves once you open it.</li><li>On Windows, the file path in the notice after saving a board is written one way (~\… or Documents\…).</li><li>Removed build tools the app does not use from the Python for document jobs, making the install smaller.</li></ul>
+    </section>
     <section id="v0-18-2">
       <h2>0.18.2</h2>
       <p><time datetime="2026-12-09">December 9, 2026</time> · Stronger isolation on Windows and line-ending fixes</p>

@@ -1,15 +1,15 @@
 {
-  "version": "0.18.2",
-  "notes": "Windows 보안 강화와 줄바꿈 고침",
-  "pub_date": "2026-12-09T00:00:00Z",
+  "version": "0.18.3",
+  "notes": "한글 이름 보호와 작은 고침",
+  "pub_date": "2026-12-11T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVo2UTE5bXQxdlBjMlQ4NGgvOGZqdnpZZUJzVVZhQTk2RTE3c1I4R3FNSmVES1Q2ODBXS25tVnpMNTF4RFprZlZvdFhzbkl0Vy9iRk5hTGlhdFBXUEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5MjU5CWZpbGU6U0FZVS0wLjE4LjIuYXBwLnRhci5negpocXJQRFVyemM2UVV6US9jSkIydDZRODNvTUtiVHVKOTYrNHBreXV0Q1lCN295NzVSWit6b2x1L3NqWVd2N3VnNTVldEFWQWJKeVJXTXhJOHNhU2dDQT09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.2/SAYU-0.18.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWUrMTBOeCsxTnFVUy9PdzBoVXA2ZExMVmRJZHlwQXBpZ2dXVVQwbi8zWGNCaGtXeFdzc3p4YllGTlUwcjZDN2VRMWU4SzFlQVhYOWJ1Y2hkRlBKdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwNzU4CWZpbGU6U0FZVS0wLjE4LjMuYXBwLnRhci5negphTjRyMHpySG10ZU1UOUlLdkN3SDB5cmRnRjFkL01yNStjakpObnRHNzNTWVJFKzV3Zm5Ibmlld0NKVXROamRLaEltVkJQak45SUpsb2dsWmxNT0NDdz09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.3/SAYU-0.18.3.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVlSWDdnemxlVzNzNWg0Q3pXTnEyMmRIZmxibnFrSlFmZFFUbDJ0bmR3NkgrZEZIeWlJcUszMWh5SDZmVXVnZkMwVGpGLy8zbXdkZTgzdVlBS09hcGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU3NjYwCWZpbGU6U0FZVV8wLjE4LjJfeDY0LXNldHVwLmV4ZQpVWW1RbWs3bVo1bDIrS2NCZGNEZlNXcVNhTXhiSkVQdUhpYlp4MkIzZS9qMGkvZnFGUzlHa0szaEhWUkt4RldxeU9DamlhWCt4RzIyMmpEQ0wxb3FBZz09Cg==",
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.2/SAYU_0.18.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWQ2TWZUSGFVOWNJKzlNNmRnMnBvcXRaTU1yUC9tZGNxamRoZGdNMVlyUFgxdHpTWmtVYUlKcjJ3K0ZFRXhCa0lNSWhqaTRwK2orV3E5cmxzd0s0UFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY3ODk3CWZpbGU6U0FZVV8wLjE4LjNfeDY0LXNldHVwLmV4ZQo1MTZyMjZyTHU2NlBiY2RhZVl5NXVqdUdCL2l3N2t0VzBMdzRmL05FUGhhVVhsNXZJb204aUIvT2Vza05SVkNGaW9pQ3E4ZEtDVGxyS3lFcnJiMEhDZz09Cg==",
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.3/SAYU_0.18.3_x64-setup.exe"
     }
   }
 }
