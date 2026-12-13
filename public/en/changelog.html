@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css?v=4f15799dbc">
-<script src="../assets/release.js?v=be1739595e" defer></script>
+<script src="../assets/release.js?v=da83595dfb" defer></script>
 <script src="../assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-changelog">
@@ -45,6 +45,14 @@
 
 <div class="doc single">
   <div class="prose">
+    <section id="v0-18-4">
+      <h2>0.18.4</h2>
+      <p><time datetime="2026-12-13">December 13, 2026</time> · Protecting web materials and personal settings</p>
+      <h3>Security</h3>
+      <ul><li>Python document jobs written by the AI (such as making worksheet docx and PDF files) no longer reach the internet. Outside files are first downloaded into the workspace with the download tool.</li><li>The AI opens only web addresses seen in this conversation: ones a search found, ones you gave, and links on pages it read.</li><li>When a link in a reply goes to an unverified address, SAYU shows the real address before opening it.</li><li>When the AI wants to change your personal settings or delete a library item, a proposal card appears, and nothing changes until you press [Apply].</li><li>Drawing a screen to check it (such as slides) no longer loads pictures, fonts or scripts from the internet.</li></ul>
+      <h3>Changes</h3>
+      <ul><li>The AI can download a file from a public address (PDF, pictures, Office, Hangul or archive files) into the workspace. It does not download programs.</li></ul>
+    </section>
     <section id="v0-18-3">
       <h2>0.18.3</h2>
       <p><time datetime="2026-12-11">December 11, 2026</time> · Protecting Korean folder names, and small fixes</p>

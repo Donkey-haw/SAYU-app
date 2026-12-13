@@ -4,6 +4,61 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.4",
+      "date": "2026-12-13",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "웹 자료와 개인 설정 보호",
+      "changes": {
+        "보안": [
+          "AI가 만든 Python 문서 작업(학습지 docx·PDF 만들기 등)은 인터넷에 닿지 않습니다. 바깥 파일은 받기 도구로 작업 공간에 먼저 받아 씁니다.",
+          "AI가 웹에서 여는 주소는 이 대화에서 검색으로 찾았거나 선생님이 준 주소, 읽은 쪽에 나온 링크뿐입니다.",
+          "답 속 링크가 확인되지 않은 주소면 누를 때 실제 주소를 먼저 보여 줍니다.",
+          "AI가 개인 설정을 바꾸거나 자료실 자료를 지우려 하면 제안 카드가 뜨고, 선생님이 [적용]을 눌러야 반영됩니다.",
+          "슬라이드 같은 화면을 그려 확인할 때 인터넷의 그림·글꼴·스크립트를 불러오지 않습니다."
+        ],
+        "바뀐 것": [
+          "AI가 공개 주소의 파일(PDF·그림·오피스·한글·압축 파일 등)을 작업 공간에 받을 수 있습니다. 실행 파일은 받지 않습니다."
+        ]
+      },
+      "title_en": "Protecting web materials and personal settings",
+      "changes_en": {
+        "Security": [
+          "Python document jobs written by the AI (such as making worksheet docx and PDF files) no longer reach the internet. Outside files are first downloaded into the workspace with the download tool.",
+          "The AI opens only web addresses seen in this conversation: ones a search found, ones you gave, and links on pages it read.",
+          "When a link in a reply goes to an unverified address, SAYU shows the real address before opening it.",
+          "When the AI wants to change your personal settings or delete a library item, a proposal card appears, and nothing changes until you press [Apply].",
+          "Drawing a screen to check it (such as slides) no longer loads pictures, fonts or scripts from the internet."
+        ],
+        "Changes": [
+          "The AI can download a file from a public address (PDF, pictures, Office, Hangul or archive files) into the workspace. It does not download programs."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.4.dmg",
+          "size": 116612756,
+          "sha256": "78afafd73cc654323b1ca526b97071f21515beeb5916ae9664fcfdeb78cf2871"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.4.app.tar.gz",
+          "size": 117411058,
+          "sha256": "ca3f712fc8b8c728a80fca43c129cd470097bdcf064ac38be0edb845c6f32b1c",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWIwSGpxTG9iNytiVkJTSUlVTjJFWndpOVVtOHpJejR0MUhrQVZXbmxFbW5JR2NPa1RGZCs5ME9iME9VcUZJeGttbldTQ2UyUlJzT1FxVTFzdTdqQUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQwMDgzCWZpbGU6U0FZVS0wLjE4LjQuYXBwLnRhci5negp5dWhiYTVrUXVkNmRVSjYwb21hcm5kb25hTHV2RXlCNW1ieFlOS2dOanROVU90OWhMQjJTZjRCMU5zSkxyb211c3lwMWEzM0NKN2prVE41NlNvdFJBZz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.4_x64-setup.exe",
+          "size": 71505197,
+          "sha256": "f416711dd8ea9df96ff35bdcf57eeeba05e9ef2b8c2bdc31586850e28796af92",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWVhRkV6ZGI4ZVpQem1rNklCL1RvVlVHaC9Mbnd3MlpZdlZRR1hqcUkxc2xmMW9URExRR04wcms5aTFzVnBtdnJaZjQrVm9LRkNpaXUxODFtT2ZIS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUwNDYxCWZpbGU6U0FZVV8wLjE4LjRfeDY0LXNldHVwLmV4ZQo5MEs3dFVuSDNPRnRqMDAwdzVzalh0eXpPTGNoU0QyeUgzY3BUbzJ3R0NHTDIycE4yL3k0WjhxSDFwb0ZPekVPZjBpU2sxTmwvTGp4TUhHNmlldm1CZz09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.3",
       "date": "2026-12-11",
       "app": "tauri",
