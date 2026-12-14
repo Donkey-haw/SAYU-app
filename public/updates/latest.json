@@ -1,22 +1,22 @@
 {
-  "version": "0.18.4",
-  "date": "2026-12-13",
-  "title": "웹 자료와 개인 설정 보호",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-4",
+  "version": "0.18.5",
+  "date": "2026-12-14",
+  "title": "다음 차시로 이어 가기와 글자가 남는 PDF",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-5",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
-  "titleEn": "Protecting web materials and personal settings",
-  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-4",
+  "titleEn": "Carrying on to the next lesson, and PDFs that keep their text",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-5",
   "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.4/SAYU-0.18.4.dmg",
-      "size": 116612756,
-      "sha256": "78afafd73cc654323b1ca526b97071f21515beeb5916ae9664fcfdeb78cf2871"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.5/SAYU-0.18.5.dmg",
+      "size": 116740141,
+      "sha256": "edc244017cd38ff0c63e5ccafbef66f685983ef1e1ebf306928b552643b9d6fd"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.4/SAYU_0.18.4_x64-setup.exe",
-      "size": 71505197,
-      "sha256": "f416711dd8ea9df96ff35bdcf57eeeba05e9ef2b8c2bdc31586850e28796af92"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.5/SAYU_0.18.5_x64-setup.exe",
+      "size": 71649564,
+      "sha256": "39475ace47a71c88f63a0671922e2b70b31edbfd64e59de40c46e0e06f4e6677"
     }
   }
 }

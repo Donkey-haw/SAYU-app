@@ -4,6 +4,59 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.5",
+      "date": "2026-12-14",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "다음 차시로 이어 가기와 글자가 남는 PDF",
+      "changes": {
+        "바뀐 것": [
+          "SAYU는 한 번만 켜집니다. 이미 켜져 있을 때 다시 켜면 새 창 대신 있던 창이 앞으로 나옵니다.",
+          "같은 단원의 다음 차시를 열면 앞 차시의 보드를 이어서 보여 주고, 새 대화에도 앞 차시 수업 파일의 핵심을 넘깁니다. 답이 다른 차시의 수업 파일을 만들거나 고치면 답 아래에 알려 주고, 다른 차시가 쓰는 보드를 지우거나 보관할 때도 먼저 알려 줍니다.",
+          "‘바로 만들기’로 처음 저장한 보드나 학습지에 수업 파일이 없으면, 어느 차시에 남길지 묻고 수업 파일을 만들어 둡니다.",
+          "Mac에서 보드를 PDF로 저장하거나 인쇄하면 글자가 그대로 남아 고르고 찾을 수 있고, 파일도 작아집니다. 인쇄할 때 용지에 들어가는 쪽은 실제 크기로, 큰 쪽만 용지에 맞춰 줄입니다. Windows는 지금처럼 그림으로 저장하며, 다음에 바꿉니다.",
+          "화면 일부를 그리지 못해도 창 전체가 하얗게 비지 않고, 그 자리에만 안내가 보입니다.",
+          "제안 카드를 [적용]하면 열어 둔 교육 철학 화면이 바로 새 내용으로 바뀝니다. 고치던 글이 있으면 덮어쓰지 않습니다.",
+          "ChatGPT 로그인이 없거나 만료되어 답을 받지 못하면, 답 자리에 그 까닭과 [ChatGPT 로그인] 단추가 보입니다."
+        ]
+      },
+      "title_en": "Carrying on to the next lesson, and PDFs that keep their text",
+      "changes_en": {
+        "Changes": [
+          "SAYU opens only once. If it is already open, opening it again brings the open window to the front instead of a new one.",
+          "When you open the next lesson of the same unit, SAYU keeps showing the previous lesson's board and passes the key points of the previous lesson file to the new conversation. If a reply makes or changes another lesson's file, a note appears under the reply, and SAYU warns you before you delete or archive a board another lesson uses.",
+          "If a board or worksheet first saved with ‘Draft now’ has no lesson file, SAYU asks which lesson it belongs to and makes the lesson file.",
+          "On a Mac, a board saved as a PDF or printed keeps its text, so you can select and search it, and the file is smaller. When printing, pages that fit the paper print at their own size and only larger pages are shrunk to fit. Windows still saves pictures for now; this will change later.",
+          "If part of a screen can't be drawn, the whole window no longer goes blank; a short note shows in that place only.",
+          "When you [Apply] a proposal card, an open teaching philosophy screen shows the new content right away. If you were editing it, your edit is not overwritten.",
+          "If a reply fails because you aren't signed in to ChatGPT or your sign-in has run out, the reply says so and shows a [Sign in to ChatGPT] button."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.5.dmg",
+          "size": 116740141,
+          "sha256": "edc244017cd38ff0c63e5ccafbef66f685983ef1e1ebf306928b552643b9d6fd"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.5.app.tar.gz",
+          "size": 117554886,
+          "sha256": "dadaa4fb7d6f4cfee2ddacea20bbe81992a521ea8359cd54473b2cb042443e84",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVYzUGtkeTdaUjYxdUdkNU9GTmdCRjZsdHZHQ2tXaVhnMDFid2xqYkorc2YrNUwxRGY3YzRJeWhDeENPaDdXbElRKy9mYkVFdGdJRmlMM0toMkNYcXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUwMTc0CWZpbGU6U0FZVS0wLjE4LjUuYXBwLnRhci5negp4ejZEMGpiMU9VakJFVUhFMm9tVWdoV2xTTjZZUWR2KzBkN1RxR1N1ZXVSWXk2Y0VaR3RVTTdVTkNWbmJJc0ZSbjFDMHVRUWJHQzMrZEx3Y1Q2TFRCUT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.5_x64-setup.exe",
+          "size": 71649564,
+          "sha256": "39475ace47a71c88f63a0671922e2b70b31edbfd64e59de40c46e0e06f4e6677",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWRpSzVRa3FWeUQ0YWVJYlQrd2tOYXplTVlCTUJBLzhvVmFaalNVQ3JGcjRPeHpMSGduUVNRMjU2c2hwaEpxT0FwcWpleUV4d3UzSyt5d0cxbDVCNVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUzMjU3CWZpbGU6U0FZVV8wLjE4LjVfeDY0LXNldHVwLmV4ZQpSUURFWERSR252d1YyZVJLUzZWVkhDVW4xYkdPZWw4VVZ5L0JtdHpYN1NFbjRjRXhTT0FwMW9jejhTV1ZKMUtuMzMxdHY2dHFac2UvSHFka0RkbWFDQT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.4",
       "date": "2026-12-13",
       "app": "tauri",
