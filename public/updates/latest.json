@@ -1,22 +1,22 @@
 {
-  "version": "0.18.5",
-  "date": "2026-12-14",
-  "title": "다음 차시로 이어 가기와 글자가 남는 PDF",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-5",
+  "version": "0.18.6",
+  "date": "2026-12-15",
+  "title": "Windows에서도 글자가 남는 PDF·인쇄",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-6",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
-  "titleEn": "Carrying on to the next lesson, and PDFs that keep their text",
-  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-5",
+  "titleEn": "PDFs and printing that keep their text on Windows too",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-6",
   "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.5/SAYU-0.18.5.dmg",
-      "size": 116740141,
-      "sha256": "edc244017cd38ff0c63e5ccafbef66f685983ef1e1ebf306928b552643b9d6fd"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.6/SAYU-0.18.6.dmg",
+      "size": 116753415,
+      "sha256": "a6d59647414c00237f616fb2f5f34e7f45399c24333b332652ed9360251475b6"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.5/SAYU_0.18.5_x64-setup.exe",
-      "size": 71649564,
-      "sha256": "39475ace47a71c88f63a0671922e2b70b31edbfd64e59de40c46e0e06f4e6677"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.6/SAYU_0.18.6_x64-setup.exe",
+      "size": 71619320,
+      "sha256": "7f1a50f8c76e1e3aaffefc6fbca0fdfd120780e477c324b8106d3755215eda79"
     }
   }
 }

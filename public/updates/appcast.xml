@@ -5,15 +5,15 @@
     <link>https://donkey-haw.github.io/SAYU-app/</link>
     <language>ko</language>
     <item>
-      <title>SAYU 0.18.5</title>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <sparkle:version>1805</sparkle:version>
-      <sparkle:shortVersionString>0.18.5</sparkle:shortVersionString>
+      <title>SAYU 0.18.6</title>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <sparkle:version>1806</sparkle:version>
+      <sparkle:shortVersionString>0.18.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:informationalUpdate></sparkle:informationalUpdate>
       <link>https://donkey-haw.github.io/SAYU-app/download.html#from-old-app</link>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-14">2026년 12월 14일</time> · 다음 차시로 이어 가기와 글자가 남는 PDF</p><p>새 SAYU가 나왔습니다(0.18.5). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
-      <ul><li>SAYU는 한 번만 켜집니다. 이미 켜져 있을 때 다시 켜면 새 창 대신 있던 창이 앞으로 나옵니다.</li><li>같은 단원의 다음 차시를 열면 앞 차시의 보드를 이어서 보여 주고, 새 대화에도 앞 차시 수업 파일의 핵심을 넘깁니다. 답이 다른 차시의 수업 파일을 만들거나 고치면 답 아래에 알려 주고, 다른 차시가 쓰는 보드를 지우거나 보관할 때도 먼저 알려 줍니다.</li><li>‘바로 만들기’로 처음 저장한 보드나 학습지에 수업 파일이 없으면, 어느 차시에 남길지 묻고 수업 파일을 만들어 둡니다.</li><li>Mac에서 보드를 PDF로 저장하거나 인쇄하면 글자가 그대로 남아 고르고 찾을 수 있고, 파일도 작아집니다. 인쇄할 때 용지에 들어가는 쪽은 실제 크기로, 큰 쪽만 용지에 맞춰 줄입니다. Windows는 지금처럼 그림으로 저장하며, 다음에 바꿉니다.</li><li>화면 일부를 그리지 못해도 창 전체가 하얗게 비지 않고, 그 자리에만 안내가 보입니다.</li><li>제안 카드를 [적용]하면 열어 둔 교육 철학 화면이 바로 새 내용으로 바뀝니다. 고치던 글이 있으면 덮어쓰지 않습니다.</li><li>ChatGPT 로그인이 없거나 만료되어 답을 받지 못하면, 답 자리에 그 까닭과 [ChatGPT 로그인] 단추가 보입니다.</li></ul>]]></description>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:4px 2px}h3{font-size:13px;margin:12px 0 4px}ul{padding-left:18px;margin:0 0 8px}li{margin:2px 0}p{margin:0 0 8px}.date{color:#888;font-size:12px}a{color:#0a84ff}</style><p class="date"><time datetime="2026-12-15">2026년 12월 15일</time> · Windows에서도 글자가 남는 PDF·인쇄</p><p>새 SAYU가 나왔습니다(0.18.6). 이 앱 안에서는 바로 설치되지 않습니다. 내려받기 페이지에서 새 SAYU를 받아 응용 프로그램 폴더에 덮어 설치해 주세요. 처음 열 때 이 앱의 작업 공간을 가져올 수 있고, 이 앱의 기록은 그대로 남습니다.</p><h3>바뀐 것</h3>
+      <ul><li>Windows에서 보드를 PDF로 저장하면 글자가 그대로 남아 고르고 찾을 수 있고, 글씨도 선명합니다. 시트마다 그 크기의 쪽으로 나오고, 시트 이동·웹 주소 링크도 그대로 눌립니다.</li><li>Windows에서 인쇄할 때도 같은 화면으로 나가 글씨가 선명합니다. 인쇄 창에서 ‘배경 그래픽’을 켜지 않아도 시트 배경색과 표 칸 색이 그대로 나옵니다.</li><li>글자가 남는 PDF를 만들지 못하면 전처럼 시트 그림으로 저장하거나 인쇄하고, 상태 줄에 알려 줍니다.</li></ul>]]></description>
     </item>
     <item>
       <title>SAYU 0.12.18</title>
