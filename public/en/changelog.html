@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css?v=4f15799dbc">
-<script src="../assets/release.js?v=33fded7ba5" defer></script>
+<script src="../assets/release.js?v=c782edb66c" defer></script>
 <script src="../assets/site.js?v=458e612b39" defer></script>
 </head>
 <body class="page-changelog">
@@ -45,6 +45,12 @@
 
 <div class="doc single">
   <div class="prose">
+    <section id="v0-18-7">
+      <h2>0.18.7</h2>
+      <p><time datetime="2026-12-15">December 15, 2026</time> · Lighter board work, and rows and columns in board tables</p>
+      <h3>Changes</h3>
+      <ul><li>When the AI builds or edits a board, it now gets the result and the check picture in one step, so board work uses less of your AI usage.</li><li>In a lesson chat, ask something like “Add two rows to the table” and the AI adds rows or columns to that table, or edits its cells, without rebuilding the sheet. This also works for tables on sheets it just made in the same chat.</li><li>The help for the board&#x27;s PDF button and the worksheet help now match how saving and printing work: pages that fit the chosen paper print at actual size, and only larger ones are shrunk.</li><li>Because this version changes the AI instructions, a lesson chat that was in progress starts fresh once on your next request. Your chat history and lesson documents stay as they are.</li></ul>
+    </section>
     <section id="v0-18-6">
       <h2>0.18.6</h2>
       <p><time datetime="2026-12-15">December 15, 2026</time> · PDFs and printing that keep their text on Windows too</p>

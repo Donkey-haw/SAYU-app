@@ -4,6 +4,53 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.7",
+      "date": "2026-12-15",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "보드 작업은 가볍게, 보드 표에 행·열 더하기",
+      "changes": {
+        "바뀐 것": [
+          "AI가 보드를 만들고 고칠 때 고친 결과와 확인 그림을 한 번에 받도록 바꿔, 보드 작업에 드는 AI 사용량을 줄였습니다.",
+          "수업 대화에서 “표에 행 두 개 더해 줘”처럼 말하면 시트를 새로 만들지 않고 그 표에 행·열을 더하거나 칸을 고칩니다. 같은 대화에서 방금 만든 시트의 표도 됩니다.",
+          "보드의 PDF 단추 도움말과 학습지 도움말을 지금 동작에 맞췄습니다. 인쇄할 때 고른 용지에 들어가는 쪽은 실제 크기로, 큰 쪽만 줄여서 나갑니다.",
+          "이 판으로 올리면 AI 지침이 바뀌어, 진행 중이던 수업 대화가 다음 요청에서 한 번 새로 시작됩니다. 대화 기록과 수업 문서는 그대로입니다."
+        ]
+      },
+      "title_en": "Lighter board work, and rows and columns in board tables",
+      "changes_en": {
+        "Changes": [
+          "When the AI builds or edits a board, it now gets the result and the check picture in one step, so board work uses less of your AI usage.",
+          "In a lesson chat, ask something like “Add two rows to the table” and the AI adds rows or columns to that table, or edits its cells, without rebuilding the sheet. This also works for tables on sheets it just made in the same chat.",
+          "The help for the board's PDF button and the worksheet help now match how saving and printing work: pages that fit the chosen paper print at actual size, and only larger ones are shrunk.",
+          "Because this version changes the AI instructions, a lesson chat that was in progress starts fresh once on your next request. Your chat history and lesson documents stay as they are."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.7.dmg",
+          "size": 116756816,
+          "sha256": "7fcfd7a464e4c15a69a3bf484b073d3cd0e238b69212d7c8ca357c6a75a8a81a"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.7.app.tar.gz",
+          "size": 117559867,
+          "sha256": "0273c77d8caf1996ac4f153439925ec694f06cdec423fb4b04540ecfcb7742e4",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVc5Z0JkMkNWMWhCTjB3Uy9GNGhFV0hnNVhBdWdiWm1xUCtudGJuWDZCV1FzNmluMTFreGtZMERhM0RPK1MybmFuaXF5bjcwQ1hvb01vTDRKeDB2Z1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMzMzMxCWZpbGU6U0FZVS0wLjE4LjcuYXBwLnRhci5negpYTHR4Ty83OUNSMzYyZE03N0lXMzBNbUlmczArR1VuTU5uNFVOSFV2ZmJ2Z2krUlFqamVqV28vQjVRaUV0QnBxT0pLYi9QVWp0MkhVMDBBQjNIU0tDdz09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.7_x64-setup.exe",
+          "size": 71635782,
+          "sha256": "7698a465b15a063131620a6499a89e2977ee582ea2023cd8e14d4bc8b0f18887",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWMrQXdUVm54V3ppZlplZHdFQk9OL0JraU5uQjIxNEVvK2oyQWUvR3k3VkhKa3gxQ29ablc0bDVldEdNTkxwd3F4QWhhZHhiNkk2bHZYU05zNFpGcmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1ODMzCWZpbGU6U0FZVV8wLjE4LjdfeDY0LXNldHVwLmV4ZQpxWVNER1hQbUtmM0R1Z3Rxcmw1YXVNa1M5T1V4RDJQc2x5YVRBam1iSVhtbDVyS29zekNGS1UyUUhzRS9qdkhzVndHU0dXYWJDMU1tV09WYkpYRlVBUT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.6",
       "date": "2026-12-15",
       "app": "tauri",
