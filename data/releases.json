@@ -4,6 +4,53 @@
   "repository": "Donkey-haw/SAYU-app",
   "releases": [
     {
+      "version": "0.18.8",
+      "date": "2026-12-16",
+      "app": "tauri",
+      "channel": "stable",
+      "title": "대화에 파일 붙이기, 만든 파일 탭",
+      "changes": {
+        "바뀐 것": [
+          "대화 입력창에 파일을 끌어다 놓거나 클립 단추로 붙일 수 있습니다(PDF·그림·한글 hwpx·워드·엑셀·파워포인트·글 파일). AI는 필요할 때 그 파일을 읽고, 다른 대화에 붙인 파일은 읽지 않습니다. PDF는 파일 칩에서 바로 자료실에 넣을 수 있습니다.",
+          "대화에서 AI가 만든 학습지·평가지 같은 파일이 오른쪽 ‘만든 파일’ 탭에 모입니다. 거기서 바로 열거나 Finder(Windows는 탐색기)에서 볼 수 있습니다.",
+          "자료실에서 자료를 지울 수 있습니다(휴지통으로 갑니다). 자료 미리보기 아래의 글자 인식 결과는 더 보이지 않습니다.",
+          "이제 앱의 작업 공간이 수업 자료의 원본이라 ‘원본 폴더에서 가져오기’와 ‘프로젝트 가져오기’를 뺐습니다. 지금까지의 자료와 기록은 그대로입니다."
+        ]
+      },
+      "title_en": "Attach files to chats, and a Files Made tab",
+      "changes_en": {
+        "Changes": [
+          "Drag files onto the chat box or attach them with the clip button (PDF, pictures, Hangul hwpx, Word, Excel, PowerPoint, text files). The AI reads them when it needs to, and never reads files attached to another chat. A PDF can go straight into the Library from its file chip.",
+          "Files the AI makes in a chat, such as worksheets and tests, gather in the Files Made tab on the right. Open them from there or show them in Finder (File Explorer on Windows).",
+          "You can now remove materials from the Library (they go to the Trash). The recognized text under a material's preview is no longer shown.",
+          "The app's workspace is now where your lesson materials live, so ‘Update from original folder’ and ‘Import project’ have been removed. Your materials and history stay as they are."
+        ]
+      },
+      "files": [
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.8.dmg",
+          "size": 116708171,
+          "sha256": "da5363ac2035e417094b19fbca4eef2f91167ef8fe4d545043b8ff3d732f01e4"
+        },
+        {
+          "platform": "mac",
+          "name": "SAYU-0.18.8.app.tar.gz",
+          "size": 117546547,
+          "sha256": "6018a86fc022a7852fe302e9152b16e147d1319728fa3d1f9ad16e5997cf89fd",
+          "role": "update",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYVg3MGJjOXIvQ29xeFlra1BtNTJ5TzhBK3U4NUJVclJqUkpsM2VGOWhHWUtVK0lzbnJRalIyVUo3VmZiTUJQR3Z6dERFUXRtdjV0Qkg3OU1yS3JEbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIyMTU0CWZpbGU6U0FZVS0wLjE4LjguYXBwLnRhci5negpQN28vY2lWK1g3WUo5N01wc1E2RTNPMVJ2YjlaS3czZmJKek0wazdxV0JTdTM4SzdHVlJ4VmpSRGtONXp5aUR2SG5STVpNeDBBUzErS1ZUYmNCZklEUT09Cg=="
+        },
+        {
+          "platform": "windows",
+          "name": "SAYU_0.18.8_x64-setup.exe",
+          "size": 71617448,
+          "sha256": "f20e3906528f79958b47eb56fe02783aec3c3b9ffb88171ba9d4ca08a1af9511",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZjJTTmdhWHpDYWVxTTNQRmhkZDQzMG9kZVY1OUMzdFBQdzUyZU10MEd3NnZMcDJsUHlIYWFCWk03QmNkQ2dpS3luZ2h1VEJrTUZSanY3WURwQmg5UUo4U0g3RjJScFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0NDI4CWZpbGU6U0FZVV8wLjE4LjhfeDY0LXNldHVwLmV4ZQpVM3owR3c4WC9kMFNJN0ZoZU9ocVlIVWU3c2xHaW44eWVJaVZKang5WU1xRytONlI5Z2F0SXltVEJycmVFUG5NWE1wSDR5ZmhCS1prYTZtVFdTZXZCUT09Cg=="
+        }
+      ]
+    },
+    {
       "version": "0.18.7",
       "date": "2026-12-15",
       "app": "tauri",

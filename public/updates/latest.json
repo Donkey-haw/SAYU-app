@@ -1,22 +1,22 @@
 {
-  "version": "0.18.7",
-  "date": "2026-12-15",
-  "title": "보드 작업은 가볍게, 보드 표에 행·열 더하기",
-  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-7",
+  "version": "0.18.8",
+  "date": "2026-12-16",
+  "title": "대화에 파일 붙이기, 만든 파일 탭",
+  "notes": "https://donkey-haw.github.io/SAYU-app/changelog.html#v0-18-8",
   "download": "https://donkey-haw.github.io/SAYU-app/download.html",
-  "titleEn": "Lighter board work, and rows and columns in board tables",
-  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-7",
+  "titleEn": "Attach files to chats, and a Files Made tab",
+  "notesEn": "https://donkey-haw.github.io/SAYU-app/en/changelog.html#v0-18-8",
   "downloadEn": "https://donkey-haw.github.io/SAYU-app/en/download.html",
   "files": {
     "mac": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.7/SAYU-0.18.7.dmg",
-      "size": 116756816,
-      "sha256": "7fcfd7a464e4c15a69a3bf484b073d3cd0e238b69212d7c8ca357c6a75a8a81a"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.8/SAYU-0.18.8.dmg",
+      "size": 116708171,
+      "sha256": "da5363ac2035e417094b19fbca4eef2f91167ef8fe4d545043b8ff3d732f01e4"
     },
     "windows": {
-      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.7/SAYU_0.18.7_x64-setup.exe",
-      "size": 71635782,
-      "sha256": "7698a465b15a063131620a6499a89e2977ee582ea2023cd8e14d4bc8b0f18887"
+      "url": "https://github.com/Donkey-haw/SAYU-app/releases/download/v0.18.8/SAYU_0.18.8_x64-setup.exe",
+      "size": 71617448,
+      "sha256": "f20e3906528f79958b47eb56fe02783aec3c3b9ffb88171ba9d4ca08a1af9511"
     }
   }
 }

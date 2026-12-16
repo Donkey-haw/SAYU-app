@@ -101,6 +101,97 @@ WORDS = {
         'trademarks': 'Apple, Mac, iPad and Numbers are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. ChatGPT and Codex are trademarks of OpenAI. Claude and Claude Code are trademarks of Anthropic. SAYU is not affiliated with these companies, and they do not make or endorse SAYU.',
     },
 }
+# The demo videos (docs/배포-사이트-계획.md, W6-d): unlisted on YouTube, channel 동키샘.
+# A page shows a local poster (assets/img/video/, en/ for English) and a play button; nothing
+# goes to YouTube until the visitor presses play, then site.js puts the youtube-nocookie player
+# in its place. Without the script the poster is a plain link to the video on YouTube.
+# key: (seconds, {lang: (YouTube id, full title, short title)})
+VIDEOS = {
+    'intro': (156, {'ko': ('1MkTJopXxBo', 'SAYU 소개 — 선생님의 생각에서 시작하는 수업 설계', 'SAYU 소개'),
+                    'en': ('QG1FUNw1MRs', "SAYU — Lesson design that starts from the teacher's thinking", 'About SAYU')}),
+    'F01': (33, {'ko': ('8zgA_pdCJ_Y', 'SAYU 사용법 1. 시작하기', '1. 시작하기'),
+                 'en': ('z3i0I1PWv60', 'SAYU how-to 1: Getting started', '1. Getting started')}),
+    'F02': (75, {'ko': ('WoNI10U9vM4', 'SAYU 사용법 2. 수업 설계 인터뷰', '2. 수업 설계 인터뷰'),
+                 'en': ('gDAkMjf6IMM', 'SAYU how-to 2: The lesson interview', '2. The lesson interview')}),
+    'F03': (69, {'ko': ('jxnbmcIhvnQ', 'SAYU 사용법 3. 수업 보드 만들기', '3. 수업 보드 만들기'),
+                 'en': ('zeVWtejXvuc', 'SAYU how-to 3: Making the lesson board', '3. Making the lesson board')}),
+    'F04': (58, {'ko': ('8UrTbcImiek', 'SAYU 사용법 4. 대화로 보드 고치기', '4. 대화로 보드 고치기'),
+                 'en': ('-TeV1ed9lbI', 'SAYU how-to 4: Editing the board by asking', '4. Editing the board by asking')}),
+    'F05': ({'ko': 83, 'en': 76}, {'ko': ('Z_LlC70in38', 'SAYU 사용법 5. 보드 직접 편집', '5. 보드 직접 편집'),
+                                   'en': ('rRFcdw2wA6g', 'SAYU how-to 5: Editing the board by hand', '5. Editing the board by hand')}),
+    'F06': (60, {'ko': ('nUpjDpQuI7o', 'SAYU 사용법 6. 학습지와 인쇄', '6. 학습지와 인쇄'),
+                 'en': ('kOAGW_pA7T4', 'SAYU how-to 6: Worksheets and printing', '6. Worksheets and printing')}),
+    'F07': (55, {'ko': ('jIfkCUBF3uc', 'SAYU 사용법 7. 평가지 만들기', '7. 평가지 만들기'),
+                 'en': ('r3ihVZykth4', 'SAYU how-to 7: Assessments', '7. Assessments')}),
+    'F08': (56, {'ko': ('i-_p6plZ5oY', 'SAYU 사용법 8. 보드에 자료 붙이기', '8. 보드에 자료 붙이기'),
+                 'en': ('DjlvKQ_METc', 'SAYU how-to 8: Adding your materials', '8. Adding your materials')}),
+    'F09': (63, {'ko': ('N2IEafQGiHM', 'SAYU 사용법 9. 자료실', '9. 자료실'),
+                 'en': ('vuT_z1_n-cg', 'SAYU how-to 9: The Library', '9. The Library')}),
+    'F10': (45, {'ko': ('5hthc8civEQ', 'SAYU 사용법 10. 웹 자료 조사와 출처', '10. 웹 자료 조사와 출처'),
+                 'en': ('v6bW20-Q4aQ', 'SAYU how-to 10: Web research', '10. Web research')}),
+    'F11': (71, {'ko': ('DVFUrvJ90K0', 'SAYU 사용법 11. 나의 수업 설정', '11. 나의 수업 설정'),
+                 'en': ('-raK_OaeX4w', 'SAYU how-to 11: My teaching preferences', '11. My teaching preferences')}),
+    'F12': (31, {'ko': ('NZWRVpg05nQ', 'SAYU 사용법 12. AI 고르기와 사용량', '12. AI 고르기와 사용량'),
+                 'en': ('IP0KsZT5Jm8', 'SAYU how-to 12: Choosing the AI', '12. Choosing the AI')}),
+    'F13': (40, {'ko': ('1rCSvIjWE_c', 'SAYU 사용법 13. 보관·백업·준비 상태', '13. 보관·백업·준비 상태'),
+                 'en': ('PapeSGKtLf4', 'SAYU how-to 13: Archive, backup and readiness', '13. Archive, backup and readiness')}),
+}
+PLAYLISTS = {'ko': 'PLJCPT8No1LhQ', 'en': 'PLBMlY3XPP1Dw'}
+VIDEO_WORDS = {
+    'ko': {'play': '영상 재생', 'minutes': '{m}분 {s}초', 'playlist': 'YouTube 재생목록에서 보기',
+           'note': '재생을 누르면 그때 YouTube(개인정보 보호 강화 모드)에서 영상을 불러옵니다. 누르기 전에는 YouTube에 아무것도 보내지 않습니다.'},
+    'en': {'play': 'Play video', 'minutes': '{m} min {s} s', 'playlist': 'Watch the playlist on YouTube',
+           'note': "The video loads from YouTube (privacy-enhanced mode) only when you press play. Nothing is sent to YouTube before that."},
+}
+PLAY_SVG = ('<svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true">'
+            '<path d="M6.5 4.2v11.6a.6.6 0 0 0 .9.5l9-5.8a.6.6 0 0 0 0-1L7.4 3.7a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>')
+
+
+def video_card(key, lang, size='small'):
+    """One video: poster + play button, a link to YouTube until site.js takes over."""
+    seconds, by_lang = VIDEOS[key]
+    if isinstance(seconds, dict):
+        seconds = seconds[lang]
+    vid, title, short = by_lang[lang]
+    w = VIDEO_WORDS[lang]
+    root = '../' if lang == 'en' else ''
+    poster = f'{root}assets/img/video/{"en/" if lang == "en" else ""}{key}.webp'
+    width, height = (1280, 720) if key == 'intro' else (640, 360)
+    length = w['minutes'].format(m=seconds // 60, s=seconds % 60)
+    clock = f'{seconds // 60}:{seconds % 60:02d}'
+    label = html.escape(f'{w["play"]}: {title} ({length}, YouTube)', quote=True)
+    return (f'<figure class="video video-{size}">'
+            f'<a class="video-poster" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener" '
+            f'data-video="{vid}" data-title="{html.escape(title, quote=True)}" aria-label="{label}">'
+            f'<img src="{poster}" width="{width}" height="{height}" loading="lazy" alt="">'
+            f'<span class="video-play">{PLAY_SVG}</span><span class="video-time">{clock}</span></a>'
+            f'<figcaption>{html.escape(short)}</figcaption></figure>')
+
+
+def video_list(lang):
+    """The how-to videos, all in order, with the playlist link and the privacy line."""
+    w = VIDEO_WORDS[lang]
+    cards = ''.join(video_card(k, lang) for k in VIDEOS if k != 'intro')
+    return (f'<div class="videos">{cards}</div>'
+            f'<p class="video-note"><a href="https://www.youtube.com/playlist?list={PLAYLISTS[lang]}" target="_blank" rel="noopener">{w["playlist"]}</a> · {w["note"]}</p>')
+
+
+def videos_html(body, lang):
+    """{{video:intro}} the intro, large; {{video:F03,F04}} a row of how-to videos; {{video_list}} all
+    how-tos with the playlist link and the privacy line; {{video_note}} the privacy line alone."""
+    def row(m):
+        keys = m.group(1).split(',')
+        unknown = [k for k in keys if k not in VIDEOS]
+        if unknown:
+            fail(f'모르는 영상: {unknown}. build.py의 VIDEOS에 있는 것만 씁니다.')
+        if keys == ['intro']:
+            return video_card('intro', lang, 'large')
+        return '<div class="videos in-section">' + ''.join(video_card(k, lang) for k in keys) + '</div>'
+    body = body.replace('{{video_list}}', video_list(lang))
+    body = body.replace('{{video_note}}', f'<p class="video-note">{VIDEO_WORDS[lang]["note"]}</p>')
+    return re.sub(r'\{\{video:([\w,]+)\}\}', row, body)
+
+
 # The report form (문의·신고). Empty: the support page offers mail only.
 FORM_URL = ''
 
@@ -234,6 +325,7 @@ def render(page, lang, entries, css_v, js_v, release_v):
     body = text[header.end():]
     body = re.sub(r'\{\{icon:(\w+)(?::(\d+))?\}\}', lambda m: icon(m.group(1), int(m.group(2) or 20)), body)
     body = body.replace('{{email}}', EMAIL).replace('{{maker_en}}', MAKER_EN)
+    body = videos_html(body, lang)
     body = re.sub(r'<!--form-->(.*?)<!--/form-->', lambda m: m.group(1).replace('{{form}}', FORM_URL) if FORM_URL else '', body, flags=re.S)
     # Checked before the release notes go in: their text may hold '{{' of its own.
     if '{{' in body.replace('{{releases}}', ''):

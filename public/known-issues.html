@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>알려진 문제 — SAYU</title>
-<meta name="description" content="SAYU 시험 배포판(0.18.5)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta name="description" content="SAYU 시험 배포판(0.18.8)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:title" content="알려진 문제 — SAYU">
-<meta property="og:description" content="SAYU 시험 배포판(0.18.5)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
+<meta property="og:description" content="SAYU 시험 배포판(0.18.8)에서 확인된 문제와 피해 가는 방법, 시험한 환경.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://donkey-haw.github.io/SAYU-app/known-issues.html">
 <meta property="og:image" content="https://donkey-haw.github.io/SAYU-app/assets/img/og.png">
@@ -21,9 +21,9 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=4f15799dbc">
-<script src="assets/release.js?v=c782edb66c" defer></script>
-<script src="assets/site.js?v=458e612b39" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=8c55cdb7df">
+<script src="assets/release.js?v=a05dfe5787" defer></script>
+<script src="assets/site.js?v=b44c971b26" defer></script>
 </head>
 <body class="page-known-issues">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -39,7 +39,7 @@
 <main id="main">
 <header class="doc-head">
   <h1 class="h-l">알려진 문제</h1>
-  <p class="lead">지금 판(0.18.5)에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
+  <p class="lead">지금 판(0.18.8)에서 확인된 문제와 피해 가는 방법입니다. 고치면 이 목록에서 빼고 <a href="changelog.html">업데이트 기록</a>에 적습니다.</p>
 </header>
 
 <div class="doc">
@@ -50,6 +50,7 @@
     <a href="#ai">AI 연결</a>
     <a href="#board">앱 보드와 Numbers 파일</a>
     <a href="#lessons">수업 목록</a>
+    <a href="#library">자료실</a>
     <a href="#language">영어 화면</a>
   </nav>
   <div class="prose">
@@ -87,6 +88,11 @@
       <h2>수업 목록</h2>
       <h3>바로 만든 평가지가 단원 밖에 남을 때가 있습니다</h3>
       <p>홈 › 평가지 › (차시 고르기) › 바로 만들기로 만든 평가지는 그 단원 아래에 평가 이름으로 보입니다. 다만 SAYU가 단원을 알 수 없으면 사이드바 ‘대화’에 평가 이름으로 남습니다. 예를 들어 AI가 그 단원의 수업 파일을 읽지 않고 만들었고 평가 이름에도 단원이 없을 때, 또는 여러 단원의 수업 파일을 읽었을 때입니다. 0.18.3 전에 만든 평가지 대화는 한 번 열면, 단원을 알 수 있을 때 그 단원 아래로 옮겨집니다.</p>
+    </section>
+    <section id="library">
+      <h2>자료실</h2>
+      <h3>Windows에서 이름이 아주 긴 자료는 지워지지 않을 수 있습니다</h3>
+      <p>Windows는 휴지통에 넣을 수 있는 파일 경로의 길이가 정해져 있습니다. PDF 이름이 아주 길어 이 길이를 넘으면, SAYU는 자료를 아주 지우지 않고 그대로 둔 채 알려 줍니다. 자료와 파일은 사라지지 않습니다. 다음 판에서 이런 자료도 지울 수 있게 고칩니다.</p>
     </section>
     <section id="language">
       <h2>영어 화면</h2>

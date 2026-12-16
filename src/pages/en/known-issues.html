@@ -1,7 +1,7 @@
-<!--{"title": "Known issues — SAYU", "description": "Problems confirmed in the SAYU trial (0.18.5), ways around them, and the setups we tested.", "nav": "known-issues"}-->
+<!--{"title": "Known issues — SAYU", "description": "Problems confirmed in the SAYU trial (0.18.8), ways around them, and the setups we tested.", "nav": "known-issues"}-->
 <header class="doc-head">
   <h1 class="h-l">Known issues</h1>
-  <p class="lead">Problems confirmed in the current version (0.18.5) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
+  <p class="lead">Problems confirmed in the current version (0.18.8) and ways around them. When one is fixed, we take it off this list and note it in the <a href="changelog.html">Release notes</a>.</p>
 </header>
 
 <div class="doc">
@@ -12,6 +12,7 @@
     <a href="#ai">Connecting the AI</a>
     <a href="#board">Boards and Numbers files</a>
     <a href="#lessons">Lesson list</a>
+    <a href="#library">Library</a>
     <a href="#language">English screens</a>
   </nav>
   <div class="prose">
@@ -49,6 +50,11 @@
       <h2>Lesson list</h2>
       <h3>An assessment made with Draft now can stay outside its unit</h3>
       <p>An assessment made with Home › Assessment › (choose a lesson) › Draft now shows under its unit with the assessment's name. But when SAYU can't tell the unit, it stays under ‘Chats’ in the sidebar with the assessment's name: for example, when the AI made it without reading a lesson file of that unit and the assessment's name doesn't name the unit, or when it read lesson files from more than one unit. An assessment chat made before 0.18.3 moves under its unit once you open it, when SAYU can tell the unit.</p>
+    </section>
+    <section id="library">
+      <h2>Library</h2>
+      <h3>On Windows, a material with a very long name may not be removable</h3>
+      <p>Windows limits how long a file path can be for the Recycle Bin. When a PDF's name is so long that it passes this limit, SAYU doesn't delete the material for good: it leaves it as it is and tells you. The material and its files are not lost. A coming version will let you remove such materials too.</p>
     </section>
     <section id="language">
       <h2>English screens</h2>

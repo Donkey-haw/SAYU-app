@@ -7,13 +7,14 @@
 <div class="doc">
   <nav class="doc-nav" aria-label="Contents">
     <h2>Contents</h2>
+    <a href="#videos">Watch the videos</a>
     <a href="#screen">A look around</a>
     <a href="#start">Your first lesson</a>
     <a href="#ai">Connecting the AI</a>
     <a href="#interview">From interview to design</a>
     <a href="#settings">My teaching preferences</a>
     <a href="#class">Classes and lesson overrides</a>
-    <a href="#materials">PDFs and images</a>
+    <a href="#materials">Attaching files</a>
     <a href="#library">Library</a>
     <a href="#web">Web research and sources</a>
     <a href="#board">Boards</a>
@@ -28,6 +29,12 @@
   </nav>
 
   <div class="prose">
+    <section id="videos">
+      <h2>Watch the videos</h2>
+      <p>Each feature has a short video of about a minute. Each section below also shows its own video. The screens and lessons are from a made-up class for these examples.</p>
+      {{video_list}}
+    </section>
+
     <section id="screen">
       <h2>A look around</h2>
       <p>SAYU opens on <strong>Home</strong>. Home has cards for what to do (Lesson design, Lesson board, Worksheet, Assessment, My Numbers files) and a <strong>Continue</strong> list of lessons you were working on. Come back with <strong>Home</strong> at the top of the sidebar or <span class="path">⇧⌘H</span> (<span class="path">Ctrl+Shift+H</span> on Windows).</p>
@@ -38,12 +45,14 @@
         <tr><th>Board</th><td>Lesson boards, worksheets and assessments. Look at them in the mini window beside the chat, and click to open them large.</td></tr>
         <tr><th>Material page</th><td>Shows a textbook or teacher's guide page from the Library beside the chat. While it's open, the page's text goes with your next request.</td></tr>
         <tr><th>Lesson materials</th><td>The pages the AI read for this lesson, the materials for the board and the pinned materials, in one place.</td></tr>
+        <tr><th>Files Made</th><td>The files the AI made in this chat, in one place. Open them, or show them in Finder (File Explorer on Windows).</td></tr>
       </table>
       <p>Links in the AI's replies (open sheet, open lesson document, open PDF page) open the matching tab right away.</p>
     </section>
 
     <section id="start">
       <h2>Your first lesson</h2>
+      {{video:F01}}
       <ol>
         <li><strong>Choose what to do on Home</strong>: click Lesson design, Lesson board, Worksheet or Assessment. The sidebar's ‘New lesson’ button and <span class="path">⌘N</span> (<span class="path">Ctrl+N</span> on Windows) also bring you to Home.</li>
         <li><strong>Choose the lesson</strong>: <strong>Start a new lesson</strong>, or find the unit and lesson under <strong>In an existing lesson</strong>. All work stays inside a lesson.</li>
@@ -70,6 +79,7 @@
 
     <section id="interview">
       <h2>From interview to design</h2>
+      {{video:F02}}
       <p>When you design a new lesson or change its goals, your view of your students or how they'll learn, SAYU first asks about your thinking. The conversation links the learning you want and why, what you've seen in your students, the approach you first thought of, and the traces that will show learning. It doesn't end after a set number of questions or minutes.</p>
       <figure class="app-figure"><a class="shot-link" href="../assets/img/app/en/interview.webp" target="_blank" rel="noopener"><img class="app-shot" src="../assets/img/app/en/interview.webp" width="1600" height="920" loading="lazy" alt="SAYU screen: the AI notes likely misconceptions and asks what students actually said or did when they tried to connect humidity to laundry, and the teacher answers"></a><figcaption class="caption">It asks more based on what you saw. Questions for you are marked separately.</figcaption></figure>
       <p>The interview may feel hard. That's on purpose. “I don't have a method yet” is a fine place to start, and when you're stuck it offers clues to think with. What it won't do is skip ahead by offering a finished plan first and asking you to agree.</p>
@@ -78,6 +88,7 @@
 
     <section id="settings">
       <h2>My teaching preferences</h2>
+      {{video:F11}}
       <p>Use the slider icon below the message box or <span class="path">Settings › My teaching preferences</span> to edit your teaching philosophy, class context, design focus, how boards are used and their design, how the AI responds, and directions to explore. You can't change them while a board is open, so close the board under ‘Open tabs’ in the sidebar first.</p>
       <p>If writing them yourself is hard, choose <strong>Make preferences by talking with the AI</strong>. It listens to your thinking and experience and drafts only the items you actually talked about. Check the drafts and apply only the items you choose.</p>
       <p>The app's defaults aren't your settled views. Using a default never records it as your belief.</p>
@@ -90,25 +101,30 @@
     </section>
 
     <section id="materials">
-      <h2>PDFs and images</h2>
-      <p>Open <strong>Materials for the board</strong> from the paperclip button in the message box and choose a PDF or image, or drop the file on the chat. For a PDF, choose only the pages you need, like 2, 4-6. A lesson can link up to 8 pages or images.</p>
-      <p>The originals you choose stay as they are; SAYU works on copies. PDFs and images of 100 MB or less are supported. Save Word, PowerPoint and other documents as PDFs or images in their own programs first.</p>
+      <h2>Attaching files</h2>
+      {{video:F08}}
+      <p>Drop files on the message box, or choose them with its paperclip button, to attach them to the chat. You can attach several at once. SAYU takes PDFs, images, Hangul (hwpx), Word, Excel and PowerPoint files, and text files (txt, md, csv), up to 100 MB each and 20 per chat. Save old Hangul files (hwp) as hwpx or PDF in Hangul first.</p>
+      <p>Attached files show as chips above the message box and go with the message you send. The AI reads them when it needs to, and never reads files attached to another chat. The originals you choose stay as they are; the chat keeps copies.</p>
+      <p>Click a chip to open the file or show it in Finder (File Explorer on Windows). For a PDF or image, <strong>Choose Pages for the Board</strong> picks the pages to put on a board, like 2, 4-6 (up to 8 pages or images a lesson), and for a PDF, <strong>Add to Library</strong> adds it to the Library.</p>
     </section>
 
     <section id="library">
       <h2>Library</h2>
+      {{video:F09}}
       <p>Add textbook and teacher's guide PDFs or folders with + in the Library. Narrow down by grade, subject, material type and search words to find the pages you need. The originals stay as they are, and adding them doesn't send their whole content to the AI. Adding doesn't start while the AI is replying or a board is open; the registration window says why.</p>
       <p>If a PDF page differs from the page number printed in the book, you can record how they match. Pinned pages are used as references in the next request.</p>
     </section>
 
     <section id="web">
       <h2>Web research and sources</h2>
+      {{video:F10}}
       <p>Ask the AI to find public web materials, or send it an address, and it checks the page text, images and PDF pages. Under a reply, <strong>Web</strong> shows the search results apart from what was actually checked. A link alone doesn't count as having checked the source.</p>
-      <p>For publisher materials that need a sign-in, download them in your usual browser, then link them to the lesson with the paperclip button.</p>
+      <p>For publisher materials that need a sign-in, download them in your usual browser, then attach them to the chat.</p>
     </section>
 
     <section id="board">
       <h2>Boards</h2>
+      {{video:F03,F04,F05}}
       <p>A lesson board is what you show in class and where students work. It's made from your lesson design and your choices about the board's role, materials and layout. Start from <strong>Lesson board</strong> on Home, ask in the chat, or use <strong>Add board</strong> in the lesson document. To draw it yourself, open an empty board with <span class="path">New tab › Board</span> in the sidebar.</p>
       <h3>Whiteboards and paper sheets</h3>
       <p>A board has two kinds of sheets. A <strong>whiteboard</strong> grows on its own as you place objects lower down; it's the default for lesson boards. A <strong>paper sheet</strong> has a set paper size such as A4 and is for things you print, like worksheets and assessments. One board can have both. Add a new whiteboard or a new worksheet (A4 portrait or landscape, B4 portrait) with + to the right of the sheet tabs. See <a href="#worksheets">Worksheets and assessments</a>.</p>
@@ -122,7 +138,8 @@
 
     <section id="worksheets">
       <h2>Worksheets and assessments</h2>
-      <p>Start from <strong>Worksheet</strong> or <strong>Assessment</strong> on Home and the AI makes a paper sheet (A4 portrait by default) on that lesson's board. You can also ask in the chat, for example “Make a one-page A4 portrait worksheet”. SAYU doesn't make separate Word files; save a PDF or print from the board.</p>
+      {{video:F06,F07}}
+      <p>Start from <strong>Worksheet</strong> or <strong>Assessment</strong> on Home and the AI makes a paper sheet (A4 portrait by default) on that lesson's board. You can also ask in the chat, for example “Make a one-page A4 portrait worksheet”. A worksheet is a paper sheet on the board; save a PDF or print from the board.</p>
       <figure class="app-figure"><a class="shot-link" href="../assets/img/app/en/worksheet.webp" target="_blank" rel="noopener"><img class="app-shot" src="../assets/img/app/en/worksheet.webp" width="1600" height="920" loading="lazy" alt="SAYU screen: a one-page A4 portrait worksheet, ‘Why won't the laundry dry?’. The panel on the right shows Paper A4, Orientation Portrait, a 15 mm margin and 1 page, and the chat beside it explains what the AI put in the worksheet"></a><figcaption class="caption">A worksheet sheet: with nothing selected, change paper, orientation, margin and pages in the panel on the right.</figcaption></figure>
       <h3>Paper, orientation and pages</h3>
       <ul>
@@ -167,11 +184,13 @@
 
     <section id="models">
       <h2>Models and usage limits</h2>
+      {{video:F12}}
       <p>Choose ChatGPT or Claude, the model and the reasoning effort in the model menu below the message box. A new chat takes the current chat's choice. <span class="path">Settings › Usage</span> shows your subscription's usage limits and the current chat's context. The context is as of the latest response and isn't the same as your account's subscription limit. Other chats and apps on the same account use the subscription limit too.</p>
     </section>
 
     <section id="archive">
       <h2>Archive and backup</h2>
+      {{video:F13}}
       <p>Move a finished unit to the Archive from the sidebar, and a single chat from its context menu. In the Archive, you can read the records or bring them back.</p>
       <p>In <span class="path">Settings › Backup and recovery</span>, <strong>Export backup…</strong> keeps your lessons, guidelines and materials in one file, and <strong>Restore backup…</strong> brings them back in another place or on another computer (on a Mac, also from the <span class="path">Workspace</span> menu). Sign-in details aren't included in backups.</p>
     </section>

@@ -52,3 +52,23 @@ if (links.length) {
   }, { rootMargin: '-20% 0px -70% 0px' });
   map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
 }
+
+// Demo videos: nothing goes to YouTube until play is pressed. Then the poster link becomes
+// the youtube-nocookie player in the same box. A modified click (new tab) keeps the link.
+document.querySelectorAll('a[data-video]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    const frame = document.createElement('div');
+    frame.className = 'video-frame';
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(a.dataset.video)}?autoplay=1&rel=0&hl=${EN ? 'en' : 'ko'}`;
+    iframe.title = a.dataset.title || 'YouTube';
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.appendChild(iframe);
+    a.replaceWith(frame);
+    iframe.focus();
+  });
+});
